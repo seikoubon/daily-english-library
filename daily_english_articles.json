@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-11-29",
+    "category": "科学",
+    "title": "[07:00] The Water That Climbed the Paper",
+    "ja_title": "紙を上っていった水",
+    "en": "On Sunday morning, Sora helps his sister clean the kitchen table. A little water has spilled beside a cup. He puts the corner of a paper towel into the water. Soon, more of the towel becomes wet. The wet area moves beyond the small place that first touched the puddle.\n\nSora wants to watch more carefully. His sister pours a little water into a clear cup and puts it on a tray. They hang a strip of paper towel over the side. Only its lower end touches the water. The rest stays above the surface.\n\nAt first, Sora thinks only the bottom will become wet. Then he sees a darker area slowly rising along the paper. Nobody is pouring water onto the top. He draws the cup and the strip in a notebook. His sister suggests waiting before adding anything to the drawing.\n\nThis family scene is imaginary, but the movement is real. It is an example of capillary action. Water can move through the tiny spaces between the fibers of a paper towel.\n\nWater is attracted to the paper fibers. Water molecules also attract other water molecules. These attractions help water spread through the narrow spaces. The water can rise above the level in the cup, although gravity still pulls downward. It cannot climb to any height without limit.\n\nSora adds the new wet area to his drawing. He writes down when he looked at it. A picture made at the beginning would not show the whole change. Watching the same strip for a while gives him a different kind of information from one quick look.\n\nNext, he wants to compare two kinds of paper towel. His sister asks what they should keep the same. They choose strips of the same length and width. They put the same length of each strip into water and compare them after the same waiting time.\n\nThey do not know the result before trying. They also do not decide that one towel is always better because of one observation. Thickness and the way the paper is made may matter. Their first comparison can give them a question to test again.\n\nAfter cleaning up, Sora looks at the towel they used for the original spill. It is an ordinary kitchen object, but he now notices something he had missed. Water does not always travel only in the direction he expects.\n\nHe closes his notebook with a new question on the last page. What would happen if the strip lay flat? The kitchen is clean again, and there is still more to find out.",
+    "ja": "日曜日の朝、ソラは姉と台所のテーブルを拭いています。コップの横に水が少しこぼれています。ペーパータオルの角を水につけると、やがてもっと広い部分がぬれます。ぬれた部分は、最初に水たまりに触れた小さな場所を越えて広がります。\n\nソラはもっと注意深く見たくなります。姉は透明なコップに少し水を入れ、トレーに置きます。二人は細長いペーパータオルをコップの縁に掛けます。水に触れるのは下の端だけで、残りは水面より上にあります。\n\n最初、ソラは底の部分しかぬれないと思います。ところが、色の濃い部分が紙に沿ってゆっくり上がっていきます。誰も上から水を注いでいません。ソラはノートにコップと紙を描きます。姉は、絵に書き加える前に待ってみようと提案します。\n\nこの家族の場面は架空ですが、水の動きは実際に起こります。毛細管現象の例です。水はペーパータオルの繊維の間にある小さな隙間を通れます。\n\n水は紙の繊維に引きつけられます。また、水の分子はほかの水の分子も引きつけます。こうした引き合う力が、狭い隙間に水を広げる助けになります。重力は下向きに働いていても、水はコップの水面より高く上がれます。ただし、どこまでも上れるわけではありません。\n\nソラは、新しくぬれた部分を絵に加えます。観察した時刻も書きます。最初に描いた絵だけでは、変化の全体はわかりません。同じ紙をしばらく見続けると、一度さっと見るのとは違う情報が得られます。\n\n次に、二種類のペーパータオルを比べたくなります。姉は、どの条件をそろえるべきか尋ねます。二人は同じ長さと幅の紙を選びます。それぞれ同じ長さだけ水につけ、同じ時間待ってから比べます。\n\n試す前には、結果はわかりません。また、一度の観察だけで、どちらかがいつも優れているとも決めません。厚さや紙の作られ方が関係するかもしれません。最初の比較から、もう一度試す問いが生まれることもあります。\n\n片づけた後、ソラは最初のこぼれた水を拭いたタオルを見ます。ありふれた台所用品ですが、今では見落としていたことに気づきます。水は、いつも自分が予想する向きにだけ進むわけではありません。\n\nソラは最後のページに新しい問いを残してノートを閉じます。紙を水平に置いたら、どうなるでしょうか。台所はまたきれいになり、まだ調べたいことが残っています。",
+    "vocab": [
+      [
+        "spill",
+        "こぼす、こぼれる。液体が容器の外などへ出ることを表す。",
+        "A little water spills onto the table."
+      ],
+      [
+        "surface",
+        "表面、水面。物や液体の外側にある面を指す。",
+        "Most of the strip stays above the water's surface."
+      ],
+      [
+        "fiber",
+        "繊維。紙や布などを作る細い糸状の材料を指す。",
+        "Water moves between the paper fibers."
+      ],
+      [
+        "capillary action",
+        "毛細管現象。細い管や小さな隙間を、液体が周囲との引き合う力などで移動する現象。",
+        "The wet paper shows capillary action."
+      ],
+      [
+        "keep the same",
+        "同じに保つ、条件をそろえる。比較するときに変えない条件を説明する表現。",
+        "They keep the width of the strips the same."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-11-29-0700.jpg",
+    "image_alt": "コップの水がペーパータオルを上る様子を台所で観察する姉弟"
+  },
+  {
     "date": "2026-11-28",
     "category": "米国ベストセラー書籍",
     "title": "[17:00] The Idea That Arrived on Paper",
