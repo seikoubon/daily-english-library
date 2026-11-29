@@ -2,6 +2,44 @@
   {
     "date": "2026-11-29",
     "category": "科学",
+    "title": "[17:00] The Sky Is Not a Live Picture",
+    "ja_title": "空は同時中継の映像ではない",
+    "en": "During an evening in the garden, Yui points to a star and asks her father whether they are seeing it right now. He pauses before answering. They are receiving its light now, he explains, but that light began its journey earlier. The moment of arrival is different from the moment of departure.\n\nThis imagined conversation introduces a real feature of astronomy. Light travels extremely quickly, at about three hundred thousand kilometers per second in a vacuum. However, its speed is not infinite. Across the enormous distances of space, even light needs time to get from one place to another.\n\nA light-year describes a distance, not a length of time. It is the distance light travels in one year. For a simple example, imagine a star ten light-years away. The light arriving from it has taken about ten years to reach us. The number tells us something about both distance and delay.\n\nYui first thinks that a stronger telescope might remove that delay. Her father explains that a telescope can collect light, but it cannot collect light that has not arrived yet. A clearer view is not necessarily a more recent view. Better equipment does not make the journey happen instantly.\n\nThe effect is not limited to faraway stars. Sunlight takes roughly eight minutes to reach Earth. The warmth and daylight around us therefore depend on light that has already been traveling. We do not normally notice the delay because everyday life does not give us a nearby comparison with the Sun's present condition.\n\nYui imagines receiving a letter sent years ago. Its arrival today would not mean that the events described happened today. The comparison helps her understand, although light is not a paper letter. Astronomers study the information carried by the light rather than waiting for a written message.\n\nThe sky also contains objects at very different distances. Their light has not all traveled for the same amount of time. Looking across the sky is therefore unlike looking at a group photograph in which everyone stood together for one shared moment. Different directions can offer views from different times.\n\nThis does not make the observations useless. On the contrary, old light allows astronomers to investigate earlier stages of the universe. They cannot change when that light left its source, but they can ask what it reveals about conditions then.\n\nBefore going inside, Yui looks up once more. She no longer thinks of the sky as a screen showing everything at the same instant. Each point of light has a journey behind it. Her question has become more precise: when did the light that I am receiving begin its trip?",
+    "ja": "ある晩、庭でユイが星を指さし、今この瞬間の星を見ているのかと父親に尋ねます。父親は少し考えて答えます。光を受け取っているのは今ですが、その光が旅を始めたのはもっと前なのです。到着の瞬間と出発の瞬間は違います。\n\nこの架空の会話は、天文学の実際の特徴を紹介しています。光は真空中を毎秒約三十万キロメートルという非常に速い速度で進みます。しかし、その速さは無限ではありません。宇宙の途方もなく長い距離では、光でさえ移動に時間がかかります。\n\n光年が表すのは距離であって、時間の長さではありません。光が一年で進む距離です。簡単な例として、十光年離れた星を想像してください。そこから届く光は、ここへ来るまで約十年かかっています。この数字は、距離と時間の遅れの両方について教えてくれます。\n\nユイは最初、強力な望遠鏡ならその遅れをなくせるかもしれないと考えます。父親は、望遠鏡は光を集められても、まだ到着していない光は集められないと説明します。はっきり見えることが、より新しい姿を見ていることになるとは限りません。優れた機器でも、旅が一瞬で終わるわけではありません。\n\nこの影響は遠くの星だけに限りません。太陽光が地球に届くには約八分かかります。そのため、私たちの周りの暖かさや昼の光は、すでに旅をしてきた光に支えられています。日常では太陽の現在の状態と間近で比べられないので、ふだんは遅れに気づきません。\n\nユイは、何年も前に出された手紙を受け取ることを想像します。今日届いたからといって、書かれた出来事が今日起きたことにはなりません。光は紙の手紙ではありませんが、その比較は理解の助けになります。天文学者は書かれた伝言を待つのではなく、光が運んでくる情報を調べます。\n\n空には、距離が大きく異なる天体もあります。それぞれの光が旅した時間は同じではありません。そのため空を見渡すことは、全員が一つの同じ瞬間に並んだ集合写真を見るのとは違います。違う方向からは、違う時代の姿が届くことがあります。\n\nだからといって、観測が役に立たないわけではありません。むしろ古い光によって、天文学者は宇宙の初期の段階を調べられます。その光が出発した時刻は変えられませんが、当時の状態について何がわかるかを問えます。\n\n家に入る前に、ユイはもう一度見上げます。今は、空を、すべてを同じ瞬間に映す画面とは考えていません。一つ一つの光の点の背後には旅があります。問いは、より正確になりました。自分が受け取っている光は、いつ出発したのでしょうか。",
+    "vocab": [
+      [
+        "departure",
+        "出発。arrival（到着）と対にして、移動の始まりを表す。",
+        "The light's departure happened long before its arrival."
+      ],
+      [
+        "vacuum",
+        "真空。物質がほとんどない空間を指し、光の速度を述べる際の条件にも使う。",
+        "Light travels very quickly in a vacuum."
+      ],
+      [
+        "light-year",
+        "光年。光が一年で進む距離を表す単位で、時間の単位ではない。",
+        "A light-year is a unit of distance."
+      ],
+      [
+        "delay",
+        "遅れ、時間差。出発と到着や、出来事と情報の受信の間に生じる時間を表す。",
+        "A telescope cannot remove the light-travel delay."
+      ],
+      [
+        "at the same instant",
+        "同じ瞬間に。複数の出来事が同時に起きることを強調する表現。",
+        "We are not seeing every star at the same instant in its history."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-11-29-1700.jpg",
+    "image_alt": "望遠鏡のある夜の庭で、星の光について話しながら空を見上げる父娘"
+  },
+  {
+    "date": "2026-11-29",
+    "category": "科学",
     "title": "[12:00] The Same Clay, a Different Shape",
     "ja_title": "同じ粘土、違う形",
     "en": "At a science club, Miki rolls a piece of waterproof modeling clay into a ball. She lowers it into a shallow tub of water. It sinks. Her friend Daichi says that clay must be too heavy to float. Their teacher asks them to keep the clay but change its shape.\n\nMiki takes out the ball and presses it into a wide bowl with raised edges. She checks for holes, then gently places it on the water. This time, it floats. She has not removed any clay or added another material. The difference makes her original explanation seem less complete.\n\nThe students in this scene are invented, but the comparison illustrates a real principle. Water pushes upward on an object placed in it. This upward force is called buoyancy. Its size equals the weight of the water that the object displaces, or pushes out of the space it occupies.\n\nThe compact clay ball cannot displace enough water to balance its own weight, even when fully under the surface. The hollow bowl can keep a larger space free of water. As it settles lower, it displaces more water. With a suitable shape, it floats when the upward force balances its weight.\n\nDaichi points to the air inside the bowl. The clay itself has not become a lighter material. However, the shape allows the whole object, including its open interior above the bottom, to take up more space while keeping the same amount of clay. Water must stay outside for this to work.\n\nTheir teacher asks what might happen if one edge dips below the surface. Miki gently tilts the bowl. Water enters, and the boat begins to sink. A design that floats when empty does not stay safe under every condition. The height of the edges and the balance of the load matter too.\n\nNext, the students plan to add small metal washers one at a time. Before starting, they draw the bowl and decide where to place them. They want to record both how many it carries and how the waterline changes. Counting alone would leave out part of what happens.\n\nThey also agree to stop and reshape the clay if water begins entering. Their aim is to understand the design, rather than simply to claim the highest number. A failed attempt can show which part of the bowl needs attention.\n\nAt the end, Miki places the clay beside her notebook. Earlier, she had asked whether clay floats. Now she has a more useful question: what shape can let this amount of clay displace enough water before it fills or sinks? The material is the same, but her question has changed.",
