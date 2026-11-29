@@ -2,6 +2,44 @@
   {
     "date": "2026-11-29",
     "category": "科学",
+    "title": "[12:00] The Same Clay, a Different Shape",
+    "ja_title": "同じ粘土、違う形",
+    "en": "At a science club, Miki rolls a piece of waterproof modeling clay into a ball. She lowers it into a shallow tub of water. It sinks. Her friend Daichi says that clay must be too heavy to float. Their teacher asks them to keep the clay but change its shape.\n\nMiki takes out the ball and presses it into a wide bowl with raised edges. She checks for holes, then gently places it on the water. This time, it floats. She has not removed any clay or added another material. The difference makes her original explanation seem less complete.\n\nThe students in this scene are invented, but the comparison illustrates a real principle. Water pushes upward on an object placed in it. This upward force is called buoyancy. Its size equals the weight of the water that the object displaces, or pushes out of the space it occupies.\n\nThe compact clay ball cannot displace enough water to balance its own weight, even when fully under the surface. The hollow bowl can keep a larger space free of water. As it settles lower, it displaces more water. With a suitable shape, it floats when the upward force balances its weight.\n\nDaichi points to the air inside the bowl. The clay itself has not become a lighter material. However, the shape allows the whole object, including its open interior above the bottom, to take up more space while keeping the same amount of clay. Water must stay outside for this to work.\n\nTheir teacher asks what might happen if one edge dips below the surface. Miki gently tilts the bowl. Water enters, and the boat begins to sink. A design that floats when empty does not stay safe under every condition. The height of the edges and the balance of the load matter too.\n\nNext, the students plan to add small metal washers one at a time. Before starting, they draw the bowl and decide where to place them. They want to record both how many it carries and how the waterline changes. Counting alone would leave out part of what happens.\n\nThey also agree to stop and reshape the clay if water begins entering. Their aim is to understand the design, rather than simply to claim the highest number. A failed attempt can show which part of the bowl needs attention.\n\nAt the end, Miki places the clay beside her notebook. Earlier, she had asked whether clay floats. Now she has a more useful question: what shape can let this amount of clay displace enough water before it fills or sinks? The material is the same, but her question has changed.",
+    "ja": "科学クラブで、ミキは耐水性の造形用粘土を丸めます。浅い水槽にそっと入れると沈みます。友人のダイチは、粘土は重すぎて浮かないのだろうと言います。先生は、粘土はそのままで形を変えるよう促します。\n\nミキは球を取り出し、押し広げて縁の立ち上がった幅広いお椀にします。穴がないか確かめ、水面に静かに置きます。今度は浮きます。粘土を減らしたり、別の材料を加えたりしていません。この違いによって、最初の説明だけでは十分でないと感じます。\n\nこの場面の生徒たちは架空ですが、比較が示す原理は実際のものです。水は、その中に置かれた物体を上向きに押します。この上向きの力を浮力と呼びます。その大きさは、物体が自分の占める空間から押しのけた水の重さに等しくなります。\n\n小さくまとまった粘土の球は、完全に水中に入っても、自分の重さとつり合うだけの水を押しのけられません。中が空洞のお椀は、より広い空間に水が入らないようにできます。沈み込むにつれて、さらに水を押しのけます。適切な形なら、上向きの力と自分の重さがつり合ったところで浮きます。\n\nダイチはお椀の中の空気を指さします。粘土そのものが軽い材質になったわけではありません。しかし、その形によって、底より上の空いた内側も含めた物体全体が、同じ量の粘土でより広い空間を占められます。そのためには、水が中に入らないことが必要です。\n\n先生は、縁の一部が水面より下に入ったらどうなるか尋ねます。ミキがお椀をそっと傾けると、水が入り、舟は沈み始めます。空の状態で浮く設計でも、あらゆる条件で安全とは限りません。縁の高さや、載せる物の釣り合いも重要です。\n\n次に、生徒たちは小さな金属のワッシャーを一個ずつ載せる計画を立てます。始める前にお椀を描き、どこへ置くか決めます。何個運べるかだけでなく、水面との境目がどう変わるかも記録したいと考えています。数を数えるだけでは、起こることの一部を見落としてしまいます。\n\n水が入り始めたら止めて、粘土の形を整え直すことにもします。目的は最大の数を自慢することではなく、設計を理解することです。うまくいかなかった試みから、お椀のどの部分に目を向けるべきかがわかることもあります。\n\n最後に、ミキは粘土をノートの横に置きます。最初は、粘土は浮くのかと尋ねていました。今はもっと役立つ問いがあります。この量の粘土で、水が入ったり沈んだりする前に十分な水を押しのけられるのは、どんな形でしょうか。材料は同じでも、問いは変わったのです。",
+    "vocab": [
+      [
+        "waterproof",
+        "水を通しにくい、耐水性の。ここでは水の中でも形を保つ造形用粘土を説明する。",
+        "They use waterproof modeling clay for the experiment."
+      ],
+      [
+        "buoyancy",
+        "浮力。液体や気体の中の物体に働く上向きの力。",
+        "Buoyancy pushes upward on the clay bowl."
+      ],
+      [
+        "displace",
+        "押しのける。物体が入ることで、その場所にあった水などを移動させる場合に使う。",
+        "The bowl displaces more water as it settles lower."
+      ],
+      [
+        "hollow",
+        "中が空洞の。内部に空いた部分がある形を説明する形容詞。",
+        "She changes the ball into a hollow bowl."
+      ],
+      [
+        "one at a time",
+        "一度に一つずつ。順番に少しずつ加えたり扱ったりするときに使う。",
+        "They add the washers one at a time."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-11-29-1200.jpg",
+    "image_alt": "水槽に浮かぶ粘土のお椀と球形の粘土を比べる科学クラブの生徒たち"
+  },
+  {
+    "date": "2026-11-29",
+    "category": "科学",
     "title": "[07:00] The Water That Climbed the Paper",
     "ja_title": "紙を上っていった水",
     "en": "On Sunday morning, Sora helps his sister clean the kitchen table. A little water has spilled beside a cup. He puts the corner of a paper towel into the water. Soon, more of the towel becomes wet. The wet area moves beyond the small place that first touched the puddle.\n\nSora wants to watch more carefully. His sister pours a little water into a clear cup and puts it on a tray. They hang a strip of paper towel over the side. Only its lower end touches the water. The rest stays above the surface.\n\nAt first, Sora thinks only the bottom will become wet. Then he sees a darker area slowly rising along the paper. Nobody is pouring water onto the top. He draws the cup and the strip in a notebook. His sister suggests waiting before adding anything to the drawing.\n\nThis family scene is imaginary, but the movement is real. It is an example of capillary action. Water can move through the tiny spaces between the fibers of a paper towel.\n\nWater is attracted to the paper fibers. Water molecules also attract other water molecules. These attractions help water spread through the narrow spaces. The water can rise above the level in the cup, although gravity still pulls downward. It cannot climb to any height without limit.\n\nSora adds the new wet area to his drawing. He writes down when he looked at it. A picture made at the beginning would not show the whole change. Watching the same strip for a while gives him a different kind of information from one quick look.\n\nNext, he wants to compare two kinds of paper towel. His sister asks what they should keep the same. They choose strips of the same length and width. They put the same length of each strip into water and compare them after the same waiting time.\n\nThey do not know the result before trying. They also do not decide that one towel is always better because of one observation. Thickness and the way the paper is made may matter. Their first comparison can give them a question to test again.\n\nAfter cleaning up, Sora looks at the towel they used for the original spill. It is an ordinary kitchen object, but he now notices something he had missed. Water does not always travel only in the direction he expects.\n\nHe closes his notebook with a new question on the last page. What would happen if the strip lay flat? The kitchen is clean again, and there is still more to find out.",
