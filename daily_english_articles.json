@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-11-30",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Code and the Missing Racket",
+    "ja_title": "コードと見つからないラケット",
+    "en": "On Monday afternoon, Yuta helps his school's sports club organize its equipment. The teacher has made a simple computer list. Each racket has its own number and a small barcode label. Yuta wants to know how the dark lines can tell a computer so much.\n\nThe teacher lets him scan one label. A record appears on the screen. It shows the racket's number, color, and usual shelf. Yuta thinks that all those words must be hidden in the lines. His teacher explains that their label contains only the number. The program uses it to find the matching record.\n\nThis school and its system are imaginary. The example shows one common use of a barcode: carrying an identifier that a computer can read. More information can be kept in a separate collection of records, called a database. Different kinds of codes can carry different information, so not every code works exactly like this one.\n\nYuta notices that the racket's usual shelf has changed. The club moved it last week to make room for a new net. He asks whether they need a new sticker. The teacher says they can change the shelf in the record. The racket still has the same number.\n\nThey update the list and scan again. The screen now shows the new shelf. Nothing has changed on the sticker. Yuta begins to see the two parts of the system: the label helps them choose a record, and the record holds details they can change.\n\nLater, another student scans a second racket's barcode from their printed list. The screen says that racket should be on the lower shelf, but the shelf is empty. Yuta looks at the computer, waiting for another answer. The teacher asks whether anyone has checked the court.\n\nThey find the racket beside a bench. Nobody updated the record when it was taken out. Reading the number correctly did not tell the computer where the racket really was. Their list described what people had recorded, not everything happening in the room.\n\nThe club decides to add a simple step when taking or returning equipment. Students will update the record and check the number on the actual item. They also keep a way to search by number when a label is difficult to scan.\n\nBefore leaving, Yuta puts the racket on its shelf. He likes the little beep from the scanner, yet he no longer thinks it means that every detail is correct. The code can help him find information. People still need to keep that information connected to the real object.",
+    "ja": "月曜日の午後、ユウタは学校のスポーツクラブで用具の整理を手伝います。先生はパソコンに簡単な一覧を作りました。ラケットにはそれぞれ番号と小さなバーコードのラベルがあります。ユウタは、黒い線がどうしてパソコンにたくさんのことを伝えられるのか知りたくなります。\n\n先生はラベルを一つ読み取らせてくれます。画面に記録が現れます。ラケットの番号、色、いつもの棚が表示されています。ユウタは、その言葉がすべて線の中に隠れていると思います。先生は、このラベルに入っているのは番号だけで、プログラムがその番号を使い、対応する記録を探すのだと説明します。\n\nこの学校と仕組みは架空です。この例は、コンピューターが読める識別番号を運ぶという、バーコードのよくある使い方を示しています。詳しい情報は、データベースと呼ばれる別の記録の集まりに保存できます。コードの種類によって入る情報は違うので、どのコードもこの例と全く同じように働くわけではありません。\n\nユウタは、ラケットのいつもの棚が変わったことに気づきます。新しいネットの場所を作るため、先週移したのです。新しいシールが必要かと尋ねます。先生は、記録の棚の情報を変えればよいと言います。ラケットの番号は同じままです。\n\n二人は一覧を更新し、もう一度読み取ります。画面には新しい棚が表示されます。シール自体は変わっていません。ユウタには仕組みの二つの部分がわかり始めます。ラベルは記録を選ぶ助けとなり、記録には変更できる詳しい情報が入っているのです。\n\nその後、別の生徒が、印刷した一覧から別のラケットのバーコードを読み取ります。画面によると下の棚にあるはずですが、棚は空です。ユウタはパソコンを見つめ、別の答えを待ちます。先生は、誰かがコートを見たか尋ねます。\n\nラケットはベンチの横にありました。持ち出したとき、誰も記録を更新していなかったのです。番号を正しく読み取れても、本当の場所がパソコンにわかるわけではありません。一覧が示していたのは人が記録したことであって、室内で起きていることのすべてではありません。\n\nクラブは用具を持ち出したり戻したりするときに、簡単な手順を加えることにします。生徒は記録を更新し、実物の番号も確認します。また、ラベルを読み取りにくいときに番号で検索する方法も残します。\n\n帰る前、ユウタはラケットを棚に置きます。スキャナーの小さな音は気に入っていますが、すべての情報が正しいという意味だとは、もう思っていません。コードは情報を見つける助けになります。その情報を実物と結びつけておくには、人の働きも必要なのです。",
+    "vocab": [
+      [
+        "equipment",
+        "用具、設備。活動に使う道具をまとめて表し、通常は数えられない名詞。",
+        "The club keeps its equipment in this room."
+      ],
+      [
+        "barcode",
+        "バーコード。線などのパターンで、機械が読み取れる情報を表したもの。",
+        "Each racket has a small barcode label."
+      ],
+      [
+        "record",
+        "記録。一つの物や出来事について保存した情報を指す。",
+        "The record shows the racket's usual shelf."
+      ],
+      [
+        "database",
+        "データベース。情報を探したり更新したりできるように整理した記録の集まり。",
+        "The program finds the number in a database."
+      ],
+      [
+        "update",
+        "更新する。情報を今の状態に合わせて新しくすること。",
+        "Students update the record when they return a racket."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-11-30-0700.jpg",
+    "image_alt": "体育用具室でラケットのバーコードとパソコンの記録を確認する生徒と先生"
+  },
+  {
     "date": "2026-11-29",
     "category": "科学",
     "title": "[17:00] The Sky Is Not a Live Picture",
