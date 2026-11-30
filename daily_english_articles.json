@@ -2,6 +2,44 @@
   {
     "date": "2026-11-30",
     "category": "AI・テクノロジー",
+    "title": "[17:00] Why Ten Came Before Two",
+    "ja_title": "なぜ10が2より先に並んだのか",
+    "en": "Emi prepares a small online gallery of a pottery workshop. She names her photographs photo1, photo2, and so on, following the order in which a bowl was made. When her classmate's gallery program sorts the names, photo10 appears before photo2. The finished bowl suddenly interrupts the pictures of wet clay.\n\nEmi thinks a photograph has been lost or damaged. Her classmate Ryo asks her to count the files first. They are all present, and each image opens correctly. The problem concerns the order of the labels, rather than the contents of the pictures.\n\nIn this fictional program, the names are compared as text. After the common beginning, the character 1 comes before the character 2. Therefore, a name beginning with photo10 can come before photo2. The program has not decided that ten is a smaller number than two. It is applying a different kind of comparison.\n\nRyo explains that this behavior can occur when a program uses a simple text sort. It is not how every photo application organizes files. Some applications recognize numbers inside names, while others offer sorting by dates or separate numerical fields. The selected rule matters as much as the visible names.\n\nEmi suggests adding a zero before each single digit: photo01, photo02, and so on. For their twelve pictures, this gives the numbered parts equal lengths and makes this text order match the intended sequence. They test the names in a copy of the gallery before changing the original collection.\n\nThe method has limits. If the collection grows beyond the chosen number of digits, the naming plan may need to change. Ryo suggests storing a separate sequence number and comparing it numerically. That would express the intended order directly, instead of depending on the appearance of each filename.\n\nThey also discuss sorting by the time each picture was taken. That sounds convenient, but Emi has added a close-up photographed the following day. She wants it beside the earlier picture of the same stage. Capture time and teaching order answer different questions, so one cannot automatically replace the other.\n\nThe team chooses a sequence number for the gallery and keeps the original filenames. After testing the revised display, they follow the process from the first lump of clay to the finished bowl. Emi checks the pictures themselves, not just the list of numbers.\n\nThe strange placement of photo10 has become a useful lesson. Data can be complete while its presentation tells the wrong story. Before asking whether a computer sorted correctly, it helps to ask which order we wanted and whether we gave the program a rule that actually describes it.",
+    "ja": "エミは陶芸教室の小さなオンライン写真集を準備しています。器が作られた順に、写真へphoto1、photo2と名前をつけます。ところが同級生の写真表示プログラムで名前順に並べると、photo10がphoto2より先に現れます。湿った粘土の写真の途中に、完成した器が突然入り込みます。\n\nエミは、写真が消えたり壊れたりしたと思います。同級生のリョウは、まずファイルを数えてみようと言います。すべてそろっていて、どの画像も正しく開けます。問題は写真の中身ではなく、名前の順番にあります。\n\nこの架空のプログラムでは、名前を文字として比較しています。共通の書き出しの後では、文字の1は文字の2より先です。そのため、photo10で始まる名前がphoto2より先になることがあります。プログラムが十は二より小さいと判断したわけではありません。別の種類の比較を適用しているのです。\n\nリョウは、プログラムが単純な文字順の並べ替えを使うと、この動きが起こりうると説明します。すべての写真アプリがこう整理するわけではありません。名前の中の数字を認識するものも、日付や別の数値項目で並べるものもあります。見える名前と同じくらい、選んだ規則が重要です。\n\nエミは、一桁の数字の前にゼロを加え、photo01、photo02などにしてはどうかと提案します。今回の十二枚なら、数字部分の長さがそろい、この文字順と意図した順序が一致します。元の写真の集まりを変える前に、写真集のコピーで試します。\n\nこの方法には限界があります。決めた桁数を超えて写真が増えれば、命名の計画を変える必要があるかもしれません。リョウは別の順序番号を保存し、数値として比較する方法を提案します。ファイル名の見た目に頼らず、意図する順番を直接表せます。\n\n撮影時刻で並べる方法も話し合います。便利そうですが、エミは翌日に撮った接写を追加しています。同じ工程を写した前日の写真の横に置きたいのです。撮影時刻と教えるための順番は別の問いに答えるので、自動的に置き換えられるものではありません。\n\n二人は写真集用の順序番号を選び、元のファイル名は残します。修正した表示を試し、最初の粘土の塊から完成した器までたどります。エミは番号の一覧だけでなく、写真そのものを確認します。\n\nphoto10の不思議な位置が、役立つ学びになりました。データが全部そろっていても、見せ方によっては違う物語を伝えてしまいます。コンピューターが正しく並べたかを尋ねる前に、どんな順番を望み、それを本当に表す規則を渡したかを考えると役立ちます。",
+    "vocab": [
+      [
+        "sort",
+        "並べ替える、分類する。ここでは指定した規則に従ってデータを順に並べること。",
+        "The program sorts the filenames as text."
+      ],
+      [
+        "numerically",
+        "数値として、数の大小に従って。数字を文字の並びではなく量として比べる場合に使う。",
+        "They compare the sequence numbers numerically."
+      ],
+      [
+        "sequence",
+        "順序、連続した並び。作業の工程や物語の展開などの順番を表す。",
+        "The photographs show the sequence of making a bowl."
+      ],
+      [
+        "digit",
+        "数字の一桁。例えば10は二つのdigitから成る。",
+        "They add a zero before each single digit."
+      ],
+      [
+        "depend on",
+        "〜に依存する、〜次第である。結果が条件や方法によって変わることを説明する。",
+        "The displayed order depends on the comparison rule."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-11-30-1700.jpg",
+    "image_alt": "陶芸の工程写真とパソコンの写真一覧を見比べ、順番を確認する二人の生徒"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "AI・テクノロジー",
     "title": "[12:00] The Sentence That Was Not My Memory",
     "ja_title": "私の記憶とは違った一文",
     "en": "Nana is writing about her walk to school. She types the beginning of a sentence about the wind. Her writing app offers a smooth ending: the wind was cold and strong. She nearly accepts it. Then she remembers the actual morning. The air was gentle, and it carried the smell of fresh bread.\n\nShe removes the suggestion and writes about the bakery near the bridge. Her new sentence takes longer, but it describes something she noticed. The app's ending was not strange English. It simply belonged to a different possible morning, rather than the one she wanted to describe.\n\nThis is an imaginary writing scene. It helps explain the difference between a possible continuation and a personal memory. A language model estimates how pieces of text may fit together, using patterns learned during training and the context it is given. That can support useful suggestions without making every suggestion true of the writer's experience.\n\nNana asks her teacher whether ignoring the suggestion means the tool has failed. The teacher says that a suggestion is something to consider, not an instruction she must follow. Sometimes a familiar expression is exactly what a writer needs. At other times, it can pull a sentence away from the detail that matters.\n\nTo compare, the teacher asks three students to finish the same short beginning. One writes about leaves moving across a road. Another describes a kite. Nana mentions bread. The beginning alone does not contain enough information to choose which event happened to which student. Their different memories supply the missing details.\n\nNana then tries using the app for a smaller task. She has already chosen her meaning, but she is unsure how to connect two sentences. She reads a suggested connection and checks whether it keeps the relationship she intends. This time, she finds the help useful and keeps part of it.\n\nShe still reads the whole paragraph afterward. A sentence can sound natural on its own and fit poorly with what comes before it. She checks who did each action, when it happened, and whether the paragraph still describes her walk. The final check concerns meaning as well as grammar.\n\nNana uses a dictionary, asks her teacher questions, and considers the app's ideas. What matters is that she remains involved in choosing what the finished text says.\n\nWhen she reads her paragraph aloud, her friend recognizes the bakery. They talk about its warm window on winter mornings. Nana is pleased that the writing started a real conversation. A smooth ending was available quickly; the detail she chose gave the sentence a place in her life.",
