@@ -2,6 +2,44 @@
   {
     "date": "2026-11-30",
     "category": "AI・テクノロジー",
+    "title": "[12:00] The Sentence That Was Not My Memory",
+    "ja_title": "私の記憶とは違った一文",
+    "en": "Nana is writing about her walk to school. She types the beginning of a sentence about the wind. Her writing app offers a smooth ending: the wind was cold and strong. She nearly accepts it. Then she remembers the actual morning. The air was gentle, and it carried the smell of fresh bread.\n\nShe removes the suggestion and writes about the bakery near the bridge. Her new sentence takes longer, but it describes something she noticed. The app's ending was not strange English. It simply belonged to a different possible morning, rather than the one she wanted to describe.\n\nThis is an imaginary writing scene. It helps explain the difference between a possible continuation and a personal memory. A language model estimates how pieces of text may fit together, using patterns learned during training and the context it is given. That can support useful suggestions without making every suggestion true of the writer's experience.\n\nNana asks her teacher whether ignoring the suggestion means the tool has failed. The teacher says that a suggestion is something to consider, not an instruction she must follow. Sometimes a familiar expression is exactly what a writer needs. At other times, it can pull a sentence away from the detail that matters.\n\nTo compare, the teacher asks three students to finish the same short beginning. One writes about leaves moving across a road. Another describes a kite. Nana mentions bread. The beginning alone does not contain enough information to choose which event happened to which student. Their different memories supply the missing details.\n\nNana then tries using the app for a smaller task. She has already chosen her meaning, but she is unsure how to connect two sentences. She reads a suggested connection and checks whether it keeps the relationship she intends. This time, she finds the help useful and keeps part of it.\n\nShe still reads the whole paragraph afterward. A sentence can sound natural on its own and fit poorly with what comes before it. She checks who did each action, when it happened, and whether the paragraph still describes her walk. The final check concerns meaning as well as grammar.\n\nNana uses a dictionary, asks her teacher questions, and considers the app's ideas. What matters is that she remains involved in choosing what the finished text says.\n\nWhen she reads her paragraph aloud, her friend recognizes the bakery. They talk about its warm window on winter mornings. Nana is pleased that the writing started a real conversation. A smooth ending was available quickly; the detail she chose gave the sentence a place in her life.",
+    "ja": "ナナは登校中の散歩道について書いています。風についての文の書き出しを入力すると、文章作成アプリが自然な続きを提案します。風は冷たく強かった、という内容です。採用しかけますが、本当の朝を思い出します。空気は穏やかで、焼きたてのパンの香りを運んでいました。\n\nナナは提案を消し、橋の近くのパン屋について書きます。新しい文には時間がかかりますが、自分が気づいたことを表せます。アプリの続きは不自然な英語ではありません。ただ、書きたい朝ではなく、別の、あり得る朝に当てはまるものでした。\n\nこれは架空の作文の場面です。あり得る続きと個人の記憶の違いを説明する例になります。言語モデルは、学習で得たパターンと与えられた文脈を使って、文章の断片がどうつながりそうかを推定します。それによって役立つ提案ができても、すべてが書き手の経験に当てはまるとは限りません。\n\nナナは、提案を使わなければ道具が失敗したことになるのか、先生に尋ねます。先生は、提案は検討するもので、必ず従う指示ではないと答えます。よくある表現が、書き手の求めるものにぴったりな場合もあります。一方で、大切な細部から文を遠ざけてしまうこともあります。\n\n比較するため、先生は三人の生徒に、同じ短い書き出しを完成させてもらいます。一人は道路を渡って動く葉について書き、別の一人は凧について書きます。ナナはパンに触れます。書き出しだけには、どの出来事が誰に起きたかを決めるだけの情報がありません。それぞれの記憶が、足りない細部を補います。\n\n次にナナは、もっと小さな作業でアプリを使ってみます。意味はすでに決めていますが、二つの文のつなぎ方に迷っています。提案されたつなぎ方を読み、自分の意図する関係が保たれるかを確認します。今度は役立つと感じ、一部を残します。\n\nそれでも、その後に段落全体を読みます。一文だけなら自然に聞こえても、前の内容とうまく合わないことがあります。誰が何をしたか、いつ起きたか、まだ自分の登校の様子を表しているかを確認します。最後の確認では、文法だけでなく意味も大切です。\n\nナナは辞書を使い、先生に質問し、アプリの案も検討します。大切なのは、完成した文章が何を伝えるかを選ぶ作業に、自分も関わり続けることです。\n\n段落を声に出して読むと、友達はそのパン屋だとわかります。二人は冬の朝の温かな窓について話します。ナナは文章が実際の会話のきっかけになってうれしく思います。自然な続きはすぐに得られましたが、自分で選んだ細部が、その文を自分の暮らしに結びつけました。",
+    "vocab": [
+      [
+        "continuation",
+        "続き、継続する部分。文章や物語の後に続く内容を指す。",
+        "The app offers a possible continuation of the sentence."
+      ],
+      [
+        "context",
+        "文脈、前後の情報。言葉の意味や適切な続きを考える手がかりになる。",
+        "A language model uses the context it is given."
+      ],
+      [
+        "intend",
+        "意図する、〜するつもりである。伝えたい意味や予定した行動を説明する。",
+        "She checks whether the sentence says what she intends."
+      ],
+      [
+        "on its own",
+        "それだけで、単独では。他の文や情報から切り離した場合を表す。",
+        "The sentence sounds natural on its own."
+      ],
+      [
+        "remain involved",
+        "関わり続ける。判断や作業を完全に任せず、参加を続けるときに使う。",
+        "Nana remains involved in choosing the final words."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-11-30-1200.jpg",
+    "image_alt": "パン屋の記憶を思い出しながら、文章の提案を検討する教室の生徒"
+  },
+  {
+    "date": "2026-11-30",
+    "category": "AI・テクノロジー",
     "title": "[07:00] The Code and the Missing Racket",
     "ja_title": "コードと見つからないラケット",
     "en": "On Monday afternoon, Yuta helps his school's sports club organize its equipment. The teacher has made a simple computer list. Each racket has its own number and a small barcode label. Yuta wants to know how the dark lines can tell a computer so much.\n\nThe teacher lets him scan one label. A record appears on the screen. It shows the racket's number, color, and usual shelf. Yuta thinks that all those words must be hidden in the lines. His teacher explains that their label contains only the number. The program uses it to find the matching record.\n\nThis school and its system are imaginary. The example shows one common use of a barcode: carrying an identifier that a computer can read. More information can be kept in a separate collection of records, called a database. Different kinds of codes can carry different information, so not every code works exactly like this one.\n\nYuta notices that the racket's usual shelf has changed. The club moved it last week to make room for a new net. He asks whether they need a new sticker. The teacher says they can change the shelf in the record. The racket still has the same number.\n\nThey update the list and scan again. The screen now shows the new shelf. Nothing has changed on the sticker. Yuta begins to see the two parts of the system: the label helps them choose a record, and the record holds details they can change.\n\nLater, another student scans a second racket's barcode from their printed list. The screen says that racket should be on the lower shelf, but the shelf is empty. Yuta looks at the computer, waiting for another answer. The teacher asks whether anyone has checked the court.\n\nThey find the racket beside a bench. Nobody updated the record when it was taken out. Reading the number correctly did not tell the computer where the racket really was. Their list described what people had recorded, not everything happening in the room.\n\nThe club decides to add a simple step when taking or returning equipment. Students will update the record and check the number on the actual item. They also keep a way to search by number when a label is difficult to scan.\n\nBefore leaving, Yuta puts the racket on its shelf. He likes the little beep from the scanner, yet he no longer thinks it means that every detail is correct. The code can help him find information. People still need to keep that information connected to the real object.",
