@@ -2,6 +2,44 @@
   {
     "date": "2026-12-01",
     "category": "投資・経済",
+    "title": "[12:00] The First Poster and the Next Nine",
+    "ja_title": "最初のポスターと、その次の九枚",
+    "en": "Nana's class was preparing a small winter concert. She and her friend Leo visited a print shop to order posters. They had designed a picture of a violin, but they had not decided how many copies they needed.\n\nThe shopkeeper gave them a simple price: a setup fee of 1,000 yen for the order, plus 100 yen for each poster. The setup fee would be the same whether they ordered five or ten copies. There were no other charges in this example.\n\n\"Five posters will cost 1,500 yen,\" Nana said. \"That means 300 yen each.\"\n\nLeo checked the price for ten posters. The total would be 2,000 yen, or 200 yen each. He looked surprised. \"Does the shop lose money when it prints more?\"\n\nThe shopkeeper shook her head. Their bill did not show everything about the shop's business, so it could not tell them her profit. However, it could show them why their average payment changed.\n\nFor this order, the setup fee was a fixed part of their bill. It did not increase when they changed the number from five to ten. The printing charge was the variable part: more copies meant a higher printing charge.\n\nWhen they divided the whole bill by the number of posters, they spread the same setup fee across more copies. That made the average payment smaller. It did not make the total payment smaller. Moving from five posters to ten still required another 500 yen.\n\n\"Then twenty posters must be an even better choice,\" Leo suggested.\n\n\"Only if we need them,\" Nana replied.\n\nThey returned to school and asked where posters could be displayed. There were eight approved noticeboards. Their teacher also wanted two copies for the concert entrance. Ten posters would have a clear purpose. Twenty would leave half the order without a planned place.\n\nNana wrote two questions in her notebook: What will we pay altogether? How much will each copy cost on average? Both numbers were useful, but they answered different questions.\n\nThe classmates chose ten posters. The lower average payment helped them understand the price, while the list of display locations helped them choose the quantity.\n\nOn concert day, Leo put the final poster beside the entrance. He smiled at Nana. \"The first copy carries a lot of preparation with it.\"\n\n\"Yes,\" she said. \"But understanding that doesn't mean we should keep ordering copies forever.\"",
+    "ja": "ナナのクラスは小さな冬のコンサートを準備していました。ナナは友人のレオと、ポスターを注文するために印刷店を訪ねました。バイオリンの絵はデザインしていましたが、何枚必要かはまだ決めていませんでした。\n\n店主が示した料金は単純でした。注文の準備料金が1,000円で、それにポスター1枚につき100円が加わります。5枚でも10枚でも準備料金は同じです。この例では、ほかに料金はかかりません。\n\n「5枚なら1,500円ね」とナナは言いました。「つまり1枚当たり300円。」\n\nレオは10枚の場合を計算しました。合計は2,000円で、1枚当たり200円です。彼は驚いた顔をしました。「たくさん印刷すると、お店は損をするのかな。」\n\n店主は首を横に振りました。二人の請求額だけでは店の経営にかかわるすべては分からないので、店の利益は判断できません。ただし、二人の平均支払額が変わる理由は分かります。\n\n今回の注文では、準備料金は請求額の固定部分でした。枚数を5枚から10枚に変えても増えません。印刷料金は変動部分です。枚数が増えると印刷料金も高くなります。\n\n請求額全体をポスターの枚数で割ると、同じ準備料金を、より多くの枚数に分けて負担することになります。そのため平均支払額が小さくなりました。支払総額が小さくなったわけではありません。5枚から10枚に増やすには、やはり追加で500円必要でした。\n\n「それなら20枚はもっといい選択だね」とレオは提案しました。\n\n「必要ならね」とナナは答えました。\n\n二人は学校に戻り、ポスターをどこに掲示できるか尋ねました。許可された掲示板は8か所ありました。先生はさらに、コンサートの入口用に2枚欲しいと言いました。10枚なら使い道がはっきりしています。20枚では、注文した半分の掲示場所が決まっていないことになります。\n\nナナはノートに二つの質問を書きました。「全部でいくら支払うのか」「1枚当たりの平均額はいくらか」。どちらの数字も役立ちますが、答える問いは異なります。\n\nクラスのみんなは10枚を選びました。平均支払額が低くなる理由を知ることで料金を理解でき、掲示場所の一覧によって必要な枚数を選べました。\n\nコンサート当日、レオは最後のポスターを入口の横に貼りました。そしてナナに笑いかけました。「最初の1枚には、たくさんの準備が含まれているんだね。」\n\n「そうね」とナナは言いました。「でも、それが分かるからといって、いつまでも追加注文すればいいわけじゃないわ。」",
+    "vocab": [
+      [
+        "setup fee",
+        "準備料金。作業や注文を始めるためにかかる料金を表す。",
+        "The shop charges a setup fee for each order."
+      ],
+      [
+        "whether A or B",
+        "AでもBでも。二つの場合のどちらでも成り立つことを述べる。",
+        "The fee is the same whether we order five or ten copies."
+      ],
+      [
+        "on average",
+        "平均で。合計を個数などで割った値について述べる。",
+        "Each poster costs 200 yen on average."
+      ],
+      [
+        "spread A across B",
+        "AをB全体に分散させる。この本文では費用を複数の品物に分けて負担する意味。",
+        "We spread the setup fee across ten posters."
+      ],
+      [
+        "have a clear purpose",
+        "明確な目的・使い道がある。何のために必要かがはっきりしているときに使う。",
+        "Every poster in our order has a clear purpose."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-01-1200.jpg",
+    "image_alt": "印刷店でバイオリンのポスターを前に、準備料金と印刷枚数について話す生徒二人と店主"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "投資・経済",
     "title": "[07:00] One More Blue Bird",
     "ja_title": "青い鳥をもう一枚",
     "en": "At a small art fair, Ren finds a sticker of a blue bird. He buys one and puts it on his notebook. The bird looks bright against the plain cover. Ren is so pleased that he returns to the table.\n\nHe buys a second sticker for a card he plans to send to his cousin. This one has a job too. Then the seller asks whether he wants a third. Ren looks at his bag and thinks for a moment. He likes the picture, but he cannot think of another place he wants to put it.\n\nThe three stickers have the same design and the same price. Yet Ren does not feel the same about buying each one. The first changed his notebook. The second will decorate a card. A third would probably stay in a drawer. For him, that extra sticker adds less enjoyment.\n\nRen and this fair are imaginary, but the question is useful. When we already have something, how much does one more add? Economists call the extra satisfaction from one more item marginal utility. The words are difficult, but the idea begins with a small question about an additional thing.\n\nRen's sister Mai arrives at the table. She has no blue bird sticker, and she wants one for her pencil case. Ren notices that she is as excited as he was earlier. His own lack of interest in a third sticker does not mean the picture has become less beautiful for everyone.\n\nHe tells Mai about the card for their cousin. She suggests making several cards for a class project. Ren says that would be a different plan. If he had a clear use for more stickers, he might want them more. What he already owns and what he plans to do both matter.\n\nThe seller also has a sheet of flower stickers. Ren enjoys looking at them, but he does not have to choose something else just because he has stopped buying birds. He decides to keep the rest of his money for now. Mai chooses one bird and thanks the seller.\n\nAt home, Ren writes his cousin's name on the card and adds the second sticker. He still likes both birds he bought. Wanting the third less does not take away his enjoyment of the first two. Total enjoyment and the enjoyment added by one more are different ideas.\n\nBefore putting his notebook away, he looks at its blue bird again. He has learned to ask more than whether he likes something. He can also ask how much another one would add to what he already has.",
