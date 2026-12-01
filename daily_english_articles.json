@@ -2,6 +2,44 @@
   {
     "date": "2026-12-01",
     "category": "投資・経済",
+    "title": "[17:00] The Light Beyond the Collection Box",
+    "ja_title": "募金箱の向こうに届く光",
+    "en": "On her way home from evening practice, Aya always slowed down beside a narrow neighborhood path. A broken lamp left its middle section dark. At a residents' meeting, she suggested replacing it. Everyone seemed to welcome the idea, yet the collection box remained almost empty.\n\n\"If everyone wants the light, why is paying for it so difficult?\" she asked her grandfather.\n\nHe suggested comparing the lamp with a sandwich. When Aya ate a sandwich, nobody else could eat that same sandwich. However, when she walked under a streetlight, its light was still available to the person behind her. Furthermore, it would be difficult to shine the lamp only on people who had contributed.\n\nThese two features help explain the economic idea of a public good. One person's benefit does not reduce what others can receive, and excluding people is difficult. The shared illumination fitted that description, although the physical lamp still needed electricity and maintenance.\n\nAya began to understand the funding problem. Someone might reasonably expect the light to appear even without their own payment. If many people waited for others to contribute, a useful project could remain unfunded. Economists call this the free rider problem.\n\nHowever, her grandfather warned against judging every empty envelope. Some residents had limited incomes. Others rarely used the path, had missed the announcement, or thought the city already covered the expense. The collection box alone could not reveal their reasons.\n\nAt the next meeting, Aya asked questions instead of blaming anyone. Who owned the existing lamp? What work had been approved? Who would pay future electricity bills? The residents discovered that their association was responsible for this particular light, and an approved replacement could use the existing connection.\n\nThey obtained a written estimate and explained both the initial expense and the expected continuing costs. Contributions would remain voluntary, and individual amounts would not be displayed. A neighborhood business offered part of the funding, while several households contributed smaller sums. Together, they reached the agreed target.\n\nThis arrangement would not solve every public funding problem. Different communities might need different rules. Still, it replaced vague expectations with a clear plan.\n\nSeveral weeks later, Aya walked along the path under the new lamp. A visitor she had never met followed a few steps behind her.\n\nThe visitor had never seen the collection box, but the light reached him too. Aya smiled. Sharing the benefit was easy. Organizing the payment had required a different kind of work.",
+    "ja": "夕方の練習から帰る途中、アヤは近所の細い道に差しかかると、いつも足を緩めていました。街灯が壊れ、道の中央部分が暗くなっていたのです。住民の会合で、アヤは交換を提案しました。みんな賛成しているようでしたが、募金箱はほとんど空のままでした。\n\n「みんな明かりを欲しがっているのに、どうして費用を集めるのはこんなに難しいの？」と祖父に尋ねました。\n\n祖父は、街灯をサンドイッチと比べてみようと言いました。アヤがサンドイッチを食べれば、同じサンドイッチをほかの人が食べることはできません。一方、街灯の下をアヤが歩いても、その光は後ろの人も利用できます。さらに、お金を出した人だけを照らすことは難しいでしょう。\n\nこの二つの特徴は、経済学でいう「公共財」を理解する手がかりになります。一人が便益を受けてもほかの人が受けられる分は減らず、人を利用から排除することも難しいのです。みんなを照らす光はこの説明に当てはまりますが、街灯そのものには電気や保守が必要です。\n\nアヤは資金集めの問題が分かってきました。自分がお金を出さなくても明かりはつくだろう、と考える人がいても不思議ではありません。多くの人がほかの人の負担を待てば、役立つ事業にも資金が集まらないかもしれません。経済学ではこれを「フリーライダー問題」と呼びます。\n\nただし祖父は、空の封筒を見て一人ひとりを決めつけないよう注意しました。収入に余裕がない住民もいます。その道をほとんど使わない人、案内を見逃した人、市がすでに費用を負担していると思っていた人もいるでしょう。募金箱だけでは、その理由は分かりません。\n\n次の会合で、アヤは誰かを責める代わりに質問しました。今の街灯は誰の所有物なのか。どんな工事が承認されているのか。これからの電気代は誰が払うのか。住民たちは、この街灯の管理責任は自分たちの自治会にあり、承認された交換工事では既存の電源接続を使えることを確認しました。\n\n見積書を取り、最初に必要な費用と、その後も見込まれる費用の両方を説明しました。寄付は任意のままとし、個人ごとの金額は公表しないことにしました。近所の事業者が一部を提供し、いくつかの世帯も少額ずつ寄付しました。合わせると、合意した目標額に届きました。\n\nこの方法ですべての公共的な資金調達の問題が解決するわけではありません。地域によって必要なルールは違うでしょう。それでも、漠然とした期待は明確な計画に変わりました。\n\n数週間後、アヤは新しい街灯の下を歩きました。数歩後ろには、会ったことのない来訪者がいました。\n\nその人は募金箱を見たこともありませんでしたが、光はその人にも届いていました。アヤはほほえみました。便益を共有するのは簡単でした。支払いをまとめるには、それとは別の働きかけが必要だったのです。",
+    "vocab": [
+      [
+        "contribute",
+        "寄付する・貢献する。contribute to ... で、資金や労力を何に提供するかを表す。",
+        "Several households contributed to the lighting project."
+      ],
+      [
+        "exclude A from B",
+        "AをBから排除する・参加させない。人が便益や活動を利用できない状態にする場合に使う。",
+        "It is difficult to exclude passersby from the benefit of the light."
+      ],
+      [
+        "remain unfunded",
+        "資金がつかないままである。remain＋形容詞で状態が続くことを表す。",
+        "The project could remain unfunded if everyone waited."
+      ],
+      [
+        "cover the expense",
+        "費用を負担する。cover は費用に必要なお金を支払う意味で使える。",
+        "They thought the city would cover the expense."
+      ],
+      [
+        "replace A with B",
+        "AをBに置き換える。変更前のものをA、新しいものをBに置く。",
+        "The meeting replaced vague expectations with a clear plan."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-01-1700.jpg",
+    "image_alt": "夕暮れの住宅街で、新しい街灯の光を共に受けながら歩く少女と来訪者"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "投資・経済",
     "title": "[12:00] The First Poster and the Next Nine",
     "ja_title": "最初のポスターと、その次の九枚",
     "en": "Nana's class was preparing a small winter concert. She and her friend Leo visited a print shop to order posters. They had designed a picture of a violin, but they had not decided how many copies they needed.\n\nThe shopkeeper gave them a simple price: a setup fee of 1,000 yen for the order, plus 100 yen for each poster. The setup fee would be the same whether they ordered five or ten copies. There were no other charges in this example.\n\n\"Five posters will cost 1,500 yen,\" Nana said. \"That means 300 yen each.\"\n\nLeo checked the price for ten posters. The total would be 2,000 yen, or 200 yen each. He looked surprised. \"Does the shop lose money when it prints more?\"\n\nThe shopkeeper shook her head. Their bill did not show everything about the shop's business, so it could not tell them her profit. However, it could show them why their average payment changed.\n\nFor this order, the setup fee was a fixed part of their bill. It did not increase when they changed the number from five to ten. The printing charge was the variable part: more copies meant a higher printing charge.\n\nWhen they divided the whole bill by the number of posters, they spread the same setup fee across more copies. That made the average payment smaller. It did not make the total payment smaller. Moving from five posters to ten still required another 500 yen.\n\n\"Then twenty posters must be an even better choice,\" Leo suggested.\n\n\"Only if we need them,\" Nana replied.\n\nThey returned to school and asked where posters could be displayed. There were eight approved noticeboards. Their teacher also wanted two copies for the concert entrance. Ten posters would have a clear purpose. Twenty would leave half the order without a planned place.\n\nNana wrote two questions in her notebook: What will we pay altogether? How much will each copy cost on average? Both numbers were useful, but they answered different questions.\n\nThe classmates chose ten posters. The lower average payment helped them understand the price, while the list of display locations helped them choose the quantity.\n\nOn concert day, Leo put the final poster beside the entrance. He smiled at Nana. \"The first copy carries a lot of preparation with it.\"\n\n\"Yes,\" she said. \"But understanding that doesn't mean we should keep ordering copies forever.\"",
