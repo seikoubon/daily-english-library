@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-04",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Music in the Other Room",
+    "ja_title": "別の部屋から聞こえた音楽",
+    "en": "On Sunday morning, Miki wanted to play a short piece of music for her brother. She had made it on the family laptop. It was a simple tune, but she was proud of the ending.\n\nShe opened the file and pressed play. The line on the screen began to move. However, the room stayed quiet.\n\n\"Did you save any sound?\" her brother asked.\n\nMiki looked worried. She had listened to the tune the night before. Perhaps she had opened the wrong file. She checked its name, but it was the one she wanted.\n\nThen her brother heard something through the open door. A few soft notes were coming from the next room.\n\nThey walked over and found a small wireless speaker on a shelf. It was playing Miki's music. Their father had used that speaker with the laptop earlier that morning. It was still connected by Bluetooth.\n\nMiki laughed. The music had not disappeared. The computer was sending it somewhere she had not expected.\n\nHer father showed them the laptop's sound settings. There was a choice of output devices. An output device is where the computer sends sound, such as its own speakers, headphones, or a connected speaker.\n\nThe small speaker was selected. Miki paused the music and chose the laptop's own speakers. She kept the volume low and pressed play again. This time, the tune came from the computer in front of them.\n\nHer brother sat down to listen. He liked the ending, too.\n\nMiki had thought that a quiet laptop meant a silent file. But playing a file and choosing where its sound goes are different things. A moving line on the screen did not tell her which speaker she would hear.\n\nShe wrote a short reminder in her notebook: check the file, the volume, and the output. The controls might look different on another computer, so she would look for the sound settings rather than remember only one button.\n\nThis would not solve every sound problem. A speaker might be turned off, or a connection might fail. Today, though, the sound was simply going to the wrong place.\n\nBefore closing the laptop, Miki tested a second short tune. She heard it from the speakers she had chosen. Then she stopped it.\n\n\"Now I know where my music is going,\" she said.\n\nHer brother pointed toward the next room. \"And Dad can read his book in peace.\"\n\nMiki smiled and lowered the laptop's volume a little more.",
+    "ja": "日曜日の朝、ミキは短い曲を弟に聞かせたいと思いました。家族のノートパソコンで作った曲です。簡単なメロディーでしたが、最後の部分を気に入っていました。\n\nファイルを開き、再生ボタンを押しました。画面の線が動き始めました。でも、部屋は静かなままでした。\n\n「音も保存したの？」と弟が尋ねました。\n\nミキは心配になりました。昨夜はその曲を聞いていました。違うファイルを開いたのでしょうか。名前を確かめましたが、聞きたいファイルで合っていました。\n\nそのとき、弟が開いたドアの向こうから何かを聞きつけました。隣の部屋から、小さな音でいくつかの音符が聞こえてきました。\n\n二人が行ってみると、棚に小さなワイヤレススピーカーがありました。ミキの曲を流しています。父親がその朝、先にそのスピーカーをパソコンにつないで使っていたのです。Bluetoothでまだ接続されていました。\n\nミキは笑いました。音楽は消えていませんでした。パソコンが、予想していなかった場所へ送っていたのです。\n\n父親は二人にパソコンのサウンド設定を見せました。出力機器を選べるようになっていました。出力機器とは、パソコン自身のスピーカー、ヘッドホン、接続したスピーカーなど、パソコンが音を送る先のことです。\n\n小さなスピーカーが選ばれていました。ミキは曲を一時停止し、パソコン自身のスピーカーを選びました。音量を小さくしたまま、もう一度再生しました。今度は、目の前のパソコンから曲が流れました。\n\n弟は座って聞きました。弟も最後の部分を気に入りました。\n\nミキは、パソコンが静かなら、ファイルも無音なのだと思っていました。でも、ファイルを再生することと、音の行き先を選ぶことは別です。画面の線が動いても、どのスピーカーから聞こえるかまでは分かりませんでした。\n\nノートに短い覚え書きをしました。「ファイル、音量、出力先を確認する」。ほかのパソコンでは操作部分の見た目が違うかもしれないので、一つのボタンだけを覚えるのではなく、サウンド設定を探すことにしました。\n\nこれですべての音の問題が解決するわけではありません。スピーカーの電源が切れていたり、接続に失敗したりすることもあります。でも今日は、単に違う場所へ音が送られていたのでした。\n\nパソコンを閉じる前に、ミキはもう一つ短い曲を試しました。選んだスピーカーから聞こえました。それから再生を止めました。\n\n「これで、音楽がどこへ行くか分かるわ」と言いました。\n\n弟は隣の部屋を指しました。「それに、お父さんも静かに本が読めるね。」\n\nミキはほほえみ、パソコンの音量をもう少し下げました。",
+    "vocab": [
+      [
+        "press play",
+        "再生ボタンを押す。音楽や動画などを再生し始めるときに使う。",
+        "She pressed play to listen to her tune."
+      ],
+      [
+        "be proud of",
+        "〜を誇りに思う・満足している。自分や人の成果をうれしく感じるときに使う。",
+        "Miki was proud of the ending."
+      ],
+      [
+        "output device",
+        "出力機器。パソコンが音などを送り出す先の機器を表す。",
+        "She chose the laptop's speakers as the output device."
+      ],
+      [
+        "rather than",
+        "〜ではなく・〜するより。二つの選択を比べて一方を選ぶときに使う。",
+        "She checked the settings rather than opening a new file."
+      ],
+      [
+        "in peace",
+        "静かに・邪魔されずに。落ち着いて何かをできる状態を表す。",
+        "Dad could read his book in peace."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-04-0700.jpg",
+    "image_alt": "隣室のワイヤレススピーカーを確かめ、パソコンの音の出力先を家族で選ぶ様子"
+  },
+  {
     "date": "2026-12-03",
     "category": "文化・社会",
     "title": "[17:00] The Volunteer Who Could Say No",
