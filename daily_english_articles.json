@@ -2,6 +2,44 @@
   {
     "date": "2026-12-04",
     "category": "AI・テクノロジー",
+    "title": "[12:00] The Empty Cell Was Not a Zero",
+    "ja_title": "空欄はゼロではなかった",
+    "en": "Hana's nature club kept a small notebook beside the classroom window. On each observation day, a student watched the garden for ten minutes and recorded how many birds they saw. At the end of the week, Hana put the results into an Excel spreadsheet.\n\nThere were four planned observation days. The notebook showed four birds on Monday, zero on Tuesday, and eight on Wednesday. Thursday's space was empty because the class had been away on a trip.\n\nHana entered 4, 0, and 8. Then she filled Thursday's empty cell with another zero. It made the table look complete. When she used the AVERAGE function on those four cells, the result was 3.\n\nHer friend Ren checked the notebook. \"Did anyone look for birds on Thursday?\" he asked.\n\n\"No,\" Hana replied. \"But there wasn't a number.\"\n\n\"Then we don't know what someone would have seen.\"\n\nHana realized that she had turned missing information into a result. Tuesday's zero meant that a student had watched and seen no birds. Thursday's blank meant that nobody had made the planned observation. The two days told different stories.\n\nShe removed the zero she had added for Thursday and left that count cell empty. In a separate notes column, she wrote that the observation had not taken place. The average changed to 4.\n\nRen explained that Excel's AVERAGE function ignores truly empty cells in the selected range, but includes cells containing zero. The calculation now used three recorded numbers. Their total was twelve, divided by three observations.\n\nHana wondered whether she should also remove Tuesday's zero. Ren shook his head. That was a real result. Removing it would leave only four and eight, making the average six and hiding a day when no birds were seen.\n\nThey gave the result a careful description: an average of four birds seen per ten-minute observation, based on three observations. It was not a count of every bird living in the garden. It also did not tell them Thursday's missing result.\n\nBefore sharing the table, Hana added a short explanation of how the club recorded its observations. She kept the notebook so another member could check the entries.\n\nThe spreadsheet could calculate quickly, but it could not decide what a missing entry meant without the people using it. Filling every space was not always an improvement.\n\nHana looked at Thursday's empty cell again. It no longer seemed unfinished. With the note beside it, the space showed exactly what the club knew—and what it did not.",
+    "ja": "ハナの自然クラブは、教室の窓のそばに小さなノートを置いていました。観察日には、生徒が庭を10分間眺め、見えた鳥の数を記録します。週の終わりに、ハナは結果をExcelの表に入力しました。\n\n観察予定日は4日ありました。ノートには、月曜日は4羽、火曜日は0羽、水曜日は8羽と書かれていました。木曜日はクラスで校外へ出かけていたので、記入欄は空いていました。\n\nハナは4、0、8と入力しました。それから木曜日の空のセルにもゼロを入れました。そのほうが表が完成したように見えたのです。4つのセルにAVERAGE関数を使うと、結果は3になりました。\n\n友達のレンがノートを確認しました。「木曜日は誰か鳥を探したの？」と尋ねました。\n\n「ううん」とハナは答えました。「でも、数字がなかったから。」\n\n「それなら、誰かが見ていたら何羽見えたかは分からないよね。」\n\nハナは、足りない情報を一つの結果に変えてしまったと気づきました。火曜日のゼロは、生徒が観察したけれど鳥が見えなかったことを意味します。木曜日の空欄は、予定の観察を誰も行わなかったことを意味します。二つの日が伝えることは違っていました。\n\n木曜日に追加したゼロを消し、その数のセルは空欄にしました。別の備考欄には、観察を行わなかったと書きました。平均は4に変わりました。\n\nレンは、ExcelのAVERAGE関数では、選んだ範囲にある本当に空のセルは除外され、ゼロが入ったセルは含まれると説明しました。今度の計算では、記録された三つの数字が使われています。合計12を、観察3回で割ったのです。\n\nハナは、火曜日のゼロも消すべきだろうかと考えました。レンは首を横に振りました。それは実際の結果です。消すと4と8だけが残り、平均は6となって、鳥が見えなかった日を隠してしまいます。\n\n二人は結果を慎重に説明しました。「観察3回に基づき、10分間の観察1回当たり、見えた鳥は平均4羽」。庭に住むすべての鳥を数えたものではありません。木曜日の未記録の結果が分かるわけでもありません。\n\n表を共有する前に、ハナはクラブの観察の記録方法を短く説明しました。ほかの部員が入力内容を確かめられるよう、ノートも取っておきました。\n\n表計算は素早く計算できます。でも、使う人たちの情報なしに、未記入が何を意味するかを決めることはできません。すべての空間を埋めることが、いつも改善になるとは限りません。\n\nハナは、木曜日の空のセルをもう一度見ました。もう未完成には見えませんでした。横に説明があることで、その空間は、クラブが分かっていることと分かっていないことを正確に示していました。",
+    "vocab": [
+      [
+        "record an observation",
+        "観察結果を記録する。record は情報を後で確認できるように残す動詞。",
+        "The students recorded each observation in a notebook."
+      ],
+      [
+        "fill A with B",
+        "AをBで埋める。空間や容器だけでなく、セルへの入力にも使う。",
+        "Hana filled the empty cell with a zero."
+      ],
+      [
+        "take place",
+        "行われる・起きる。行事や活動が実施されたことを表す。",
+        "The planned observation did not take place."
+      ],
+      [
+        "be based on",
+        "〜に基づいている。判断や計算の根拠となる情報を示す。",
+        "The average was based on three observations."
+      ],
+      [
+        "entry",
+        "記入内容・入力項目。ノートや表に記録された一件分の情報を表す。",
+        "Ren checked each entry against the notebook."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-04-1200.jpg",
+    "image_alt": "鳥の観察ノートと表計算の空欄を見比べ、未記録とゼロの違いを確かめる生徒二人"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "AI・テクノロジー",
     "title": "[07:00] The Music in the Other Room",
     "ja_title": "別の部屋から聞こえた音楽",
     "en": "On Sunday morning, Miki wanted to play a short piece of music for her brother. She had made it on the family laptop. It was a simple tune, but she was proud of the ending.\n\nShe opened the file and pressed play. The line on the screen began to move. However, the room stayed quiet.\n\n\"Did you save any sound?\" her brother asked.\n\nMiki looked worried. She had listened to the tune the night before. Perhaps she had opened the wrong file. She checked its name, but it was the one she wanted.\n\nThen her brother heard something through the open door. A few soft notes were coming from the next room.\n\nThey walked over and found a small wireless speaker on a shelf. It was playing Miki's music. Their father had used that speaker with the laptop earlier that morning. It was still connected by Bluetooth.\n\nMiki laughed. The music had not disappeared. The computer was sending it somewhere she had not expected.\n\nHer father showed them the laptop's sound settings. There was a choice of output devices. An output device is where the computer sends sound, such as its own speakers, headphones, or a connected speaker.\n\nThe small speaker was selected. Miki paused the music and chose the laptop's own speakers. She kept the volume low and pressed play again. This time, the tune came from the computer in front of them.\n\nHer brother sat down to listen. He liked the ending, too.\n\nMiki had thought that a quiet laptop meant a silent file. But playing a file and choosing where its sound goes are different things. A moving line on the screen did not tell her which speaker she would hear.\n\nShe wrote a short reminder in her notebook: check the file, the volume, and the output. The controls might look different on another computer, so she would look for the sound settings rather than remember only one button.\n\nThis would not solve every sound problem. A speaker might be turned off, or a connection might fail. Today, though, the sound was simply going to the wrong place.\n\nBefore closing the laptop, Miki tested a second short tune. She heard it from the speakers she had chosen. Then she stopped it.\n\n\"Now I know where my music is going,\" she said.\n\nHer brother pointed toward the next room. \"And Dad can read his book in peace.\"\n\nMiki smiled and lowered the laptop's volume a little more.",
