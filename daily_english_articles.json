@@ -2,6 +2,44 @@
   {
     "date": "2026-12-05",
     "category": "投資・経済",
+    "title": "[12:00] The Extra Sixteen Yen",
+    "ja_title": "追加の16円はどこから来たのか",
+    "en": "Riko looked at her calculator and frowned. In the first year, the interest was 400 yen. In the second year, it was 416 yen. She had used the same interest rate both times. Why had the answer changed?\n\nShe was working on a made-up savings example at her grandfather's kitchen table. The starting amount was 10,000 yen. The account paid four percent interest once a year, and the interest stayed in the account. For this exercise, there were no taxes or fees, no new deposits, and no withdrawals. The rate stayed the same for both years.\n\nRiko understood the first step. Four percent of 10,000 yen was 400 yen. After the interest was added, the balance became 10,400 yen.\n\nThen she saw what she had missed. The second year did not start with 10,000 yen. It started with 10,400 yen. Four percent of that larger amount was 416 yen. At the end of the second year, the balance was 10,816 yen.\n\nHer grandfather asked her to separate the second year's interest into two parts. The original 10,000 yen earned another 400 yen. The first year's 400 yen earned sixteen yen of its own.\n\n\"So the rate didn't become higher,\" Riko said. \"The amount earning interest became larger.\"\n\nThis is compound interest: earning interest on the original money and on interest already added. The extra sixteen yen was not a second gift from nowhere. It came from applying the same rate to last year's interest.\n\nRiko tried a different version. Suppose she took out the first year's 400 yen and kept it in an envelope that earned nothing. The account would begin year two with 10,000 yen again and earn another 400 yen. After two years, the account and envelope together would hold 10,800 yen.\n\nLeaving the interest in the account had produced sixteen yen more under the exercise's rules. Taking it out had stopped that part from earning further interest.\n\nRiko wrote those rules beside her answers. A real account could have a different rate, a different interest schedule, taxes, or fees. Her example explained a process; it did not promise what any bank would pay.\n\nShe checked the two totals once more. They were close, but the reason for the difference mattered.\n\nAt first, she had watched only the percentage. Now she also asked what amount that percentage applied to. The small extra sixteen yen had helped her understand a much bigger idea.",
+    "ja": "リコは電卓を見て、眉をひそめました。1年目の利息は400円でした。2年目は416円です。同じ利率を使ったのに、なぜ答えが変わったのでしょうか。\n\n祖父の台所のテーブルで、架空の預金の例題に取り組んでいました。最初の金額は1万円です。年に一度、4％の利息がつき、利息は口座に残る設定です。この問題では、税金も手数料も、追加の預け入れも引き出しもありません。利率は2年間同じです。\n\n最初の段階は分かりました。1万円の4％は400円です。利息を加えると、残高は1万400円になります。\n\nそこで、見落としていたことに気づきました。2年目は1万円から始まるのではありません。1万400円から始まります。その大きくなった金額の4％は416円です。2年目の終わりには、残高は1万816円になります。\n\n祖父は、2年目の利息を二つに分けてみるように言いました。最初の1万円には、もう一度400円の利息がつきます。1年目の利息400円にも、16円の利息がつくのです。\n\n「利率が上がったわけじゃないんだね」とリコは言いました。「利息がつく金額が大きくなったんだ。」\n\nこれが複利です。元のお金と、すでに加わった利息の両方に利息がつくことです。追加の16円は、何もないところから来た二度目の贈り物ではありません。前年の利息にも、同じ利率をかけたことで生まれました。\n\nリコは条件を変えて試しました。1年目の利息400円を引き出し、何も増えない封筒に入れておくとします。口座は再び1万円で2年目を始め、もう一度400円の利息がつきます。2年後、口座と封筒のお金を合わせると、1万800円です。\n\nこの問題の条件では、利息を口座に残すことで16円多くなりました。引き出すと、その部分には、それ以上の利息がつかなくなります。\n\nリコは答えの横に条件を書きました。実際の口座では、利率や利息をつける時期が異なり、税金や手数料がかかることもあります。この例は仕組みを説明するもので、銀行がいくら支払うかを約束するものではありません。\n\n二つの合計額を、もう一度確かめました。金額は近くても、その差が生まれる理由が大切でした。\n\n初めは、割合だけを見ていました。今では、その割合をどの金額にかけるのかも考えます。小さな追加の16円が、もっと大きな考えを理解する助けになったのです。",
+    "vocab": [
+      [
+        "interest rate",
+        "利率・金利。元になる金額に対して、どれだけの利息がつくかを割合で表す。",
+        "The interest rate stayed the same for both years."
+      ],
+      [
+        "balance",
+        "残高。口座などに、その時点で残っている金額を表す。",
+        "The balance became 10,400 yen after the first year."
+      ],
+      [
+        "compound interest",
+        "複利。元の金額だけでなく、加わった利息にも利息がつく仕組み。",
+        "Compound interest increased the balance in the example."
+      ],
+      [
+        "take out",
+        "引き出す・取り出す。口座や容器などからお金や物を出すときに使う。",
+        "She took out the interest and kept it in an envelope."
+      ],
+      [
+        "apply to",
+        "〜に適用される・〜を対象とする。規則や割合がどこに使われるかを示す。",
+        "What amount does this percentage apply to?"
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-05-1200.jpg",
+    "image_alt": "台所のテーブルで祖父と計算を比べ、利息にも利息がつく仕組みを学ぶ少女"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "投資・経済",
     "title": "[07:00] The Trade That Needed Three People",
     "ja_title": "三人そろってできた交換",
     "en": "At a school exchange afternoon, Kota put a new notebook on his desk. He already had enough notebooks at home. Today, he hoped to trade it for a ruler.\n\nAcross the room, Aya had a ruler she no longer needed. Kota showed her his notebook. It had a strong cover and clean white pages.\n\n\"Would you like to trade?\" he asked.\n\nAya looked at the notebook, but she shook her head. She wanted colored pencils, not another notebook. Kota wanted what Aya had, but Aya did not want what Kota had.\n\nTheir teacher explained that trading things directly is called barter. For a simple trade between two people, each person needs to want what the other person offers. Having something useful is not always enough.\n\nKota did not think his notebook was useless. It was simply the wrong thing for Aya.\n\nThen Jun arrived with a small set of colored pencils. He wanted a notebook for drawing ideas. The three students talked about their things and checked that everyone agreed.\n\nKota gave his notebook to Jun. Jun gave the colored pencils to Aya. Aya gave her ruler to Kota. Nobody used money, and each person received something they wanted.\n\nKota was pleased, but finding the right group had taken time. What if Jun had stayed at home? What if he had wanted a ball instead? The exchange might not have happened that afternoon.\n\nOn the way home, Kota passed a small shop with his mother. He saw a pencil case that he liked. The shopkeeper did not need Kota to bring something that she personally wanted to use. She would accept money as payment.\n\nHis mother explained that this is one job money does. People accept it because they expect to use it to pay someone else. Money can connect buyers and sellers whose wishes do not match directly.\n\nKota still needed enough money and an agreed price. The pencil case did not become free just because he could pay with coins. He decided to keep using his old case.\n\nAt home, he used his new ruler to draw a straight line. Then he wrote to Jun and Aya to thank them for the trade.\n\nHe had learned that there was more than one way to exchange things. Barter had worked well for the three friends that day. Money often made other exchanges easier.\n\nThe notebook, pencils, and ruler had all been useful before the afternoon began. The difficult part had been finding who wanted each one.",
