@@ -2,6 +2,44 @@
   {
     "date": "2026-12-05",
     "category": "投資・経済",
+    "title": "[17:00] The Average That Was Not a Bill",
+    "ja_title": "請求書には載らない平均額",
+    "en": "Mao was comparing two plans in a classroom exercise about organizing a small fair. The outdoor plan looked cheaper at first: its listed venue cost was only 1,000 yen. An indoor room would cost 2,500 yen.\n\nHowever, the exercise included a condition. If rain forced the outdoor event to move, a guaranteed backup arrangement would bring that plan's total venue cost to 6,000 yen. The indoor plan would remain at 2,500 yen. All other costs and benefits were assumed equal.\n\nThe teacher supplied an eighty percent chance of dry weather and a twenty percent chance of rain. These were invented probabilities for the exercise, not an actual forecast.\n\nMao multiplied 1,000 by 0.8 and 6,000 by 0.2. Adding 800 and 1,200 gave an expected cost of 2,000 yen for the outdoor plan. That was 500 yen below the indoor price.\n\n\"So outdoors wins,\" she said.\n\nHer partner, Daichi, pointed to another line: their group could spend at most 3,000 yen on the venue. There was no extra fund or borrowing option.\n\n\"But the expected cost is only 2,000,\" Mao replied.\n\nDaichi asked which bill they would receive if it rained. Mao looked again. They would owe 6,000 yen. In dry weather, they would owe 1,000 yen. Neither outcome produced a bill for 2,000 yen.\n\nThe expected cost was a probability-weighted average. It combined the possible bills using their assumed chances. It was useful for comparison, but it did not put money in their hands or remove the expensive outcome.\n\nMao had treated an average as if it were a spending limit. The indoor plan had a higher expected venue cost, yet its stated bill fitted the group's budget in both weather conditions. Under the exercise's rules, they chose it.\n\nThis did not prove that indoor events were always better. A different group might have enough reserves to accept the outdoor risk. Different probabilities or prices could also change the decision.\n\nThe teacher then asked what they would need to investigate for a real event. They mentioned reliable cost information, the backup terms, and how uncertain the weather estimate was. Their neat calculation depended on assumptions that needed checking.\n\nMao kept the expected-cost figure in her notes. She had not stopped trusting arithmetic. She had learned to ask what the answer represented.\n\nBeside the result, she wrote two questions: What is the average cost under these assumptions? Could we handle each possible bill?\n\nThe questions belonged together, even though they did not have the same answer.",
+    "ja": "マオは、小さな催しを企画する授業の演習で、二つの計画を比べていました。屋外案は、一見安く思えました。示された会場費はわずか1,000円です。屋内の部屋なら2,500円かかります。\n\nただし、演習には条件がありました。雨で屋外の催しを移す必要が生じたら、確保されている代替会場への対応を含め、その案の会場費総額は6,000円になります。屋内案は2,500円のままです。ほかの費用や便益は、すべて同じと仮定されていました。\n\n先生は、雨が降らない確率80％、雨の確率20％という数字を示しました。演習用に作った確率であり、実際の天気予報ではありません。\n\nマオは、1,000に0.8を、6,000に0.2をかけました。800と1,200を足すと、屋外案の期待費用は2,000円になりました。屋内の料金より500円安い計算です。\n\n「それなら屋外の勝ちね」と言いました。\n\nペアのダイチは別の行を指しました。自分たちのグループが会場に使えるのは、最大3,000円です。追加の資金も、借りる選択肢もありません。\n\n「でも、期待費用は2,000円だけよ」とマオは答えました。\n\nダイチは、雨が降った場合、いくらの請求書が来るのかと尋ねました。マオはもう一度見ました。払う額は6,000円です。雨が降らなければ1,000円です。どちらの場合も、請求額は2,000円にはなりません。\n\n期待費用は、確率で重みを付けた平均でした。起こり得る請求額を、仮定した確率に応じて組み合わせています。比較には役立ちますが、手元の資金を増やしたり、高い費用になる可能性を消したりするものではありません。\n\nマオは、平均を支出の上限のように扱っていました。屋内案の会場費の期待値は高いものの、示された請求額は、どちらの天候でもグループの予算に収まります。演習の条件では、二人は屋内案を選びました。\n\nこれで、屋内の行事がいつも優れていると証明されたわけではありません。別のグループなら、屋外のリスクを受け入れられるだけの予備資金があるかもしれません。確率や価格が違えば、判断も変わり得ます。\n\n次に先生は、実際の行事では何を調べる必要があるか尋ねました。二人は、確かな費用の情報、代替対応の条件、天候の推定の不確かさを挙げました。すっきりした計算は、確認が必要な仮定に支えられていたのです。\n\nマオは、期待費用の数字をノートに残しました。計算を信用しなくなったのではありません。答えが何を表しているかを尋ねるようになったのです。\n\n結果の横に、二つの質問を書きました。「この仮定のもとで、平均費用はいくらか」「起こり得るそれぞれの請求に対応できるか」。\n\n答えが同じではなくても、この二つは一緒に考えるべき問いでした。",
+    "vocab": [
+      [
+        "be assumed equal",
+        "同じであると仮定される。条件をそろえて比較する場面で使う。",
+        "All other costs were assumed equal in the exercise."
+      ],
+      [
+        "expected cost",
+        "期待費用。各費用を、その結果が起こる確率で重み付けして合計した値。",
+        "The expected cost of the outdoor plan was 2,000 yen."
+      ],
+      [
+        "at most",
+        "多くても・最大で。数量や金額の上限を示す。",
+        "The group could spend at most 3,000 yen on the venue."
+      ],
+      [
+        "reserves",
+        "予備資金・蓄え。予定外の負担などに備えて残してある資金を指す。",
+        "Another group might have enough reserves to cover the higher bill."
+      ],
+      [
+        "depend on",
+        "〜に依存する・〜次第である。結果が条件や前提に左右されることを表す。",
+        "The calculation depended on assumptions that needed checking."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-05-1700.jpg",
+    "image_alt": "屋外と屋内の会場案を比べ、雨の場合の費用と予算について考える生徒二人"
+  },
+  {
+    "date": "2026-12-05",
+    "category": "投資・経済",
     "title": "[12:00] The Extra Sixteen Yen",
     "ja_title": "追加の16円はどこから来たのか",
     "en": "Riko looked at her calculator and frowned. In the first year, the interest was 400 yen. In the second year, it was 416 yen. She had used the same interest rate both times. Why had the answer changed?\n\nShe was working on a made-up savings example at her grandfather's kitchen table. The starting amount was 10,000 yen. The account paid four percent interest once a year, and the interest stayed in the account. For this exercise, there were no taxes or fees, no new deposits, and no withdrawals. The rate stayed the same for both years.\n\nRiko understood the first step. Four percent of 10,000 yen was 400 yen. After the interest was added, the balance became 10,400 yen.\n\nThen she saw what she had missed. The second year did not start with 10,000 yen. It started with 10,400 yen. Four percent of that larger amount was 416 yen. At the end of the second year, the balance was 10,816 yen.\n\nHer grandfather asked her to separate the second year's interest into two parts. The original 10,000 yen earned another 400 yen. The first year's 400 yen earned sixteen yen of its own.\n\n\"So the rate didn't become higher,\" Riko said. \"The amount earning interest became larger.\"\n\nThis is compound interest: earning interest on the original money and on interest already added. The extra sixteen yen was not a second gift from nowhere. It came from applying the same rate to last year's interest.\n\nRiko tried a different version. Suppose she took out the first year's 400 yen and kept it in an envelope that earned nothing. The account would begin year two with 10,000 yen again and earn another 400 yen. After two years, the account and envelope together would hold 10,800 yen.\n\nLeaving the interest in the account had produced sixteen yen more under the exercise's rules. Taking it out had stopped that part from earning further interest.\n\nRiko wrote those rules beside her answers. A real account could have a different rate, a different interest schedule, taxes, or fees. Her example explained a process; it did not promise what any bank would pay.\n\nShe checked the two totals once more. They were close, but the reason for the difference mattered.\n\nAt first, she had watched only the percentage. Now she also asked what amount that percentage applied to. The small extra sixteen yen had helped her understand a much bigger idea.",
