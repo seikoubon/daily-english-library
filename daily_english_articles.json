@@ -2,6 +2,44 @@
   {
     "date": "2026-12-06",
     "category": "米国ベストセラー書籍",
+    "title": "[17:00] The Handle That Suggested the Wrong Move",
+    "ja_title": "違う動きを誘った取っ手",
+    "en": "When a simple object confuses us, our first response may be to blame ourselves. We apologize to a door, laugh at our mistake, and try again. Yet a repeated mistake can also be useful information about the object.\n\nIn The Design of Everyday Things, Don Norman examines how design can ignore the needs and psychology of its users. The book has been a bestseller in the United States. One idea I take from it is that understanding a difficulty requires looking at the instructions an object seems to give, not only at the person using it.\n\nConsider this original fictional example, rather than an incident quoted from Norman's book.\n\nAt a community workshop, Mari welcomes visitors beside an interior door that opens when pushed. A large curved handle sits on the side facing arrivals. There is also a small printed instruction above it.\n\nA visitor grasps the handle and pulls. The door does not move. He looks embarrassed, notices the instruction, and pushes instead.\n\nMari initially thinks he simply failed to read. Then two more newcomers make the same movement. She realizes that each person is reaching naturally for something shaped to be grasped and pulled.\n\nThe written message and the handle appear to suggest different actions. The visitors are not approaching the door without information. They are responding to the most noticeable information available.\n\nMari asks the building manager about the pattern. They watch a few more arrivals and describe what happens without calling anyone careless. The manager later arranges for the push side to have a flat plate instead of the prominent pull-style handle.\n\nAt the next workshop, several newcomers push the plate without asking for help. Mari records what she observes, while remembering that a few successful visits do not prove the design will suit everyone.\n\nThe example does not mean that signs are always useless or that a handle always causes confusion. Its shape, position, surroundings, and the user's expectations all matter. The point is to investigate the interaction before assigning blame.\n\nThis changes the question Mari asks. Instead of wondering why visitors cannot manage an easy door, she asks what the door makes an unfamiliar visitor expect.\n\nI find that question useful beyond entrances. A confusing control or form may deserve examination rather than another lecture about paying attention.\n\nNorman's book encourages me to treat ordinary frustration as something worth studying. Better design can sometimes remove a repeated explanation.\n\nMari still stands near the entrance to welcome people. She simply spends less time explaining how to get through it.",
+    "ja": "単純な物の使い方に戸惑うと、私たちはまず自分を責めることがあります。ドアに向かって謝り、自分の間違いを笑い、もう一度試します。でも、繰り返される間違いは、その物についての役立つ情報にもなります。\n\n『The Design of Everyday Things』でドン・ノーマンは、デザインが使い手の必要や心理をどう見落とすことがあるかを考察します。この本は米国でベストセラーになりました。私が受け取った考えの一つは、使いにくさを理解するには、使う人だけでなく、物がどのような指示を出しているように見えるかにも目を向ける必要があるということです。\n\nここでは、ノーマンの本から引用した出来事ではなく、独自に考えた架空の例を見てみましょう。\n\n地域の工作教室で、マリは、押すと開く室内ドアのそばで来場者を迎えます。到着した人に向く側には、大きく曲がった取っ手が付いています。その上には、小さな操作の説明も印刷されています。\n\n一人の来場者が取っ手をつかんで引きます。ドアは動きません。恥ずかしそうにしてから説明に気づき、今度は押します。\n\nマリは初め、その人が単に説明を読まなかったのだと思います。ところが、初めて来た別の二人も同じ動きをします。つかんで引くような形の物に、それぞれが自然に手を伸ばしていることに気づきます。\n\n書かれた説明と取っ手が、別の動きを示しているように見えます。来場者は、情報を何も持たずにドアに近づいているのではありません。いちばん目立つ情報に反応しているのです。\n\nマリは、繰り返される動きについて建物の管理者に相談します。二人は、その後に来る人たちも何人か観察し、誰かを不注意だと呼ばずに、起きたことを説明します。管理者は後日、押す側に、目立つ引き手のような取っ手ではなく、平らなプレートを付けるよう手配します。\n\n次の工作教室では、初めて来た何人かが、助けを求めずにプレートを押します。マリは観察したことを記録します。ただし、数回うまくいったからといって、すべての人に合うと証明されたわけではないことも覚えておきます。\n\nこの例は、表示がいつも無駄だとか、取っ手が必ず混乱を招くという意味ではありません。形や位置、周りの状況、使う人の予想がすべて関係します。大切なのは、誰かを責める前に、人と物のやり取りを調べることです。\n\nこれによって、マリの問いが変わります。「なぜ来場者は簡単なドアを使えないのか」ではなく、「初めて来た人に、このドアは何を予想させるのか」と考えます。\n\n私は、入口以外でもこの問いが役立つと感じます。分かりにくい操作部分や記入用紙は、注意するようもう一度説くより、仕組みを調べる価値があるかもしれません。\n\nノーマンの本から、日常のいらだちを、調べる価値のあるものとして扱うよう促されます。デザインがよくなれば、繰り返していた説明が不要になることもあります。\n\nマリは今も入口のそばで人を迎えます。ただ、通り方の説明に使う時間は減りました。",
+    "vocab": [
+      [
+        "blame oneself",
+        "自分を責める。問題の原因や責任が自分にあると考えるときに使う。",
+        "Visitors may blame themselves when a door is confusing."
+      ],
+      [
+        "grasp",
+        "しっかりつかむ。取っ手などを手で握る動作を表す。",
+        "The visitor grasped the handle and pulled."
+      ],
+      [
+        "prominent",
+        "目立つ・よく見える。周囲より注意を引く形や位置にあるものを説明する。",
+        "The prominent handle suggested a pulling action."
+      ],
+      [
+        "assign blame",
+        "責任を負わせる・誰が悪いか決める。原因を調べることと区別して使う。",
+        "They investigated the interaction before assigning blame."
+      ],
+      [
+        "pay attention",
+        "注意を払う。pay attention to ... で、注意を向ける対象を示す。",
+        "A lecture about paying attention might not solve a design problem."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-06-1700.jpg",
+    "image_alt": "押すドアの取っ手に戸惑う来場者の動きを、ボランティアと管理者が観察する様子"
+  },
+  {
+    "date": "2026-12-06",
+    "category": "米国ベストセラー書籍",
     "title": "[12:00] The Island Reached Too Quickly",
     "ja_title": "急いでたどり着いた「結論の島」",
     "en": "Some English expressions become more interesting when a story takes them literally. To \"jump to conclusions\" means to decide something too quickly, before having enough information. What would happen if a conclusion were an actual place?\n\nIn The Phantom Tollbooth, a bestselling novel by Norton Juster with illustrations by Jules Feiffer, Milo travels through a strange world. One place he visits is the Island of Conclusions, reached by jumping. The joke turns a familiar thinking habit into geography. I find that picture easier to remember than a simple warning to be careful.\n\nHere is an original imagined example, not an event from the novel.\n\nSaki was looking forward to her photography club's trip. On Friday, she passed the noticeboard and saw a thick line through the departure time. Below it, someone had written that the old notice was no longer correct.\n\nSaki immediately thought the whole trip had been canceled. She told her friend Mei that there would be no photographs by the river that weekend.\n\nMei asked where the notice said the trip was canceled. Saki returned to read it more closely. The sheet mentioned a new announcement, but she had stopped reading after seeing the crossed-out time.\n\nAt the club room, their teacher showed them the replacement notice. The trip was still planned. The group would meet later because the building they were visiting would open later than expected. The change affected the schedule, not the existence of the trip.\n\nSaki had seen real evidence of a change. Her mistake was treating that evidence as proof of a much larger story. She had filled the gap between the two with an explanation that felt certain.\n\nShe corrected what she had told Mei. Then they checked the new meeting place and time together.\n\nThe example does not mean that our first guesses are always wrong. They can help us notice possibilities. The trouble begins when we forget which parts we observed and which parts we added ourselves.\n\nJuster's imaginary island gives me a useful question: have I arrived at an answer before taking the time to understand the problem?\n\nThe book's wordplay also makes language feel active. An expression can describe a habit, create a joke, and build a place in a reader's imagination.\n\nSaki did take her camera on the trip. Before photographing the river, she noticed a small reflection between two stones. This time, she waited and looked from another angle.\n\nThere was more to see than her first glance had shown.",
