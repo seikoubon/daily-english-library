@@ -2,6 +2,44 @@
   {
     "date": "2026-12-07",
     "category": "科学",
+    "title": "[17:00] The Dot That Was Still There",
+    "ja_title": "そこにあるのに、見えない点",
+    "en": "At the school science club, Ren received a white card with two black marks: a dot on the left and a cross on the right. Nothing about it looked mysterious. Yet his partner, Sara, promised that one mark would disappear without anyone touching the ink.\n\nRen held the card at eye level and closed his right eye. Keeping his left eye fixed on the cross, he slowly brought the card toward his face. At first, he could see both marks. Then, at a particular distance, the dot vanished. When he moved the card closer, it appeared again.\n\nHis first response was to look directly at the missing dot. Naturally, it came back. Sara reminded him to keep looking at the cross. This detail mattered: changing where he looked changed where the image landed inside his eye. The experiment required him to notice something without turning his gaze toward it.\n\nTheir teacher explained that the retina, the light-sensitive layer at the back of the eye, contains cells that detect light. However, there are no such detectors at the place where the optic nerve leaves the eye. When the dot's image falls on this area, that eye cannot detect it. The card has not changed; the information reaching the brain has.\n\nRen was surprised that he had never noticed this blind spot before. In ordinary viewing, the other eye usually supplies information about that part of the scene. In addition, the brain can fill in the missing area using surrounding visual information. Instead of seeing an obvious hole, we normally experience a continuous view.\n\nTo explore this further, Sara drew a horizontal line through both marks. Ren repeated the procedure. When the dot disappeared, the line seemed to continue across the same place. His experience was convincing, although the visual information from that small area was missing.\n\nThey compared notes rather than trying to decide whose eyesight was “better.” The aim was to understand a normal feature of vision, not to turn a classroom activity into a medical test. Ren recorded the card's position and checked whether the result could be repeated.\n\nBefore leaving, he wrote one final sentence in his notebook: “What I see is built from signals, not delivered as a finished photograph.” The disappearing dot had offered a useful lesson in scientific thinking. An observation can be real as an experience while still needing an explanation. Sometimes understanding begins when we stop asking where an object went and examine how we noticed it.",
+    "ja": "学校の科学クラブで、レンは二つの黒い印がある白いカードを受け取りました。左には点、右には十字が描かれていました。どこも不思議には見えません。それでも、ペアのサラは、誰もインクに触れないのに一つの印が消えると請け合いました。\n\nレンはカードを目の高さに持ち、右目を閉じました。左目で十字を見つめたまま、ゆっくりカードを顔に近づけました。最初は両方の印が見えていました。ところが、ある距離で点が消えました。さらに近づけると、また現れました。\n\nレンはまず、消えた点を直接見ようとしました。すると当然、点は戻ってきました。サラは十字を見続けるように伝えました。この細かな条件が大切でした。見る方向を変えると、目の中で像が映る場所も変わるからです。この実験では、視線を向けずに何かに気づく必要がありました。\n\n先生は、目の奥にある光を感じる層、網膜には、光を検出する細胞があると説明しました。ただし、視神経が目から出ていく場所には、そのような細胞がありません。点の像がこの部分に映ると、その目は点を検出できません。カードが変わったのではなく、脳に届く情報が変わったのです。\n\nレンは、これまでこの盲点に気づかなかったことに驚きました。普段ものを見るときには、通常、もう片方の目がその部分の情報を補います。また、脳は周囲の視覚情報を使って、欠けた部分を埋めることができます。はっきりした穴が見える代わりに、私たちは普段、途切れのない景色を経験しているのです。\n\nさらに確かめるため、サラは両方の印を通る横線を引きました。レンは同じ手順を繰り返しました。点が消えると、線はその場所でもつながっているように見えました。その小さな部分からの視覚情報は欠けているのに、見え方には確かな実感がありました。\n\n二人は、どちらの視力が「よい」かを決めようとせず、記録を比べました。目的は視覚の正常な特徴を理解することであり、教室の活動を医学的な検査にすることではありませんでした。レンはカードの位置を記録し、同じ結果を繰り返し得られるか確かめました。\n\n帰る前、レンはノートに最後の一文を書きました。「僕の見ているものは、完成した写真として届くのではなく、信号から組み立てられている。」消える点は、科学的な考え方について有益な教訓を与えてくれました。観察は経験として確かでも、説明が必要なことがあります。物がどこへ行ったのかを問うのをやめ、どうやってそれに気づいたのかを調べるとき、理解が始まることもあるのです。",
+    "vocab": [
+      [
+        "keep ... fixed on",
+        "「…を〜に向けたままにする」。視線や注意を動かさず、一点に保つときに使う。",
+        "Keep your eyes fixed on the cross while you move the card."
+      ],
+      [
+        "at a particular distance",
+        "「ある特定の距離で」。現象が起こる位置や条件を説明するときに使う。",
+        "The dot disappeared at a particular distance from my face."
+      ],
+      [
+        "fill in",
+        "「欠けた部分を埋める」。情報や空白を補う意味で使う。",
+        "The brain can fill in missing visual information."
+      ],
+      [
+        "rather than",
+        "「〜するよりも／〜ではなく」。比較する二つの行動のうち、選ぶ方を示す。",
+        "We compared our notes rather than guessing the answer."
+      ],
+      [
+        "turn ... into",
+        "「…を〜に変える」。物や活動の性質・役割が変わることを表す。",
+        "A simple question can turn an ordinary lesson into an investigation."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-07-1700.jpg",
+    "image_alt": "片目を閉じて点と十字の描かれたカードを見つめる男子生徒と、隣で観察を記録する女子生徒"
+  },
+  {
+    "date": "2026-12-07",
+    "category": "科学",
     "title": "[12:00] The Tissue That Stayed Dry",
     "ja_title": "ぬれなかったティッシュ",
     "en": "Mika looked at the bowl of water on her classroom table. Beside it stood a clear plastic cup and a small piece of tissue. Her teacher asked a strange question. “Can we put this tissue under water without getting it wet?” Mika shook her head. Paper and water did not seem like a good combination.\n\nFirst, the teacher pushed the dry tissue into the bottom of the cup. It fitted tightly enough to stay there when she turned the cup upside down. Then she lowered the cup straight into the bowl, with its opening facing down. The tissue was below the water's surface, but it was still inside the cup.\n\nMika expected the paper to become wet immediately. However, when the teacher lifted the cup straight out and checked it, the tissue was dry. “Was the cup empty before it went into the water?” the teacher asked. Mika started to say yes. Then she thought again. Something invisible had been inside it all along.\n\nThat something was air. Although we cannot usually see it, air takes up space. When the cup went down, air became trapped above its opening. Water could not simply fill the same space. The trapped air pushed against the water, keeping it away from the tissue near the closed end of the cup. The air could be squeezed a little, so holding the cup deeper could change the water level inside.\n\nNext, Mika repeated the experiment with fresh tissue. This time, she slowly tilted the cup while it was under water. Several bubbles rose from the opening. As air escaped, water moved farther into the cup. When she took it out, the paper was wet. Changing the angle had changed what happened inside.\n\nIn her notebook, Mika drew both positions of the cup. She added bubbles to the second picture and wrote down what she had observed. Her first prediction had been wrong, but that did not make the experiment a failure. It gave her a reason to look more carefully.\n\nOn the way home, Mika noticed bubbles rising from a bottle someone was filling at a park tap. She could not explain every movement, but she now had a useful question: Where can the air go? The classroom experiment had helped her notice something ordinary in a new way. The tissue had not become waterproof. Instead, a pocket of invisible air had kept the water from reaching it.",
