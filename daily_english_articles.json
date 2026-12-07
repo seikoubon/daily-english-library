@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-08",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Blue Box on the Screen",
+    "ja_title": "画面の青い枠",
+    "en": "On Tuesday afternoon, Hana went to the school computer room. Her art club had a new web page. She wanted to find the time of its next meeting. However, the mouse beside her computer did not work. She moved it across the desk, but nothing happened on the screen.\n\n“I cannot open the meeting page,” she told Mr. Ito. He pulled a chair up beside her. “Let us try another way,” he said. “You can use the keys for many things on this page.” Hana looked down at the keyboard. She usually used it only to write words.\n\nFirst, Mr. Ito asked her to press the Tab key. A blue box appeared around a link near the top of the page. She pressed Tab again. The box moved to the next link. After a few more presses, it reached the words “Club Meetings.” Hana pressed Enter, and a new page opened.\n\n“That little box shows where you are,” Mr. Ito explained. “It helps you see which link you can open.” Hana tried again. This time, she went too far and passed the link she wanted. Her teacher showed her how to hold Shift and press Tab. The box moved back.\n\nSoon, Hana found the meeting time. She wrote it in her notebook. Then she asked a new question. “Why did I never notice the blue box before?” Mr. Ito smiled. “You were using the mouse. Today, you are looking at the page in a different way.”\n\nHe explained that some people cannot use a mouse easily. Other people like using keys. A web page should help them reach its links and buttons, too. A clear mark on the screen can help. It is also important to move through the page in an order that makes sense.\n\nHana wanted the art club to think about this. At the next meeting, she asked each member to put the mouse aside for a minute. They opened the club page with the keyboard. One student found the small blue box hard to see. Another student liked going back with Shift and Tab.\n\nThey wrote these ideas down for the teacher who helped with their page. They did not need a new picture or a brighter title. They needed to check how people could use it. Hana still liked her mouse, but now she knew another way. The small blue box had taught her to ask a bigger question: Could everyone reach the same place?",
+    "ja": "火曜日の午後、ハナは学校のコンピューター室へ行きました。美術部には新しいウェブページがありました。ハナは次の部活動の時間を調べたかったのです。ところが、コンピューターの横にあるマウスが動きません。机の上で動かしても、画面では何も起こりませんでした。\n\n「部活動の予定のページを開けません」と、ハナは伊藤先生に言いました。先生は椅子を引き寄せ、隣に座りました。「別の方法を試してみよう。このページでは、キーを使っていろいろなことができるよ。」ハナはキーボードを見下ろしました。普段は文字を書くためだけに使っていました。\n\nまず先生は、Tabキーを押すように言いました。ページの上の方にあるリンクの周りに、青い枠が現れました。もう一度Tabを押すと、枠は次のリンクへ移りました。何回か押すと、「部活動の予定」という文字に着きました。ハナがEnterを押すと、新しいページが開きました。\n\n「その小さな枠が、今どこにいるかを示しているんだ。どのリンクを開けるかが分かるようにしてくれるんだよ」と先生は説明しました。ハナはもう一度試しました。今度は進みすぎて、開きたいリンクを通り過ぎてしまいました。先生はShiftを押しながらTabを押す方法を教えました。枠は前へ戻りました。\n\nやがてハナは部活動の時間を見つけ、ノートに書きました。それから、新しい質問をしました。「どうして今まで青い枠に気づかなかったのかな？」先生はほほえみました。「マウスを使っていたからだね。今日は違う方法でページを見ているんだ。」\n\n先生は、マウスを使うのが難しい人もいると説明しました。キーを使う方が好きな人もいます。ウェブページは、そのような人たちもリンクやボタンにたどり着けるようにするべきです。画面にはっきりした目印があると役立ちます。意味の通る順番でページを移動できることも大切です。\n\nハナは美術部でも、このことを考えたいと思いました。次の部活動で、みんなに一分間マウスを脇に置くように頼みました。部員たちはキーボードで美術部のページを開きました。ある生徒は、小さな青い枠が見づらいと感じました。別の生徒は、ShiftとTabで戻れることを気に入りました。\n\nみんなはページ作りを手伝ってくれる先生のために、気づいたことを書き留めました。新しい絵や、もっと明るい色のタイトルが必要だったわけではありません。人々がどのようにページを使えるかを確かめる必要がありました。ハナは今でもマウスが好きですが、今では別の方法も知っています。小さな青い枠は、もっと大きな問いを教えてくれました。「みんなが同じ場所にたどり着けるかな？」",
+    "vocab": [
+      [
+        "try another way",
+        "「別の方法を試す」。最初のやり方でうまくいかないときに使う。",
+        "If the mouse does not work, try another way."
+      ],
+      [
+        "look down at",
+        "「〜を見下ろす」。視線を下げて、手元などにある物を見るときに使う。",
+        "Hana looked down at the keyboard."
+      ],
+      [
+        "go back",
+        "「戻る」。前の場所や状態へ戻ることを表す。",
+        "Press these keys to go back to the last link."
+      ],
+      [
+        "make sense",
+        "「意味が通る／分かりやすい」。説明や順番が理解できるときに使う。",
+        "The order of the links should make sense."
+      ],
+      [
+        "put ... aside",
+        "「…を脇に置く」。物をいったん横によけるときに使う。",
+        "Put the mouse aside and use the keyboard."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-08-0700.jpg",
+    "image_alt": "青い枠でリンクが示された画面を見ながら、キーボードで操作を学ぶ女子生徒と隣で見守る先生"
+  },
+  {
     "date": "2026-12-07",
     "category": "科学",
     "title": "[17:00] The Dot That Was Still There",
