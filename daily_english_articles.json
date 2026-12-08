@@ -2,6 +2,44 @@
   {
     "date": "2026-12-08",
     "category": "AI・テクノロジー",
+    "title": "[12:00] Two Times, One Meeting",
+    "ja_title": "二つの時刻、一つの集まり",
+    "en": "Yui was helping her school prepare an online exchange with another class. She checked the meeting on her laptop and then looked at the same event on a classroom computer. One screen said nine in the morning. The other said six in the evening. Both showed the same date and meeting title.\n\nSomeone must have entered the wrong time, she thought. She reached for the edit button, but her teacher asked her to stop. “Before changing the event, let us read everything beside the numbers.” Yui looked again. After one time, she found three small letters: UTC. The other screen showed JST.\n\nHer teacher explained that UTC is a shared reference for time. Japan Standard Time, or JST, is nine hours ahead of UTC. Therefore, nine in the morning in UTC and six in the evening in Japan can describe the same moment. The meeting had not moved. The screens were using different ways to show its time.\n\nYui imagined two signs pointing to the same place from different streets. The signs could have different numbers without leading to different places. In a similar way, a time needs more than a number when people are using different time systems. The small label carries important information.\n\nTogether, they checked the event details. The classroom computer's display was set to UTC, while Yui's laptop showed Japan time. They compared the date, the time label, and the meeting link before deciding that the two entries matched. There was no need to create another event or change the hour.\n\nNext, Yui prepared a message for her classmates. Instead of writing only “Meet at six,” she included the full date and “6:00 p.m. Japan Standard Time.” She also added the original event link. Her teacher checked the message with her before they shared it with the class.\n\nOne student asked whether adding nine hours always kept the date the same. They tried an example on paper. Eight in the evening in UTC becomes five the next morning in Japan. Yui quickly added another note: check the date after changing the time.\n\nThe exchange itself was about school lunches, but preparing for it taught Yui something about technology. A clear screen can still leave out something a reader needs. She began looking for the labels around numbers, not just the largest numbers themselves. Two different times had first looked like a mistake. A closer look showed that they could be two descriptions of one shared moment.",
+    "ja": "ユイは、学校で別のクラスとオンライン交流を行う準備を手伝っていました。自分のノートパソコンで予定を確認してから、教室のコンピューターでも同じ予定を見ました。一方の画面には午前9時、もう一方には午後6時と表示されていました。日付も集まりの名前も同じです。\n\n誰かが時刻を間違えて入力したのだと、ユイは思いました。編集ボタンに手を伸ばすと、先生がいったん止めました。「予定を変える前に、数字の横にあるものを全部読んでみよう。」もう一度見ると、一方の時刻の後ろにUTCという小さな三文字がありました。もう一方にはJSTと表示されていました。\n\n先生は、UTCは時刻を共有するための共通の基準だと説明しました。日本標準時、つまりJSTは、UTCより9時間進んでいます。ですから、UTCの午前9時と日本の午後6時は、同じ瞬間を表すことがあります。集まりの時刻が変わったのではありません。画面ごとに、その時刻を示す方法が違っていたのです。\n\nユイは、別々の通りから同じ場所を案内する二つの標識を思い浮かべました。書かれた数字が違っても、行き先が別とは限りません。同じように、異なる時刻の仕組みを使う人たちの間では、時刻を伝えるのに数字だけでは足りません。小さな表示が大切な情報を持っています。\n\n二人は一緒に予定の詳細を確認しました。教室のコンピューターはUTCで表示する設定で、ユイのノートパソコンは日本の時刻を表示していました。日付、時刻の表示、会議のリンクを比べてから、二つの予定が一致すると判断しました。別の予定を作ったり、時刻を変更したりする必要はありませんでした。\n\n次にユイは、クラスのみんなへの連絡文を用意しました。「6時に集合」とだけ書く代わりに、日付を省略せず、「日本標準時の午後6時」と書きました。元の予定へのリンクも添えました。クラスで共有する前に、先生がユイと一緒に連絡文を確認しました。\n\nある生徒が、9時間を足しても日付はいつも同じなのかと尋ねました。みんなは紙の上で例を考えました。UTCの午後8時は、日本では翌朝の午前5時になります。ユイはすぐにもう一つメモを加えました。「時刻を変換したら、日付も確認すること。」\n\n交流そのものの話題は給食でしたが、その準備からユイはテクノロジーについて学びました。見やすい画面でも、読む人に必要な情報が抜けていることがあります。ユイは一番大きな数字だけでなく、数字の周りの表示にも目を向けるようになりました。二つの異なる時刻は、最初は間違いに見えました。よく見ると、それらはみんなで共有する一つの瞬間を、二通りに表していることが分かったのです。",
+    "vocab": [
+      [
+        "ahead of",
+        "「〜より進んで」。時刻を比べるとき、基準より何時間先かを表す。",
+        "Japan Standard Time is nine hours ahead of UTC."
+      ],
+      [
+        "reach for",
+        "「〜を取ろうと手を伸ばす」。物や操作ボタンに手を向ける動作に使う。",
+        "She reached for her notebook to check the date."
+      ],
+      [
+        "in a similar way",
+        "「同じように／似た方法で」。前の例と共通する考え方を説明するときに使う。",
+        "The two screens show the information in a similar way."
+      ],
+      [
+        "instead of",
+        "「〜の代わりに」。ある行動や表現を別のものに置き換えるときに使う。",
+        "Write the full date instead of only the day of the week."
+      ],
+      [
+        "leave out",
+        "「省く／抜かす」。必要な情報などを含めないことを表す。",
+        "Do not leave out the time zone when you share the meeting time."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-08-1200.jpg",
+    "image_alt": "ノートパソコンと教室の画面にあるオンライン交流の予定を比べ、時刻の表示を確認する女子生徒と先生"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "AI・テクノロジー",
     "title": "[07:00] The Blue Box on the Screen",
     "ja_title": "画面の青い枠",
     "en": "On Tuesday afternoon, Hana went to the school computer room. Her art club had a new web page. She wanted to find the time of its next meeting. However, the mouse beside her computer did not work. She moved it across the desk, but nothing happened on the screen.\n\n“I cannot open the meeting page,” she told Mr. Ito. He pulled a chair up beside her. “Let us try another way,” he said. “You can use the keys for many things on this page.” Hana looked down at the keyboard. She usually used it only to write words.\n\nFirst, Mr. Ito asked her to press the Tab key. A blue box appeared around a link near the top of the page. She pressed Tab again. The box moved to the next link. After a few more presses, it reached the words “Club Meetings.” Hana pressed Enter, and a new page opened.\n\n“That little box shows where you are,” Mr. Ito explained. “It helps you see which link you can open.” Hana tried again. This time, she went too far and passed the link she wanted. Her teacher showed her how to hold Shift and press Tab. The box moved back.\n\nSoon, Hana found the meeting time. She wrote it in her notebook. Then she asked a new question. “Why did I never notice the blue box before?” Mr. Ito smiled. “You were using the mouse. Today, you are looking at the page in a different way.”\n\nHe explained that some people cannot use a mouse easily. Other people like using keys. A web page should help them reach its links and buttons, too. A clear mark on the screen can help. It is also important to move through the page in an order that makes sense.\n\nHana wanted the art club to think about this. At the next meeting, she asked each member to put the mouse aside for a minute. They opened the club page with the keyboard. One student found the small blue box hard to see. Another student liked going back with Shift and Tab.\n\nThey wrote these ideas down for the teacher who helped with their page. They did not need a new picture or a brighter title. They needed to check how people could use it. Hana still liked her mouse, but now she knew another way. The small blue box had taught her to ask a bigger question: Could everyone reach the same place?",
