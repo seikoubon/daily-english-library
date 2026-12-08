@@ -2,6 +2,44 @@
   {
     "date": "2026-12-08",
     "category": "AI・テクノロジー",
+    "title": "[17:00] The Test the AI Had Already Seen",
+    "ja_title": "AIがすでに見ていたテスト",
+    "en": "When the computer club's flower classifier earned an almost perfect score, Daichi began designing a celebration poster. The students had built a small AI project that sorted photographs into several flower categories. A result like this seemed to prove that their model was ready for unfamiliar pictures.\n\nTheir teacher, however, asked a less exciting question: “Where did the test pictures come from?” Daichi opened two folders. One contained images used during training, when the model learned from examples. The other held pictures used to measure its performance afterward. Different folders, he assumed, meant different tests.\n\nAs they inspected the files, his classmate Mei noticed a familiar bent stem. The same photograph appeared in both folders under different names. Further checking revealed more copies. Earlier, several students had combined their collections without checking whether they had shared the same pictures with one another.\n\nThe high score was no longer convincing evidence of success on new images. Some test examples had already been available during training. This problem is a form of data leakage: information crosses a boundary that should keep evaluation separate from learning. A new filename does not create a new photograph.\n\nMei compared the situation with practicing for a vocabulary quiz using its actual questions. Remembering those answers might produce an excellent score, but the result would say less about handling unfamiliar words. Similarly, the club needed evidence that its model could work beyond the examples it had already encountered.\n\nThey checked for repeated images before rebuilding their data groups. They also reserved a fresh collection for a final test, keeping it out of the material used to improve the model. When they tried that collection, the score was lower. Daichi felt disappointed until he realized that this result answered their original question more honestly.\n\nThe students examined the mistakes and recorded the conditions under which they occurred. Their report described the small collection and explained why it could not represent every flower photograph someone might take. They would need broader testing before making broader claims.\n\nDaichi changed his poster. Instead of announcing that the AI could recognize nearly every flower, he described what the club had tested and what remained uncertain. The project had become more interesting, even without a perfect score.\n\nHe had expected the hardest part of building AI to be teaching the computer. Now he understood that asking a fair question was equally important. A test is useful only when its result tells us something we did not already build into the lesson.",
+    "ja": "コンピューター部の花の画像分類モデルがほぼ満点を取ったとき、ダイチはお祝いのポスターを作り始めました。部員たちは、写真をいくつかの花の種類に分類する、小さなAIのプロジェクトに取り組んでいました。この結果なら、初めて見る写真にも対応できると証明されたように思えました。\n\nところが先生は、それほど華やかではない質問をしました。「テスト用の写真はどこから来たのかな？」ダイチは二つのフォルダーを開きました。一方には、モデルが例から学ぶ学習の段階で使った画像がありました。もう一方には、その後に性能を測るための写真が入っていました。フォルダーが別なら、テストも別になると考えていたのです。\n\nファイルを調べるうちに、同級生のメイが見覚えのある曲がった茎に気づきました。同じ写真が、違う名前で両方のフォルダーにありました。さらに確認すると、ほかにも重複が見つかりました。以前、何人かの生徒が写真を持ち寄った際、同じ写真を互いに共有していないかを確認せずに、まとめていたのです。\n\n高得点は、新しい画像でうまくいくことを示す説得力のある証拠ではなくなりました。テストの例の一部は、学習中にすでに利用されていたのです。これはデータ漏洩の一種です。評価と学習を分けておくべき境界を、情報が越えてしまっています。ファイル名を変えても、新しい写真にはなりません。\n\nメイは、この状況を、単語テストの本番の問題を使って練習することに例えました。その答えを覚えれば高得点を取れるかもしれませんが、未知の単語に対応する力について、その結果から分かることは少なくなります。同じように、部員たちは、すでに見た例以外でもモデルが働くという証拠を必要としていました。\n\n二人は重複する画像がないかを調べてから、データの組み分けをやり直しました。また、最後のテスト用に新たな写真の集まりを確保し、モデルの改善に使う材料から外しておきました。その写真で試すと、得点は下がりました。ダイチはがっかりしましたが、こちらの結果の方が最初の問いに正直に答えていると気づきました。\n\n部員たちは間違いを調べ、どんな条件で起きたかを記録しました。報告書では、写真の集まりが小規模であり、誰かが撮るあらゆる花の写真を代表できるわけではない理由を説明しました。より広い主張をする前に、さらに幅広いテストが必要でした。\n\nダイチはポスターを変更しました。AIがほぼすべての花を見分けられると発表する代わりに、部で何を試し、何がまだ不確かなのかを書きました。満点でなくても、プロジェクトはより興味深いものになっていました。\n\nAI作りで最も難しいのは、コンピューターに教えることだと予想していました。今では、公平な問いを立てることも同じくらい大切だと分かりました。テストは、その結果によって、あらかじめ学習の中に組み込んでいなかったことが分かるときにこそ、役に立つのです。",
+    "vocab": [
+      [
+        "convincing evidence",
+        "「説得力のある証拠」。ある主張を信じる十分な根拠を説明するときに使う。",
+        "A high score alone is not convincing evidence of success on new data."
+      ],
+      [
+        "a form of",
+        "「〜の一種」。ある出来事や方法を、より広い種類に位置づけるときに使う。",
+        "Using training pictures in the final test is a form of data leakage."
+      ],
+      [
+        "keep ... out of",
+        "「…を〜に入れない／含めない」。特定の情報や物を分けておくときに使う。",
+        "They kept the final test pictures out of the training material."
+      ],
+      [
+        "under which",
+        "「その条件の下で」。前に挙げた条件や状況を詳しく説明する関係表現。",
+        "We recorded the conditions under which the model made mistakes."
+      ],
+      [
+        "make a claim",
+        "「主張する」。結果から何が言えるかを述べるときに使う。",
+        "The students needed more evidence before making a claim about all flower images."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-08-1700.jpg",
+    "image_alt": "二組の花の写真に同じ画像があることに気づき、AIの学習用とテスト用のデータを見直す生徒たち"
+  },
+  {
+    "date": "2026-12-08",
+    "category": "AI・テクノロジー",
     "title": "[12:00] Two Times, One Meeting",
     "ja_title": "二つの時刻、一つの集まり",
     "en": "Yui was helping her school prepare an online exchange with another class. She checked the meeting on her laptop and then looked at the same event on a classroom computer. One screen said nine in the morning. The other said six in the evening. Both showed the same date and meeting title.\n\nSomeone must have entered the wrong time, she thought. She reached for the edit button, but her teacher asked her to stop. “Before changing the event, let us read everything beside the numbers.” Yui looked again. After one time, she found three small letters: UTC. The other screen showed JST.\n\nHer teacher explained that UTC is a shared reference for time. Japan Standard Time, or JST, is nine hours ahead of UTC. Therefore, nine in the morning in UTC and six in the evening in Japan can describe the same moment. The meeting had not moved. The screens were using different ways to show its time.\n\nYui imagined two signs pointing to the same place from different streets. The signs could have different numbers without leading to different places. In a similar way, a time needs more than a number when people are using different time systems. The small label carries important information.\n\nTogether, they checked the event details. The classroom computer's display was set to UTC, while Yui's laptop showed Japan time. They compared the date, the time label, and the meeting link before deciding that the two entries matched. There was no need to create another event or change the hour.\n\nNext, Yui prepared a message for her classmates. Instead of writing only “Meet at six,” she included the full date and “6:00 p.m. Japan Standard Time.” She also added the original event link. Her teacher checked the message with her before they shared it with the class.\n\nOne student asked whether adding nine hours always kept the date the same. They tried an example on paper. Eight in the evening in UTC becomes five the next morning in Japan. Yui quickly added another note: check the date after changing the time.\n\nThe exchange itself was about school lunches, but preparing for it taught Yui something about technology. A clear screen can still leave out something a reader needs. She began looking for the labels around numbers, not just the largest numbers themselves. Two different times had first looked like a mistake. A closer look showed that they could be two descriptions of one shared moment.",
