@@ -2,6 +2,44 @@
   {
     "date": "2026-12-09",
     "category": "投資・経済",
+    "title": "[12:00] The Free Pen and the Third Notebook",
+    "ja_title": "無料のペンと三冊目のノート",
+    "en": "A large sign caught Nao's attention in a stationery shop. Three notebooks came with a free pen, and the set cost less than buying three notebooks separately. She was shopping for her new classes and had written “two notebooks” on her list. Still, the colorful pen looked attractive.\n\nEach notebook cost 160 yen. The special set of three cost 450 yen, with the pen included. Nao quickly worked out that three separate notebooks would cost 480 yen. “We save thirty yen and get a pen,” she told her older brother. She reached for the set.\n\nHer brother asked her to compare another number. “How much would you spend if you bought only what you planned to buy?” Two notebooks would cost 320 yen. The special set required 130 yen more. Both calculations were correct, but they answered different questions. One compared two ways of buying three notebooks. The other compared the offer with Nao's original plan.\n\nNao put the set back while she thought. The third notebook was useful in general, but she already had several unused ones at home. She also had a working pen in her school bag. The word “free” had made her look at the gift before thinking about everything she would pay for.\n\nThis did not mean the shop's offer was bad. Someone who needed three notebooks could spend less with the set. Nao might also need another notebook later. However, she would have to pay the full set price today and find a place to keep the extra item. She wanted to make that choice for a clear reason.\n\nThen her friend Emi entered the shop. Emi needed one notebook of the same kind. They considered buying the set together. Dividing 450 yen equally among three notebooks would make each one 150 yen. Nao could pay 300 yen for two, while Emi could pay 150 yen for one. They agreed that Emi could keep the pen.\n\nBefore paying, the girls checked that the notebooks had the page size and lines they wanted. A lower price would not help if the paper did not suit their classes. The notebooks were right, so they shared the set and checked their total at the counter.\n\nOn her way home, Nao added a question beneath her shopping list: “What am I comparing?” The sign had not changed, but her way of reading it had. She could enjoy a special offer while still checking whether it fitted her own needs.",
+    "ja": "文房具店の大きな看板がナオの目を引きました。ノート三冊に無料のペンが付き、三冊を別々に買うより安いセットでした。新しい授業に備えた買い物で、リストには「ノート二冊」と書いていました。それでも、色鮮やかなペンは魅力的でした。\n\nノートは一冊160円でした。特別な三冊セットは、ペン付きで450円でした。ナオは、三冊を別々に買うと480円になるとすぐに計算しました。「30円安くなって、ペンももらえるよ」と兄に言い、セットに手を伸ばしました。\n\n兄は別の数字も比べてみるように言いました。「予定していた物だけを買ったら、いくら払うことになる？」ノート二冊なら320円です。特別なセットでは、それより130円多く必要でした。どちらの計算も正しいのですが、答えている問いが違いました。一方は三冊を買う二つの方法を比べ、もう一方はその売り出しとナオの元の計画を比べていたのです。\n\nナオは考える間、セットを棚に戻しました。三冊目のノートも一般的には役立ちますが、家にはまだ使っていないノートが何冊かありました。通学かばんにも、使えるペンが入っていました。「無料」という言葉に引かれて、支払うもの全体を考える前に、おまけを見ていたのです。\n\nだからといって、店の売り出しが悪いわけではありません。三冊必要な人なら、セットで支出を減らせます。ナオも後でノートがもう一冊必要になるかもしれません。ただし、今日セット全体の代金を払い、余分な一冊を置く場所も見つけなければなりません。ナオは、はっきりした理由を持って選びたいと思いました。\n\nそこへ友達のエミが店に入ってきました。エミは同じ種類のノートを一冊必要としていました。二人は一緒にセットを買うことを考えました。450円を三冊で均等に割ると、一冊150円です。ナオは二冊分の300円、エミは一冊分の150円を払えます。ペンはエミがもらうことで合意しました。\n\n支払う前に、二人はノートの紙の大きさや罫線が希望どおりかを確認しました。授業に合わない紙なら、安くても役立ちません。ノートは適していたので、セットを分け合い、レジで合計金額を確認しました。\n\n帰り道、ナオは買い物リストの下に一つの問いを加えました。「何と何を比べているのだろう？」看板は変わりませんでしたが、その読み方は変わっていました。自分の必要に合うかを確かめながら、売り出しを楽しめるようになったのです。",
+    "vocab": [
+      [
+        "catch ... attention",
+        "「…の注意を引く」。看板や音などに目や意識が向くことを表し、通常はcatch someone's attentionの形で使う。",
+        "The colorful sign caught Nao's attention."
+      ],
+      [
+        "work out",
+        "「計算して求める／考えて分かる」。金額や答えを自分で導くときに使う。",
+        "She worked out the total before choosing the set."
+      ],
+      [
+        "in general",
+        "「一般的には」。特定の状況から少し離れ、広く当てはまることを述べるときに使う。",
+        "Notebooks are useful in general, but I do not need another one today."
+      ],
+      [
+        "divide ... equally",
+        "「…を均等に分ける」。お金や物を同じ割合で分けるときに使う。",
+        "They divided the cost equally among the three notebooks."
+      ],
+      [
+        "suit ... needs",
+        "「…の必要に合う」。商品や方法が自分の目的に適していることを表す。",
+        "A special offer is helpful when it suits your needs."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-09-1200.jpg",
+    "image_alt": "文房具店で買い物リストとペン付きのノートセットを見比べ、必要な冊数を考える二人の少女と兄"
+  },
+  {
+    "date": "2026-12-09",
+    "category": "投資・経済",
     "title": "[07:00] The Last Three Sandwiches",
     "ja_title": "最後に残った三つのサンドイッチ",
     "en": "Every Saturday, Sota helped his aunt at her small sandwich shop. He put clean trays on the counter and wrote the menu on a board. His favorite job was counting the sandwiches. One morning, his aunt made thirty. “We have plenty for lunch,” Sota said with a smile.\n\nBy one o'clock, most customers had gone. Three sandwiches were still on the tray. Sota looked at them and asked, “Why did we make these three? Nobody bought them.” His aunt sat beside him. “We did not know exactly how many people would come,” she said.\n\nShe opened her notebook. Some Saturdays were busy, and others were quiet. A sports game at the nearby school could bring more people. Rain could change their plans. Even when the shop sold the same kind of sandwich, it did not always sell the same number.\n\n“Then let us make twenty-seven next time,” Sota said. “We will have no sandwiches left.” His aunt agreed to try a smaller number. They wrote down the plan together. Before leaving, Sota helped count the bread and other food they would need. Making fewer sandwiches meant using less food that morning.\n\nThe next Saturday, all twenty-seven sandwiches sold before one o'clock. Sota felt pleased. Then two more customers came in. They wanted sandwiches, but the tray was empty. One chose a different lunch. The other thanked his aunt and left the shop. Sota's smile became smaller.\n\n“We did not waste any sandwiches,” he said, “but we could not give everyone what they wanted.” His aunt nodded. Making too many could leave food unsold. Making too few could mean missing a sale. The shop had to think about both problems when it planned the next lunch.\n\nSota added the two late customers to his notes. He also wrote down the weather and the time when the sandwiches sold out. One day's sales did not tell the whole story. He wanted to remember the people who had asked for food after the last sandwich was gone.\n\nAt home, Sota drew two trays in his notebook. One held three sandwiches. The other was empty, with two people waiting beside it. Neither picture gave him a perfect answer. However, both helped him think about the next Saturday.\n\nHe still liked counting sandwiches, but now he counted questions, too. How many people might come? What happened last week? What could be different this time? Planning a small shop began with looking carefully at an ordinary lunch.",
