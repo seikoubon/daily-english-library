@@ -2,6 +2,44 @@
   {
     "date": "2026-12-10",
     "category": "米国ベストセラー書籍",
+    "title": "[17:00] The Students Between Two Labels",
+    "ja_title": "二つの呼び名のあいだにいた生徒たち",
+    "en": "Two striking examples can make a situation easy to describe. They can also make us forget everyone between them.\n\nIn Factfulness, Hans Rosling, with Ola Rosling and Anna Rosling Rönnlund, examines habits of thinking that can distort our understanding of the world. The book became a New York Times bestseller. One idea, called the gap instinct, concerns our tendency to imagine two separate groups when many people may lie between the extremes. It encourages readers to examine how people are actually distributed.\n\nConsider an invented example from a school committee. The students are discussing whether to hold a reading event after classes. Aya mentions that she can walk home in five minutes. Ken says his journey takes an hour. Soon the discussion is about two groups: students who live nearby and students who live far away.\n\nThose examples are real within the imagined situation, but they do not describe the whole school. Before making a decision, the committee asks other students about their usual journey home. They put the reported times on a sheet in order, rather than placing each student immediately under one of the two labels.\n\nA different picture appears. Many journeys take between twenty and forty minutes. There are short and long journeys, but there is also a busy middle. Some students walk, some cycle, and others depend on buses. The original pair of stories had left much of this variety out.\n\nThe committee changes its questions. Instead of asking only which of the two groups should decide, it asks what time students could reasonably leave, how often buses run, and whether an earlier session is possible. Better information creates more choices than the first two labels suggested.\n\nHowever, Ken's hour-long journey still matters. Discovering a middle does not make his difficulty disappear. The committee discusses a shorter event and a way to share the reading material with students who cannot stay. Looking for the full pattern should help them notice needs, not give them a reason to ignore unusual cases.\n\nThis classroom example is not a study reported in Factfulness. It is one way to practice a question the book raises: does a simple division match the evidence?\n\nCategories can be useful, and some differences are serious. Yet a clear label is only a tool for describing people. It is not a substitute for checking their situations. Before accepting a story about two separate sides, we can ask who has been placed on each side, where the boundaries came from, and who may be standing in between.",
+    "ja": "目を引く二つの例があると、状況を説明しやすくなります。同時に、そのあいだにいる人たちを忘れてしまうこともあります。\n\n『Factfulness』では、ハンス・ロスリングが、オーラ・ロスリング、アンナ・ロスリング・ロンランドとともに、世界の理解をゆがめかねない考え方の癖を検討しています。本書はニューヨーク・タイムズのベストセラーになりました。「分断本能」と呼ばれる考え方は、多くの人が両極端のあいだにいるかもしれないのに、二つの離れた集団を思い描く傾向に関わります。人々が実際にどのように分布しているかを調べるよう、読み手に促します。\n\n学校の委員会を舞台にした架空の例を考えてみましょう。生徒たちは、放課後に読書イベントを開くかを話し合っています。アヤは歩いて五分で帰宅できると言います。ケンは一時間かかると言います。やがて議論は、学校の近くに住む生徒と遠くに住む生徒という、二つの集団についてのものになります。\n\nこの架空の状況の中で、二人の例は事実です。しかし、学校全体を説明してはいません。決める前に、委員会はほかの生徒にも普段の帰宅にかかる時間を尋ねます。一人ひとりをすぐに二つの呼び名のどちらかに入れる代わりに、報告された時間を紙の上に順番に並べます。\n\n別の姿が現れます。二十分から四十分かかる生徒が大勢います。短い人と長い人がいる一方で、その中間にも多くの人がいます。歩く人、自転車に乗る人、バスを頼りにする人がいます。最初の二つの体験談では、こうした多様さの多くが抜け落ちていたのです。\n\n委員会は問いを変えます。二つの集団のどちらが決めるべきかだけではなく、何時なら無理なく学校を出られるか、バスはどれくらいの間隔で走るか、もっと早い時間に開けるかを尋ねます。よりよい情報によって、最初の二つの呼び名から思いついたよりも多くの選択肢が生まれます。\n\nそれでも、ケンの一時間の帰り道は重要です。中間が見つかっても、彼の難しさが消えるわけではありません。委員会はイベントを短くする案や、残れない生徒にも読書資料を共有する方法を話し合います。全体の傾向を調べるのは、必要に気づく助けにするためであり、少数の例を無視する理由にするためではありません。\n\nこの教室の例は、『Factfulness』に報告された研究ではありません。本書が投げかける問いを練習する一つの方法です。単純な分け方は、証拠と合っているでしょうか？\n\n分類は役立つことがあり、深刻な違いもあります。それでも、分かりやすい呼び名は、人々を説明するための道具にすぎません。その人たちの状況を確認する代わりにはなりません。二つの離れた側についての話を受け入れる前に、誰がどちらへ入れられたのか、境界はどこから来たのか、あいだに誰がいるかもしれないかを問えるのです。",
+    "vocab": [
+      [
+        "distort",
+        "「ゆがめる」。情報の捉え方が偏り、実際とは違う理解になることを表す。",
+        "Two unusual examples can distort our understanding of the whole group."
+      ],
+      [
+        "tendency",
+        "「傾向」。人や物事が、ある方向へ動いたり考えたりしやすいことを指す。",
+        "We have a tendency to remember striking stories."
+      ],
+      [
+        "rather than",
+        "「〜するよりも／〜ではなく」。二つの方法を比べ、採用する方を示す。",
+        "They checked the journey times rather than choosing labels first."
+      ],
+      [
+        "reasonably",
+        "「無理なく／妥当な範囲で」。状況を考えて、適切に実行できる程度を表す。",
+        "What time can the students reasonably leave school?"
+      ],
+      [
+        "a substitute for",
+        "「〜の代わりとなるもの」。ある方法や物が別のものを置き換えるときに使う。",
+        "A clear label is not a substitute for checking the evidence."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-10-1700.jpg",
+    "image_alt": "通学時間を書いた紙を順番に並べ、近い・遠いだけでは分からない生徒の状況を話し合う学校委員会"
+  },
+  {
+    "date": "2026-12-10",
+    "category": "米国ベストセラー書籍",
     "title": "[12:00] A Small Voice Before the Microphone",
     "ja_title": "マイクの前の小さな声",
     "en": "A hero does not have to be the largest person in a story. Sometimes a small character helps us think about a difficult step in our own lives.\n\nThe Tale of Despereaux is a novel by Kate DiCamillo, illustrated by Timothy Basil Ering. It became a number one New York Times bestseller. Despereaux Tilling is a mouse who loves music, stories, and a princess named Pea. His adventure brings him into a world of danger, darkness, and light. A small mouse might seem an unlikely hero, but the story asks us to follow him.\n\nFor me, that idea raises a useful question: must we feel powerful before we try something important? Consider this imagined scene, inspired by the question rather than taken from the novel.\n\nMina has agreed to introduce her school's reading club at an open day. She has prepared a short speech about the books the club enjoys. At home, she can say every sentence clearly. In the hall, however, the microphone looks much larger than it did during practice. She hears people talking and wishes she had chosen a job behind the stage.\n\nHer friend does not tell her that the audience will certainly love the speech. Neither of them can know that. Instead, he asks which part she can do first. Mina looks at her paper. Her first task is simple: walk to the microphone, say her name, and welcome the visitors.\n\nShe practices that beginning once more. She also marks a place on the page where she can pause. When her turn comes, her hands are still shaking. She walks forward anyway. The first sentence is quiet, so she takes a breath and says the next one more slowly.\n\nMina does not suddenly become a perfect speaker. She loses her place once and looks down at her notes. Yet she finishes the introduction. Later, she writes down what helped: a clear beginning, a page she could follow, and a friend who listened during practice.\n\nMina's school hall is very different from Despereaux's world. Her experience does not explain the whole novel, either. It is simply one way a reader might carry a question from a book into an ordinary day.\n\nA story can let a small character take a large role. A reader can then ask what a small beginning might look like outside the book. Mina did not wait until she felt like a hero. She began with the first sentence she had prepared, while the rest of the speech was still ahead of her.",
