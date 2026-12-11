@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-12",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Bookmark That Came Out Too Small",
+    "ja_title": "小さく印刷されたしおり",
+    "en": "Kota was making bookmarks for his reading club. On the computer, he drew a long blue shape and added a small yellow bird. The bookmark needed to fit a paper pocket. He carefully made it ten centimeters long. Then he saved the design as a PDF and printed one page.\n\nThe colors looked good, but something was strange. The bookmark seemed too small. Kota placed a real ruler beside it. The blue shape was shorter than ten centimeters. He checked the design again. The number on the computer was still right. Had the printer made a mistake?\n\nHis teacher asked him to look at the print settings. One option made the whole page fit the space available on the paper. That option could change the size of everything on the page. In this case, it had made the design smaller. The file had not changed, but the printed result had.\n\n“Should I make the blue shape bigger?” Kota asked. His teacher shook her head. “First, let us try printing without changing the size.” They found an option called “Actual size.” Before printing again, they checked the paper size and looked at the page preview. The bookmark was well inside the page.\n\nThis time, Kota added a simple line to his test page. He made the line ten centimeters long in the file. After printing, he checked it with the real ruler. It was the length he wanted. He checked the bookmark, too. Now it fitted the paper pocket.\n\nKota was happy, but he did not print all the club's bookmarks immediately. He showed the test to his friend and checked the colors and the bird once more. Then they printed the pages they needed. Testing one page first had helped them find the problem before using a lot of paper.\n\nIn his notebook, Kota wrote three short reminders. Check the design. Check the print settings. Check one printed page. The screen could show him his work, but the ruler helped him check the real size after printing. Both were useful for this job.\n\nAt the club meeting, the students put their bookmarks into the paper pockets. Kota told them about the first, smaller one. A friend asked to see it. They placed the two versions side by side and noticed how the settings had changed the result.\n\nThe next time Kota printed a card or a paper model, he would ask one more question before making many copies: Did the size on the page match the size in the plan?",
+    "ja": "コウタは読書部のしおりを作っていました。コンピューターで青い細長い形を描き、小さな黄色い鳥を加えました。しおりは紙のポケットに収まる必要がありました。丁寧に長さを十センチにしました。それからデザインをPDFとして保存し、一ページ印刷しました。\n\n色はきれいでしたが、何か変でした。しおりが小さすぎるように見えました。コウタは本物の定規を横に置きました。青い形は十センチより短くなっていました。もう一度デザインを確認しました。コンピューター上の数字は正しいままです。プリンターが間違えたのでしょうか？\n\n先生は、印刷の設定を見るように言いました。ある設定は、ページ全体が紙の印刷できる部分に収まるようにするものでした。その設定では、ページにあるものすべての大きさが変わることがあります。今回はデザインが小さくなっていたのです。ファイルは変わっていませんが、印刷された結果は変わっていました。\n\n「青い形を大きくすればいいの？」とコウタは尋ねました。先生は首を横に振りました。「まず、大きさを変えずに印刷してみよう。」二人は「Actual size（実際のサイズ）」という設定を見つけました。再び印刷する前に用紙の大きさを確認し、印刷前の表示も見ました。しおりはページの十分内側に収まっていました。\n\n今度はコウタが、試し刷り用のページに一本の線を加えました。ファイルの中で、線を十センチの長さにしました。印刷後、本物の定規で確認しました。希望どおりの長さでした。しおりも確認しました。今度は紙のポケットに合いました。\n\nコウタは喜びましたが、すぐに部のしおりを全部印刷したわけではありません。試し刷りを友達に見せ、色と鳥をもう一度確かめました。それから必要なページを印刷しました。一ページを先に試したことで、たくさんの紙を使う前に問題を見つけられました。\n\nコウタはノートに短い確認事項を三つ書きました。デザインを確認する。印刷設定を確認する。印刷した一ページを確認する。画面では自分の作品を見られますが、印刷後の本当の大きさを確かめるには定規が役立ちました。この作業には、両方が役立ったのです。\n\n部活動の時間、生徒たちはしおりを紙のポケットに入れました。コウタは最初にできた、小さいしおりのことを話しました。友達が、それを見たいと言いました。二つのしおりを並べ、設定によって結果がどう変わったかを確かめました。\n\n次にカードや紙の模型を印刷するとき、コウタは、たくさんコピーする前にもう一つ尋ねるつもりでした。「紙の上の大きさは、計画した大きさと合っているかな？」",
+    "vocab": [
+      [
+        "fit",
+        "「ぴったり収まる／大きさが合う」。物が入れ物や場所に合うことを表す。",
+        "The bookmark fits the paper pocket."
+      ],
+      [
+        "in this case",
+        "「この場合は」。いくつかの可能性のうち、今の状況について説明するときに使う。",
+        "In this case, the print setting made the design smaller."
+      ],
+      [
+        "once more",
+        "「もう一度」。同じ確認や動作を繰り返すときに使う。",
+        "Kota checked the colors once more."
+      ],
+      [
+        "side by side",
+        "「横に並べて」。二つ以上の物を比べやすく並べるときに使う。",
+        "They placed the two bookmarks side by side."
+      ],
+      [
+        "match",
+        "「一致する／合う」。二つの大きさや内容などが同じか、対応することを表す。",
+        "Does the printed size match the plan?"
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-12-0700.jpg",
+    "image_alt": "長さの違う二枚の青いしおりを定規で比べ、印刷設定を確かめる少年と先生"
+  },
+  {
     "date": "2026-12-11",
     "category": "文化・社会",
     "title": "[17:00] The Sentence My Grandmother Changed",
