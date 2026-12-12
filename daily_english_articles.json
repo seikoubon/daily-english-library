@@ -2,6 +2,44 @@
   {
     "date": "2026-12-12",
     "category": "AI・テクノロジー",
+    "title": "[12:00] The Button That Counted Twice",
+    "ja_title": "一度押したのに、二回数えたボタン",
+    "en": "Yuna's computer club was building a small counter for a classroom game. A pushbutton was connected to an electronic board, and the total appeared on a laptop. Each press was supposed to add one. During practice, however, Yuna pressed once and watched the number jump from four to six.\n\nAt first, she thought her finger had moved twice. She asked her partner, Toma, to watch carefully. He saw one clear press, but the counter sometimes added more than one. The result did not happen every time, which made the problem harder to explain.\n\nTheir teacher helped them check the connections and examine the signal from the button. Inside a mechanical switch, metal contacts meet when it is pressed. They can briefly make and break contact several times before settling. This happens so quickly that a person may not notice it, while an electronic board can detect the changes.\n\nThe students' program treated each change from released to pressed as a new action. Several tiny changes could therefore become several counts. The problem was not simply that Yuna had pressed badly. The program needed a better way to understand a physical signal.\n\nTheir teacher introduced the word “debouncing.” In their project, the program would accept a new button state only after the reading had remained steady for a short time. A confirmed press would add one, and the button would need to return to its released state before another press could count.\n\nYuna imagined waiting briefly for a shaky picture to become clear. The program was still receiving information, but it was being more careful about deciding what that information meant. They changed the program and tried the button again.\n\nThis time, they made a test plan. Yuna pressed slowly, pressed more quickly, and held the button down. Toma compared her actions with the total. They also checked repeated trials, because a single successful press would not show whether the occasional problem had disappeared.\n\nThe new version worked better in their tests. However, the teacher reminded them that the waiting time was part of the design. Too little checking might leave unwanted changes; too much could miss a quick action. They needed a setting that suited their button and game.\n\nBefore decorating the counter, Yuna wrote a note beside the program: “One human action may produce several electrical changes.” She had expected the button to send a simple message. Now she understood why even a small input could need careful handling. A useful device had to connect the user's intention with what the machine actually detected.",
+    "ja": "ユナのコンピューター部では、教室のゲーム用に小さなカウンターを作っていました。押しボタンを電子基板につなぎ、合計をノートパソコンに表示する仕組みです。一回押すごとに一つ増える予定でした。ところが練習中、一度押しただけで、数字が四から六へ飛ぶのを見ました。\n\n最初は、自分の指が二回動いたのだと思いました。ペアのトウマに、よく見てほしいと頼みました。トウマには一回だけ、はっきり押したように見えましたが、カウンターはときどき二つ以上増えました。毎回起こるわけではなく、そのため説明が難しくなっていました。\n\n先生は、接続を確認し、ボタンから来る信号を調べるのを手伝いました。機械式スイッチの中では、押すと金属の接点が触れ合います。安定するまでの短い間に、何度か接触と離脱を繰り返すことがあります。人には気づけないほど速くても、電子基板はその変化を検出できます。\n\n生徒たちのプログラムは、離された状態から押された状態への変化を、一つずつ新しい操作として扱っていました。そのため、小さな変化が何度かあると、何回分も数えてしまうことがありました。単にユナの押し方が悪いという問題ではありません。プログラムには、物理的な信号を理解するための、よりよい方法が必要でした。\n\n先生は「debouncing（チャタリング対策）」という言葉を紹介しました。今回の作品では、読み取った状態が短い時間、安定してから、新しいボタンの状態として受け入れるようにします。確認できた一回の押下で一つ増え、もう一度数えるには、ボタンが離された状態へ戻る必要があります。\n\nユナは、揺れている映像がはっきりするのを少し待つ様子を思い浮かべました。プログラムは情報を受け取り続けていますが、それが何を意味するかを、より慎重に決めているのです。二人はプログラムを変え、もう一度ボタンを試しました。\n\n今度はテストの計画を立てました。ユナはゆっくり押したり、速く押したり、押し続けたりしました。トウマは操作と合計を比べました。また、何度も繰り返して確認しました。一回うまく押せただけでは、ときどき起きる問題がなくなったかは分からないからです。\n\n新しい版は、二人のテストではよりよく動きました。ただし先生は、待つ時間も設計の一部だと伝えました。確認が短すぎれば不要な変化が残り、長すぎれば素早い操作を見逃すかもしれません。二人のボタンとゲームに合う設定が必要でした。\n\nカウンターを飾る前に、ユナはプログラムの横にメモを書きました。「人の一回の操作から、電気的な変化が何度も生じることがある。」ボタンは単純なメッセージを送ると思っていました。今では、小さな入力にも丁寧な扱いが必要になる理由が分かりました。役立つ装置には、利用者の意図と、機械が実際に検出したものを結びつけることが必要なのです。",
+    "vocab": [
+      [
+        "be supposed to",
+        "「〜するはずである／〜することになっている」。設計上の動作や予定を説明するときに使う。",
+        "Each button press is supposed to add one to the total."
+      ],
+      [
+        "make and break contact",
+        "「接触したり離れたりする」。スイッチ内部などの接点の動きを説明する表現。",
+        "The metal parts can make and break contact very quickly."
+      ],
+      [
+        "remain steady",
+        "「安定したままである」。信号や状態が変わらず続くことを表す。",
+        "The program waits until the reading remains steady."
+      ],
+      [
+        "hold ... down",
+        "「…を押したままにする」。ボタンやキーを離さず押し続けるときに使う。",
+        "Yuna held the button down to test the counter."
+      ],
+      [
+        "suit",
+        "「〜に適している／〜に合う」。目的や条件にちょうどよいことを表す。",
+        "They chose a waiting time that suited their game."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-12-1200.jpg",
+    "image_alt": "赤いボタンを押す操作と画面のカウンターを比べ、電子工作の動作を確かめる生徒二人と先生"
+  },
+  {
+    "date": "2026-12-12",
+    "category": "AI・テクノロジー",
     "title": "[07:00] The Bookmark That Came Out Too Small",
     "ja_title": "小さく印刷されたしおり",
     "en": "Kota was making bookmarks for his reading club. On the computer, he drew a long blue shape and added a small yellow bird. The bookmark needed to fit a paper pocket. He carefully made it ten centimeters long. Then he saved the design as a PDF and printed one page.\n\nThe colors looked good, but something was strange. The bookmark seemed too small. Kota placed a real ruler beside it. The blue shape was shorter than ten centimeters. He checked the design again. The number on the computer was still right. Had the printer made a mistake?\n\nHis teacher asked him to look at the print settings. One option made the whole page fit the space available on the paper. That option could change the size of everything on the page. In this case, it had made the design smaller. The file had not changed, but the printed result had.\n\n“Should I make the blue shape bigger?” Kota asked. His teacher shook her head. “First, let us try printing without changing the size.” They found an option called “Actual size.” Before printing again, they checked the paper size and looked at the page preview. The bookmark was well inside the page.\n\nThis time, Kota added a simple line to his test page. He made the line ten centimeters long in the file. After printing, he checked it with the real ruler. It was the length he wanted. He checked the bookmark, too. Now it fitted the paper pocket.\n\nKota was happy, but he did not print all the club's bookmarks immediately. He showed the test to his friend and checked the colors and the bird once more. Then they printed the pages they needed. Testing one page first had helped them find the problem before using a lot of paper.\n\nIn his notebook, Kota wrote three short reminders. Check the design. Check the print settings. Check one printed page. The screen could show him his work, but the ruler helped him check the real size after printing. Both were useful for this job.\n\nAt the club meeting, the students put their bookmarks into the paper pockets. Kota told them about the first, smaller one. A friend asked to see it. They placed the two versions side by side and noticed how the settings had changed the result.\n\nThe next time Kota printed a card or a paper model, he would ask one more question before making many copies: Did the size on the page match the size in the plan?",
