@@ -2,6 +2,44 @@
   {
     "date": "2026-12-12",
     "category": "AI・テクノロジー",
+    "title": "[17:00] A Small Task with a Large Key",
+    "ja_title": "小さな仕事に、大きすぎる鍵",
+    "en": "Ren's computer club was testing an AI helper that suggested categories for book descriptions. Their teacher had built a demonstration tool with adjustable access settings. The first task was modest: read a practice list and recommend labels such as science, history, or fiction. Ren was more interested in the suggestions than in the settings.\n\nBefore starting, however, his partner noticed that the helper could read and change every file in the project folder. That folder also contained draft posters and planning notes. None of those files was needed to classify the practice descriptions. The tool had been given a larger key than its present job required.\n\nRen suggested adding a sentence to the instructions: “Do not change any files.” His teacher agreed that clear instructions mattered, but asked another question. “If the job only needs reading, why give it the ability to write at all?” A rule in a request and a restriction enforced by the system serve different purposes.\n\nThey redesigned the trial. First, they placed invented book descriptions in a separate practice folder. Then they limited the helper to reading that folder. Its suggestions would appear on screen for students to review. Applying the labels to the club's real list would remain a separate step.\n\nThe teacher called this the principle of least privilege: provide the access needed for an assigned task, without adding unrelated powers. It applies to ordinary programs and user accounts as well as AI tools. The important question is what the task requires, rather than how impressive or helpful the system appears.\n\nThe students also checked the boundary. Using the demonstration's test controls, they confirmed that changing a practice file was refused and that a file outside the selected folder could not be opened. Ren realized that describing a limit was only the beginning. They needed evidence that the tool actually operated within it.\n\nThe narrower access did not make every suggestion correct. The helper still placed one historical novel under history, and the students discussed whether that label matched their purpose. Permissions controlled what the tool could reach or change; reviewing its output addressed a different problem.\n\nBy the end of the lesson, Ren had two questions beside his original task. What information does the helper need? What actions must it be allowed to take?\n\nHe still wanted useful automation, but he no longer treated wider access as an automatic improvement. A well-designed helper could do a small job with a small key. If a later task needed more access, the club could examine that specific need before changing the boundary.",
+    "ja": "レンのコンピューター部では、本の説明文に分類を提案するAIの補助ツールを試していました。先生が、アクセス設定を調整できる実習用ツールを作ったのです。最初の仕事は控えめなもので、練習用のリストを読み、科学・歴史・小説といったラベルを勧めることでした。レンは設定より、提案の内容に関心がありました。\n\nところが開始前、ペアの生徒が、ツールにはプロジェクトフォルダー内のすべてのファイルを読み、変更する権限があると気づきました。その中には、ポスターの下書きや計画メモもありました。練習用の説明文を分類するのに、それらは必要ありません。今の仕事に必要なものより、大きな鍵が与えられていたのです。\n\nレンは指示に一文を足すことを提案しました。「ファイルを変更しないでください。」先生は明確な指示が大切だと認めましたが、別の問いを返しました。「読むだけの仕事なら、そもそも書き換える能力を与える必要があるかな？」依頼の中のルールと、システムが実際に適用する制限は、異なる役割を持っています。\n\n二人は試し方を設計し直しました。まず、架空の本の説明文を、独立した練習用フォルダーに置きました。そしてツールを、そのフォルダーの読み取りだけに制限しました。提案は画面に表示し、生徒が確認します。部の本当のリストへラベルを反映する作業は、別の手順として残しました。\n\n先生はこれを「最小権限の原則」と呼びました。任された仕事に必要なアクセスを与え、無関係な力を追加しないという考え方です。AIツールだけでなく、普通のプログラムや利用者のアカウントにも当てはまります。大切なのは、システムがどれほどすごく、役立ちそうに見えるかではなく、仕事に何が必要かという問いです。\n\n生徒たちは境界も確認しました。実習ツールのテスト機能を使い、練習用ファイルの変更が拒否され、選んだフォルダーの外のファイルは開けないことを確かめました。レンは、制限を説明することは始まりにすぎないと気づきました。実際にその範囲内で動くという証拠が必要だったのです。\n\nアクセスを狭めても、すべての提案が正しくなるわけではありません。ツールは歴史小説を一つ、歴史の分類に入れました。生徒たちは、そのラベルが自分たちの目的に合うかを話し合いました。権限が管理するのは、ツールが何にアクセスし、何を変えられるかです。出力を点検することは、別の問題に対応しています。\n\n授業の終わりまでに、レンは元の仕事の横へ二つの問いを加えました。補助ツールに必要な情報は何か。どんな操作を許す必要があるか。\n\nレンは今でも、役立つ自動化を望んでいました。ただ、広いアクセスが自動的に改善を意味するとは考えなくなりました。適切に設計された補助ツールなら、小さな鍵で小さな仕事ができます。後の仕事に、もっと広いアクセスが必要になったら、その具体的な必要を調べてから境界を変えればよいのです。",
+    "vocab": [
+      [
+        "modest",
+        "「控えめな／大がかりではない」。目標や規模が比較的小さいことを表す。",
+        "Their first task was modest: read a short practice list."
+      ],
+      [
+        "enforce",
+        "「実際に適用する／守らせる」。規則や制限が仕組みとして確実に働くようにすることを表す。",
+        "The system enforced the rule that files could only be read."
+      ],
+      [
+        "least privilege",
+        "「最小権限」。担当する仕事に必要な範囲だけ、アクセスや操作を許す考え方。",
+        "The teacher used least privilege when setting up the helper."
+      ],
+      [
+        "operate within",
+        "「〜の範囲内で動く」。決められた条件や境界を越えずに動作することを表す。",
+        "They checked that the tool operated within the selected folder."
+      ],
+      [
+        "address a problem",
+        "「問題に対処する」。問題を解決・改善するために取り組むことを表す。",
+        "Reviewing the labels addressed a different problem from limiting access."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-12-1700.jpg",
+    "image_alt": "本の分類を手伝うAIのアクセス範囲について、画面の一つのフォルダーを見ながら話し合う生徒二人と先生"
+  },
+  {
+    "date": "2026-12-12",
+    "category": "AI・テクノロジー",
     "title": "[12:00] The Button That Counted Twice",
     "ja_title": "一度押したのに、二回数えたボタン",
     "en": "Yuna's computer club was building a small counter for a classroom game. A pushbutton was connected to an electronic board, and the total appeared on a laptop. Each press was supposed to add one. During practice, however, Yuna pressed once and watched the number jump from four to six.\n\nAt first, she thought her finger had moved twice. She asked her partner, Toma, to watch carefully. He saw one clear press, but the counter sometimes added more than one. The result did not happen every time, which made the problem harder to explain.\n\nTheir teacher helped them check the connections and examine the signal from the button. Inside a mechanical switch, metal contacts meet when it is pressed. They can briefly make and break contact several times before settling. This happens so quickly that a person may not notice it, while an electronic board can detect the changes.\n\nThe students' program treated each change from released to pressed as a new action. Several tiny changes could therefore become several counts. The problem was not simply that Yuna had pressed badly. The program needed a better way to understand a physical signal.\n\nTheir teacher introduced the word “debouncing.” In their project, the program would accept a new button state only after the reading had remained steady for a short time. A confirmed press would add one, and the button would need to return to its released state before another press could count.\n\nYuna imagined waiting briefly for a shaky picture to become clear. The program was still receiving information, but it was being more careful about deciding what that information meant. They changed the program and tried the button again.\n\nThis time, they made a test plan. Yuna pressed slowly, pressed more quickly, and held the button down. Toma compared her actions with the total. They also checked repeated trials, because a single successful press would not show whether the occasional problem had disappeared.\n\nThe new version worked better in their tests. However, the teacher reminded them that the waiting time was part of the design. Too little checking might leave unwanted changes; too much could miss a quick action. They needed a setting that suited their button and game.\n\nBefore decorating the counter, Yuna wrote a note beside the program: “One human action may produce several electrical changes.” She had expected the button to send a simple message. Now she understood why even a small input could need careful handling. A useful device had to connect the user's intention with what the machine actually detected.",
