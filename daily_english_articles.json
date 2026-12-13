@@ -2,6 +2,44 @@
   {
     "date": "2026-12-13",
     "category": "投資・経済",
+    "title": "[12:00] One Oven, Two Good Choices",
+    "ja_title": "一つのオーブン、二つのよい選択",
+    "en": "Mari spent a Saturday helping her uncle at his neighborhood bakery. Before opening, he showed her the baking schedule. Most of the oven time was already filled, but one space remained in the afternoon. “We can use that time only once,” he said. Mari soon discovered why this mattered.\n\nA customer called to order cookies for a small party. Soon afterward, a café asked for bread for its evening sandwiches. Either order would use the remaining oven time. Both customers offered a fair price, and both orders seemed useful. However, her uncle could not promise to make them both.\n\nMari first looked at the total payments. The café would pay more, so she thought the decision was easy. Her uncle asked her to check the ingredients and packaging as well. Bread needed different materials from cookies. The larger payment alone did not show how much money would remain after those costs.\n\nTogether, they wrote down the expected costs for each order. Then they considered the work outside the oven. The cookies would need careful decoration. The bread would require cutting and packing just when the shop usually became busy. They also had to leave enough time to prepare the oven for the next morning.\n\n“Even an empty space has value,” her uncle explained. “If we choose one order, we give up the chance to accept the other.” Mari had thought that a cost always meant money leaving a wallet. Now she saw that a choice could also cost them another opportunity.\n\nIn this imaginary bakery, they chose the cookies. The party customer could collect them before the busy period, and Mari could help with the decoration. Her uncle politely told the café that he could not meet its request that evening. He offered to discuss an order for another day instead.\n\nThe choice did not mean that cookies were always better than bread. On another weekend, a different schedule or an extra worker might change the decision. The important point was to compare realistic choices using the same limited resources. A hopeful promise would not create more oven time.\n\nThat evening, Mari looked at her own weekend plan. She wanted to join a sports practice and attend a drawing class held at the same time. Both were good activities, but she could not do both. She understood her uncle's lesson: choosing carefully means noticing not only what we gain, but also what we leave behind.",
+    "ja": "マリは土曜日に、近所でパン屋を営むおじさんを手伝いました。開店前、おじさんは焼く予定表を見せてくれました。オーブンを使う時間はほとんど埋まっていましたが、午後に一つ空きがありました。「この時間は一度しか使えないんだ」と言いました。マリは間もなく、その意味を知りました。\n\n小さなパーティー用のクッキーを注文したいという電話がありました。そのすぐ後、カフェから夕方のサンドイッチ用のパンを頼まれました。どちらの注文も、残っているオーブンの時間を使います。どちらのお客さんも妥当な金額を提示し、どちらも役に立つ注文に思えました。しかし、おじさんは両方作るとは約束できませんでした。\n\nマリは最初に、支払われる総額を見ました。カフェの方が多く払うので、簡単に決められると思いました。おじさんは、材料と包装も調べるように言いました。パンにはクッキーとは違う材料が必要です。支払額が大きいというだけでは、それらの費用を引いた後にいくら残るかは分かりません。\n\n二人は、それぞれの注文にかかる費用の見込みを書き出しました。それから、オーブンの外で行う作業も考えました。クッキーには丁寧な飾り付けが必要です。パンは、店がいつも忙しくなる時間帯に切って包装しなければなりません。翌朝に備えてオーブンを整える時間も、十分残す必要がありました。\n\n「空いている時間にも価値があるんだ」と、おじさんは説明しました。「一つの注文を選べば、もう一つを受ける機会を手放すことになる。」マリは、費用とはいつも財布から出ていくお金だと思っていました。しかし、何かを選ぶことで、別の機会を失うこともあると分かりました。\n\nこの架空のパン屋では、二人はクッキーを選びました。パーティーのお客さんは忙しい時間帯の前に受け取ることができ、マリは飾り付けを手伝えました。おじさんはカフェに、その日の夕方には依頼に応えられないと丁寧に伝えました。その代わりに、別の日の注文について相談することを提案しました。\n\nこの選択は、クッキーがいつでもパンよりよいという意味ではありません。別の週末には、予定が違ったり、働く人がもう一人いたりすれば、判断が変わるかもしれません。大切なのは、同じ限られた資源を使う現実的な選択肢を比べることです。楽観的な約束をしても、オーブンを使える時間は増えません。\n\nその晩、マリは自分の週末の予定を見ました。同じ時間に行われるスポーツの練習と絵の教室に、どちらも参加したいと思っていました。両方ともよい活動ですが、両方はできません。マリはおじさんの教えを理解しました。注意深く選ぶには、得られるものだけでなく、手放すものにも気づくことが必要なのです。",
+    "vocab": [
+      [
+        "remain",
+        "「残る」。時間や物、お金などが、使われずに残っていることを表す。",
+        "One space remained in the baking schedule."
+      ],
+      [
+        "give up the chance to",
+        "「〜する機会を手放す」。別の選択をするために、可能だったことを諦める場合に使う。",
+        "They gave up the chance to accept another order."
+      ],
+      [
+        "meet a request",
+        "「依頼に応える」。頼まれた内容や条件を満たすことを表す。",
+        "The bakery could not meet the café's request that evening."
+      ],
+      [
+        "limited resources",
+        "「限られた資源」。使える時間・人手・設備・お金などに限りがあることを表す。",
+        "We must plan carefully when we have limited resources."
+      ],
+      [
+        "opportunity cost",
+        "「機会費用」。ある選択によって手放す、次によい選択肢から得られたはずの価値。時間やお金の使い道を比べる際に使う。",
+        "The value of the other order was an opportunity cost of their choice."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-13-1200.jpg",
+    "image_alt": "パン屋でクッキーと食パンを前に、オーブンを使う予定を相談する少女とパン職人のおじさん"
+  },
+  {
+    "date": "2026-12-13",
+    "category": "投資・経済",
     "title": "[07:00] The Same Flower in Two Pots",
     "ja_title": "同じ花、二つの鉢",
     "en": "On Sunday morning, Yuto helped his aunt at a small flower market. They had two kinds of pots on their table. Some flowers grew in simple brown pots. Others were in colorful pots that his aunt had painted. The flowers were the same kind and about the same size.\n\nThe simple pots cost two hundred yen each. The painted ones cost three hundred yen. Yuto looked at the signs and asked a question. “Why would anyone buy the painted one? They can get the same flower for less money.” His aunt smiled. “Let us watch and listen today.”\n\nTheir first customer was a man with a large garden. He wanted several flowers for an empty space near his gate. He chose the simple pots. He would put the plants into the ground, so he did not need colorful pots. Yuto helped him carry the flowers to his bag.\n\nNext, a woman stopped beside the table. She was visiting a friend that afternoon and wanted a small gift. She looked at the painted pots for a long time. Then she chose a blue one. “My friend loves this color,” she said. For her, the pot was part of the gift.\n\nA girl about Yuto's age came with her father. She already had a favorite pot at home. She chose a flower in a simple pot and planned to move it later. Another customer wanted something bright for a desk. He liked a yellow painted pot and bought it with the flower.\n\nAt lunch, Yuto told his aunt what he had noticed. The customers were not all asking the same question. Some wanted plants for a garden. Others wanted a gift or something for a room. The price mattered, but so did the job they wanted the flower and pot to do.\n\nHis aunt explained that painting the pots also took time and materials. The extra money was not all extra profit. Yuto looked at the paintbrushes in her box. He had enjoyed watching her paint, but he had not thought about that work when he first compared the prices.\n\nIn the afternoon, Yuto changed his question. He began asking customers, “Where will you put the flower?” Their answers helped him show them a useful choice. He still told them the price clearly and let them decide.\n\nBy the end of the day, both kinds had sold. Yuto had learned something from two small signs. A cheaper choice can be right for one person, while another person may need something different.",
