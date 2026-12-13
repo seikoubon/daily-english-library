@@ -2,6 +2,44 @@
   {
     "date": "2026-12-13",
     "category": "投資・経済",
+    "title": "[17:00] The Bicycle Behind the Price Tag",
+    "ja_title": "値札の向こうにある自転車の情報",
+    "en": "At a fictional secondhand bicycle shop, Hana helped her father prepare for a weekend sale. Two bicycles stood near the entrance. They were similar in size and appearance, but one had recently received new brake parts. Hana's father knew their repair histories. A person passing the window could see only their price tags.\n\nOne customer studied the more expensive bicycle and frowned. “They look almost the same,” he said. “How do I know the difference is worth paying for?” Hana began listing its attractive features, but he remained uncertain. A confident description did not answer his question about its condition.\n\nAfter he left, Hana suggested reducing the price. Her father hesitated. They had paid for the replacement parts and the mechanic's time. Lowering every price might attract attention, yet it would also make careful repairs harder to afford. The difficulty was that customers could not easily observe the work already done.\n\nThis is an example of information asymmetry: one side of a transaction knows more than the other. When buyers cannot distinguish a carefully repaired bicycle from a neglected one, they may be unwilling to pay the higher price. A seller's knowledge has limited value in a sale unless the buyer has a reason to trust it.\n\nHana and her father decided to make their information easier to examine. They prepared a short repair record for each bicycle, separating completed work from remaining problems. They included dates and receipts where available. They also invited customers to ask questions and arrange an independent inspection before deciding.\n\nThe records did not promise that nothing would ever break. They could not describe every hidden weakness or predict future use. However, they gave customers something more useful than a general claim that every bicycle was excellent. A buyer could compare specific facts and decide which uncertainties still mattered.\n\nThe first customer returned that afternoon. He read the records and asked about a part that had not been replaced. After discussing it, he chose the less expensive bicycle because it suited his planned use. Another customer selected the repaired one. Clearer information helped them reach different, informed decisions.\n\nHana realized that trust did not require everyone to choose the same product. It allowed people to understand an offer well enough to accept or reject it. By the end of the sale, she had stopped treating the price tag as the whole message. The evidence behind it was part of the transaction, too.",
+    "ja": "架空の中古自転車店で、ハナは週末の販売会に向けた準備をする父を手伝っていました。入口の近くに二台の自転車が並んでいました。大きさも見た目も似ていましたが、一台は最近、ブレーキの部品を交換していました。父はそれぞれの修理歴を知っていました。窓の前を通る人に見えるのは、値札だけでした。\n\nあるお客さんは値段の高い自転車をじっと見て、顔をしかめました。「ほとんど同じに見えるよ。その違いにお金を払う価値があると、どうすれば分かるの？」ハナは魅力的な特徴を挙げ始めましたが、お客さんの迷いは消えませんでした。自信に満ちた説明では、自転車の状態についての疑問に答えられなかったのです。\n\nお客さんが帰った後、ハナは値下げを提案しました。父はためらいました。交換部品と整備士の作業時間に、お金をかけていたからです。すべて値下げすれば注目は集められるかもしれませんが、丁寧な修理の費用を賄いにくくもなります。問題は、すでに行った作業を、お客さんが簡単には確かめられないことでした。\n\nこれは「情報の非対称性」の一例です。取引の一方が、他方より多くのことを知っている状態を指します。買い手が丁寧に修理された自転車と、手入れされていないものを区別できなければ、高い値段を払いたがらないかもしれません。買い手に信用できる理由がなければ、売り手の知識は販売の場で十分な価値を発揮できません。\n\nハナと父は、自分たちが持つ情報を確かめやすくしようと決めました。自転車ごとに短い修理記録を作り、完了した作業と残っている問題を分けて記載しました。分かる範囲で、日付と領収書も添えました。また、決める前に質問したり、独立した第三者による点検を手配したりすることも、お客さんに勧めました。\n\n記録は、今後絶対に故障しないと約束するものではありません。隠れた弱点をすべて説明したり、将来の使われ方を予測したりすることはできません。それでも、どの自転車もすばらしいという大まかな宣伝より役立つ情報を、お客さんに提供できました。買い手は具体的な事実を比較し、まだ残る不確実な点のうち、何が自分にとって重要か判断できます。\n\n最初のお客さんが、その日の午後に戻ってきました。記録を読み、交換されていない部品について質問しました。話し合った後、自分の使い方に合うという理由で、安い方の自転車を選びました。別のお客さんは、修理された方を選びました。情報が明確になったことで、それぞれが理解した上で異なる判断を下せたのです。\n\nハナは、信頼のために全員が同じ商品を選ぶ必要はないと気づきました。信頼があれば、人は提案を受け入れるか断るかを決められるほど、内容を理解できます。販売会が終わる頃、ハナは値札だけが伝える内容のすべてだとは考えなくなっていました。その値段を裏付ける証拠も、取引の一部だったのです。",
+    "vocab": [
+      [
+        "information asymmetry",
+        "「情報の非対称性」。取引の当事者間で、持っている情報の量や質に差がある状態を説明する経済用語。",
+        "Repair records can reduce information asymmetry between sellers and buyers."
+      ],
+      [
+        "distinguish A from B",
+        "「AとBを区別する」。似たものの違いを見分けるときに使う。",
+        "Customers wanted to distinguish a repaired bicycle from a neglected one."
+      ],
+      [
+        "where available",
+        "「入手できる場合には／存在する範囲で」。資料などを、手に入るものに限って添える際に使う。",
+        "The shop attached receipts where available."
+      ],
+      [
+        "independent inspection",
+        "「独立した第三者による点検」。売り手などの当事者から独立した立場で状態を確認すること。",
+        "The buyer arranged an independent inspection before making a decision."
+      ],
+      [
+        "informed decision",
+        "「十分な情報を踏まえた判断」。関連する事実や条件を理解した上で決めることを表す。",
+        "The repair history helped her make an informed decision."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-13-1700.jpg",
+    "image_alt": "中古自転車店で、少女と父親が修理記録と領収書を示し、お客さんが自転車の状態を確かめる様子"
+  },
+  {
+    "date": "2026-12-13",
+    "category": "投資・経済",
     "title": "[12:00] One Oven, Two Good Choices",
     "ja_title": "一つのオーブン、二つのよい選択",
     "en": "Mari spent a Saturday helping her uncle at his neighborhood bakery. Before opening, he showed her the baking schedule. Most of the oven time was already filled, but one space remained in the afternoon. “We can use that time only once,” he said. Mari soon discovered why this mattered.\n\nA customer called to order cookies for a small party. Soon afterward, a café asked for bread for its evening sandwiches. Either order would use the remaining oven time. Both customers offered a fair price, and both orders seemed useful. However, her uncle could not promise to make them both.\n\nMari first looked at the total payments. The café would pay more, so she thought the decision was easy. Her uncle asked her to check the ingredients and packaging as well. Bread needed different materials from cookies. The larger payment alone did not show how much money would remain after those costs.\n\nTogether, they wrote down the expected costs for each order. Then they considered the work outside the oven. The cookies would need careful decoration. The bread would require cutting and packing just when the shop usually became busy. They also had to leave enough time to prepare the oven for the next morning.\n\n“Even an empty space has value,” her uncle explained. “If we choose one order, we give up the chance to accept the other.” Mari had thought that a cost always meant money leaving a wallet. Now she saw that a choice could also cost them another opportunity.\n\nIn this imaginary bakery, they chose the cookies. The party customer could collect them before the busy period, and Mari could help with the decoration. Her uncle politely told the café that he could not meet its request that evening. He offered to discuss an order for another day instead.\n\nThe choice did not mean that cookies were always better than bread. On another weekend, a different schedule or an extra worker might change the decision. The important point was to compare realistic choices using the same limited resources. A hopeful promise would not create more oven time.\n\nThat evening, Mari looked at her own weekend plan. She wanted to join a sports practice and attend a drawing class held at the same time. Both were good activities, but she could not do both. She understood her uncle's lesson: choosing carefully means noticing not only what we gain, but also what we leave behind.",
