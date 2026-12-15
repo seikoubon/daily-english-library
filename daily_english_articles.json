@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-16",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Robot That Started Facing the Door",
+    "ja_title": "ドアの方を向いていたロボット",
+    "en": "In an imaginary school lesson, Nao and her friend programmed a small robot to carry a paper star. Their classroom had a clear space on the floor. A blue box waited near a desk. The students wanted the robot to take the star from a starting line to the box.\n\nTheir robot followed a simple list of commands. First, it moved forward fifty centimeters. Then it turned right. Finally, it moved forward another fifty centimeters and stopped. It had no program for finding the blue box by itself. The students had to choose the starting place and direction carefully.\n\nNao put a piece of tape on the floor and drew an arrow on it. She placed the robot over the tape, facing the arrow's direction. Her friend checked the commands on a tablet. When they started the program, the robot followed the path and stopped beside the box. Both students smiled.\n\nTheir teacher came over to watch. Nao picked up the robot and carried it back. She placed it on the tape again, but this time it faced the classroom door. Nobody noticed the change. Her friend pressed the start button. The robot moved away from the box and stopped in a different place.\n\n“The program is wrong now,” Nao said. She wanted to change the last command. Her teacher asked her to wait. Had the list of commands changed? Her friend checked the screen. It was exactly the same. Then they looked at the floor and the arrow under the robot.\n\nThey discovered that they had changed the direction before the second trip. The word forward meant forward from the robot's position. It did not mean toward the window every time. A right turn also depended on which way the robot was facing. The same list could lead to a different place.\n\nNao turned the robot to face the arrow and tried again. This time, it reached the box. She wrote a short note beside their program: start on the tape and face the arrow. Her friend added a drawing so they could remember the setup easily.\n\nBefore showing the robot to another class, they practiced taking turns. One student read the note while the other prepared the robot. They checked the starting position before each trip. The paper star arrived at the box several times.\n\nNao still liked writing commands, but she now paid more attention to the moment before pressing start. A clear program needed a clear beginning, too. The arrow on the floor had become part of their plan.",
+    "ja": "架空の学校の授業で、ナオと友達は、小さなロボットに紙の星を運ばせるプログラムを作りました。教室の床には、物を置いていない空間がありました。机の近くには青い箱が置かれています。二人は、出発線から箱まで、ロボットに星を運んでほしいと考えていました。\n\nロボットは、簡単な命令の一覧に従います。まず50センチ前に進みます。それから右に曲がります。最後に、さらに50センチ前に進んで止まります。自分で青い箱を見つけるプログラムはありません。出発する場所と向きは、生徒たちが注意して決める必要がありました。\n\nナオは床にテープを貼り、矢印を描きました。テープの上に、矢印の方向を向くようにロボットを置きました。友達はタブレットで命令を確認しました。プログラムを動かすと、ロボットは決めた道を進み、箱のそばで止まりました。二人は笑顔になりました。\n\n先生が見に来ました。ナオはロボットを持ち上げ、出発点に運びました。再びテープの上に置きましたが、今度は教室のドアの方を向いていました。誰も変化に気づきませんでした。友達が開始ボタンを押すと、ロボットは箱から離れて進み、別の場所で止まりました。\n\n「プログラムがおかしくなったんだ」と、ナオは言いました。最後の命令を変えようとしました。先生は少し待つように言いました。命令の一覧は変わったのでしょうか。友達が画面を確認します。全く同じでした。それから二人は床と、ロボットの下の矢印を見ました。\n\n二回目に動かす前に、向きを変えていたことが分かりました。「前に」は、ロボットの位置を基準にした前という意味でした。毎回、窓の方へという意味ではありません。右に曲がることも、ロボットがどちらを向いているかによって変わります。同じ命令の一覧でも、違う場所に行くことがあるのです。\n\nナオは矢印の方を向くようにロボットを回し、もう一度試しました。今度は箱に着きました。プログラムの横に、「テープの上から、矢印の方を向いて出発する」と短いメモを書きました。友達は、準備の仕方を覚えやすいように絵も加えました。\n\n別のクラスに見せる前に、二人は交代で練習しました。一人がメモを読み、もう一人がロボットを準備します。毎回、動かす前に出発時の位置と向きを確かめました。紙の星は何度も箱に届きました。\n\nナオは今も命令を書くのが好きですが、開始ボタンを押す前の瞬間にも、より注意を向けるようになりました。分かりやすいプログラムには、はっきりした出発条件も必要だったのです。床の矢印も、二人の計画の一部になりました。",
+    "vocab": [
+      [
+        "command",
+        "「命令」。コンピューターやロボットに、何をするかを伝える指示を表す。",
+        "The robot followed each command in the list."
+      ],
+      [
+        "face",
+        "「〜の方を向く」。人や物の正面が、どちらの方向にあるかを述べる動詞。",
+        "The robot faced the classroom door."
+      ],
+      [
+        "depend on",
+        "「〜によって決まる／〜に左右される」。結果が、ある条件に関わることを表す。",
+        "The robot's path depended on its starting direction."
+      ],
+      [
+        "take turns",
+        "「交代でする」。二人以上が順番に同じ活動を行うときに使う。",
+        "The students took turns preparing the robot."
+      ],
+      [
+        "pay attention to",
+        "「〜に注意を向ける」。大切な点をよく見たり、気をつけたりする表現。",
+        "Nao paid attention to the arrow before pressing start."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-16-0700.jpg",
+    "image_alt": "教室で紙の星を載せた小さなロボットの向きを、床の矢印を見ながら確かめる二人の生徒と先生"
+  },
+  {
     "date": "2026-12-15",
     "category": "科学",
     "title": "[17:00] The Fallen Tree That Still Supported Life",
