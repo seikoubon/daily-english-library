@@ -2,6 +2,44 @@
   {
     "date": "2026-12-16",
     "category": "AI・テクノロジー",
+    "title": "[17:00] The Save That Erased a Correction",
+    "ja_title": "保存で消えてしまった訂正",
+    "en": "In a fictional school media club, Emi and Kota were preparing a digital poster for a winter concert. The file contained a photograph, a short introduction, and the starting time. They each downloaded a copy from a shared folder, planning to improve different parts before the afternoon meeting.\n\nEmi checked the event details with the teacher and corrected the starting time. She saved her revised poster in the shared folder. Meanwhile, Kota adjusted the photograph on his own copy. He had opened it before Emi's correction, so his file still contained the old time.\n\nWhen Kota finished, he uploaded his poster under the same filename. In their simple file system, this action replaced the existing file instead of combining the edits. His brighter photograph appeared, but Emi's corrected time disappeared. Neither student had intended to remove the other's work.\n\nAt the meeting, Emi noticed the mistake immediately. Kota pointed to the latest upload time and said that the newest file should be correct. Their teacher asked what the upload time actually proved. It showed when the file had been saved there, not whether every detail inside it was up to date.\n\nThe students compared their separate copies. One had the correct time and the original photograph. The other had the improved photograph and the old time. Both contained useful changes, and neither was a complete replacement for the other's work. Choosing only the most recent upload would lose part of their progress.\n\nThey made a new version that included both improvements. Before publishing it, Emi checked the event details again while Kota checked the photograph. They also asked a third club member to read the final poster. The students wanted to confirm the result, rather than assume that combining two files had solved everything.\n\nFor the next poster, they agreed on a clearer process. Before replacing the shared file, an editor would check whether someone else had changed it since their copy was taken. If so, they would compare the changes before saving. They would keep earlier versions available until the final poster was approved.\n\nThe teacher explained that software can help people manage different versions, but the club still needed to understand what its own tools did. A familiar save button did not tell them whether changes would be combined, replaced, or preserved elsewhere.\n\nEmi and Kota had both improved the poster. The trouble came from treating two separate histories as if they were one. Their new habit was simple: before saving over shared work, find out what has changed while you were away.",
+    "ja": "架空の学校のメディア部で、エミとコウタは冬の演奏会のデジタルポスターを準備していました。ファイルには、写真、短い紹介文、開演時刻が載っています。二人は午後の打ち合わせまでに、それぞれ違う部分を改善しようと、共有フォルダーから一部ずつダウンロードしました。\n\nエミは先生に催しの詳細を確認し、開演時刻を訂正しました。修正したポスターを共有フォルダーに保存します。その間、コウタは自分のコピーで写真を調整していました。エミの訂正より前に開いたものなので、彼のファイルには古い時刻が残っていました。\n\nコウタは作業を終えると、同じファイル名でポスターをアップロードしました。二人が使う簡単なファイル管理の仕組みでは、この操作は編集内容を組み合わせず、既存のファイルを置き換えます。明るくした写真は表示されましたが、エミが訂正した時刻は消えました。どちらも、相手の作業を消すつもりはありませんでした。\n\n打ち合わせで、エミはすぐに間違いに気づきます。コウタは最新のアップロード時刻を指し、新しいファイルなら正しいはずだと言いました。先生は、そのアップロード時刻が実際に何を証明するのかと尋ねます。それが示すのは、いつそこに保存されたかであって、中身のすべてが最新かどうかではありません。\n\n二人は別々のコピーを比較しました。一方には正しい時刻と元の写真があり、もう一方には改善した写真と古い時刻があります。どちらにも役立つ変更があり、相手の作業を完全に置き換えられるものではありません。最後にアップロードした方だけを選べば、進めた作業の一部を失うことになります。\n\n二人は両方の改善を含む新しい版を作りました。公開前に、エミは催しの詳細を再確認し、コウタは写真を確かめます。さらに別の部員にも、完成したポスターを読んでもらいました。二つのファイルを組み合わせたから全部解決したと決めつけず、結果を確認したかったのです。\n\n次のポスターでは、もっと明確な手順にしようと決めました。共有ファイルを置き換える前に、編集者は自分がコピーを取ってから、ほかの人が変更していないか確かめます。変更があれば、保存前に内容を比較します。最終ポスターが承認されるまでは、以前の版も使える状態で残しておきます。\n\n先生は、ソフトウェアは版の管理を助けてくれるものの、部員たち自身も、使う道具が何をするか理解する必要があると説明しました。見慣れた保存ボタンだけでは、変更が組み合わされるのか、置き換えられるのか、別の場所に残るのかは分かりません。\n\nエミもコウタも、ポスターを改善していました。問題は、別々に進んだ二つの履歴を、一つであるかのように扱ったことでした。二人の新しい習慣は簡単です。共有の作業を上書きする前に、自分が離れている間に何が変わったのかを確かめるのです。",
+    "vocab": [
+      [
+        "revised",
+        "「修正した／改訂した」。元の内容を見直して変更した版を説明するときに使う。",
+        "Emi saved her revised poster after checking the starting time."
+      ],
+      [
+        "up to date",
+        "「最新の／現状に合った」。情報が現在の正しい状態を反映していることを表す。",
+        "A recent upload does not prove that every detail is up to date."
+      ],
+      [
+        "compare",
+        "「比較する」。二つ以上の版などの共通点や違いを確かめるときに使う。",
+        "They compared both copies before making a new version."
+      ],
+      [
+        "preserve",
+        "「保持する／残す」。変更や消失から、情報や成果を守って残すことを表す。",
+        "The club wanted to preserve both students' improvements."
+      ],
+      [
+        "save over",
+        "「上書き保存する」。既存のファイルを、新しい内容のファイルで置き換えるときに使う。",
+        "Check the shared file before you save over someone else's work."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-16-1700.jpg",
+    "image_alt": "冬の演奏会ポスターの紙面と画面を見比べ、消えた訂正と写真の変更を確認する二人の生徒と先生"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "AI・テクノロジー",
     "title": "[12:00] The Paintbrush Called a Pencil",
     "ja_title": "鉛筆と呼ばれた絵筆",
     "en": "In this imaginary story, Aki's school art club had a cupboard full of drawing tools. For a technology project, she and her friend created a picture-sorting app. They wanted it to label photographs of pencils and markers. At first, their plan seemed simple: show the app a picture and let it choose one of those two names.\n\nThey prepared example photographs for the app to learn from. Some showed short pencils, while others showed long ones. The markers had different colors and shapes. After training, they tried photographs that had not been used in the examples. The app made several correct choices, and Aki felt ready to demonstrate it.\n\nThen her teacher placed a paintbrush on the table. Aki took a photograph and waited for the result. The screen displayed pencil. Everyone could see the hairs at the end of the brush, so the answer seemed strange. Her friend tried another angle, but the screen still gave one of the same two labels.\n\nThe teacher asked them to look at the choices their app was allowed to make. It could say pencil or marker. It had no choice for a paintbrush, and they had not given it a way to say that neither label fitted. The students had built a system with a narrower task than their demonstration suggested.\n\nAki realized that a clear answer on a screen could hide a missing question. Before asking which kind of tool appeared in a photograph, they needed to consider whether it belonged to the kinds their app could handle. A familiar shape alone did not make the paintbrush a pencil.\n\nFor the next version, they added a review step. Users could mark a result as needing a human check instead of accepting it immediately. Aki also changed the introduction to explain that the project covered only pencils and markers. She placed paintbrushes and other tools in a separate group for testing.\n\nAdding more labels might be useful later, but each new group would need suitable examples and fresh tests. The students could not assume that a longer menu would automatically solve every mistake. They wrote down confusing cases and discussed what each one showed about their project.\n\nAt the club meeting, Aki demonstrated the paintbrush result before showing the successful examples. She wanted her classmates to understand both. Her project was still useful for learning, and the mistake had made it more interesting. A label told her what the app had selected; she still had to judge whether that selection made sense.",
