@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-20",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Sensor Under the Leaf",
+    "ja_title": "葉っぱの下のセンサー",
+    "en": "In an imaginary school science club, Sora and Mei make a small light meter. It has a sensor and a screen. The sensor checks the light at one place. On their screen, a larger number means more light.\n\nThe two students want to compare places for a classroom plant. They put the plant near a window and place the sensor beside its pot. They write the number in a notebook. Then they move both things to a table farther from the window. The number becomes smaller.\n\n\"The window looks better,\" Sora says.\n\nThe next morning, Mei checks the meter again. The plant is still by the window, but the number is much lower. She looks outside. The sky is bright.\n\n\"Maybe our meter is broken,\" she says.\n\nSora brings another plant to the window. Its number is higher. Now he thinks something is wrong with the first plant.\n\nTheir teacher comes over. She does not change the meter or move the plant. Instead, she asks them to look carefully at the sensor.\n\nA large leaf is hanging just above it. The sensor is in the leaf's shadow. Mei gently moves the sensor a little to the side. The number rises.\n\n\"The meter was checking the light here,\" the teacher explains. She points to the small dark space under the leaf. \"It was not checking every leaf at once.\"\n\nSora draws the pot, the leaf, and the sensor in their notebook. Mei adds a note about the shadow. They also write down the time. Next, they compare the readings at several places around the plant.\n\nThey do not choose the largest number and forget the others. They keep all the notes, including where they put the sensor. A number is easier to understand when they know how they got it.\n\nThe club has not learned everything about growing plants. Light is only one thing to think about. However, the students have learned something useful about their new tool.\n\nA sensor can help us notice a change. It cannot explain the whole situation by itself. Before we say that a number is good, bad, or wrong, we can ask a simple question: what did this tool actually check?\n\nMei still likes watching the numbers change. Now she looks at the space around the sensor, too. The small screen tells one part of the story. Her eyes and notes help her find the rest.",
+    "ja": "架空の学校の科学クラブで、ソラとメイは小さな光の測定器を作ります。センサーと画面が付いています。センサーは一か所の明るさを調べます。二人の画面では、大きい数字ほど光が多いことを表します。\n\n二人は、教室の植物を置く場所を比べたいと思っています。植物を窓のそばに置き、鉢の横にセンサーを置きます。数字をノートに書きます。それから、植物とセンサーの両方を窓から離れたテーブルに移します。数字が小さくなります。\n\n「窓のそばのほうがよさそうだね」とソラが言います。\n\n翌朝、メイはまた測定器を見ます。植物はまだ窓のそばにありますが、数字はずっと低くなっています。外を見ると、空は明るいです。\n\n「測定器が壊れたのかもしれない」とメイは言います。\n\nソラは、別の植物を窓のそばに持ってきます。その数字は高くなります。今度は、最初の植物に何か問題があるのだと考えます。\n\n先生がやってきます。測定器を取り替えたり、植物を動かしたりはしません。代わりに、センサーをよく見るよう二人に言います。\n\n大きな葉が、センサーのすぐ上に垂れています。センサーは葉の影の中にあるのです。メイがセンサーをそっと少し横に動かすと、数字が上がります。\n\n「測定器は、ここの明るさを調べていたのよ」と先生は説明します。葉の下の、小さな暗い場所を指さします。「すべての葉を一度に調べていたわけではないの」\n\nソラは、ノートに鉢と葉とセンサーの絵を描きます。メイは影についてのメモを加えます。時刻も書き留めます。次に、植物の周りの何か所かで測った値を比べます。\n\n二人は、いちばん大きい数字だけを選んで、ほかを忘れるようなことはしません。センサーをどこに置いたかも含めて、すべての記録を残します。どのように数字を得たか分かっていれば、その数字を理解しやすくなります。\n\nクラブで、植物の育て方がすべて分かったわけではありません。光は、考えることの一つにすぎません。それでも、二人は新しい道具について役立つことを学びました。\n\nセンサーは、変化に気づくのを助けてくれます。しかし、それだけで状況のすべてを説明することはできません。数字をよい、悪い、間違っていると言う前に、簡単な質問をしてみましょう。この道具は、実際には何を調べたのでしょうか。\n\nメイは今でも、数字が変わるのを見るのが好きです。今では、センサーの周りも見ます。小さな画面が伝えているのは、全体の一部分です。目で見ることと記録が、残りを見つける助けになります。",
+    "vocab": [
+      [
+        "compare",
+        "「比べる」。二つ以上のものを見て、違いや共通点を調べるときに使います。",
+        "Let's compare these two pictures."
+      ],
+      [
+        "something is wrong with ...",
+        "「〜に何か問題がある」。物の調子や状態がおかしいと伝える表現です。",
+        "Something is wrong with this clock."
+      ],
+      [
+        "at once",
+        "「一度に、同時に」。この本文では、複数のものを同時に調べる意味で使っています。",
+        "I cannot carry all these bags at once."
+      ],
+      [
+        "write down ...",
+        "「〜を書き留める」。忘れないように情報を記録するときに使います。",
+        "Please write down the meeting time."
+      ],
+      [
+        "by itself",
+        "「それだけで、ひとりでに」。物がほかの助けなしに何かをする場合に使います。",
+        "The door closed by itself."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-20-0700.jpg",
+    "image_alt": "窓辺の植物の葉が作る影と光センサーの位置を、先生と二人の生徒が観察しノートに記録する様子"
+  },
+  {
     "date": "2026-12-19",
     "category": "文化・社会",
     "title": "[17:00] The Reservation That Needed a Reply",
