@@ -2,6 +2,44 @@
   {
     "date": "2026-12-19",
     "category": "文化・社会",
+    "title": "[17:00] The Reservation That Needed a Reply",
+    "ja_title": "返事が必要だった予約",
+    "en": "At a fictional neighborhood bookshop, a free evening of readings fills its reservation list within a day. The owner, Ms. Ito, prepares twenty chairs and turns several interested people away. When the event begins, six reserved seats remain empty.\n\nHer young assistant, Daichi, is annoyed. He suggests refusing future reservations from anyone who failed to attend. Since the event costs nothing, he assumes that some people simply did not value it.\n\nMs. Ito agrees that the empty chairs matter. Each one represents a chance that another listener missed. However, she asks Daichi to contact the absent guests before deciding how to respond.\n\nOne person admits forgetting. Another had expected a confirmation message and thought the reservation had failed. A third had suddenly needed to care for a family member. Their actions produced the same empty chair, but their reasons were different.\n\nThis does not mean that reservations should carry no responsibility. Rather, the shop needs a clearer way to explain that responsibility and make cancellation possible. A rule based only on the final result may overlook problems that the organizers can help solve.\n\nFor the next reading, Daichi changes the reservation message. It confirms the date and asks guests to cancel if their plans change. A short reply is enough, and a telephone number is included for people who prefer calling. The shop also creates a waiting list, with permission to contact people when seats become available.\n\nDaichi initially wants every guest to explain a cancellation. Ms. Ito disagrees. The shop needs to know whether a seat is available; it does not need private details about someone's family or health. Making cancellation feel like a personal examination could discourage the very replies they want.\n\nAt the next event, one guest cancels that afternoon. Daichi offers the seat to a person on the waiting list, who happily accepts. Some uncertainty remains, but the system now gives both sides a useful action to take.\n\nFree cultural events can welcome people who might hesitate to buy a ticket. Yet a price of zero does not make time, space, or preparation unlimited. Access depends partly on how participants and organizers communicate.\n\nDaichi stops treating attendance as a simple test of character. He still cares about unused seats. Now he also asks whether the arrangements make consideration easy to practice. A reservation is more than a name on a list: it connects one person's changing plans with another person's opportunity.",
+    "ja": "架空の町の書店で、無料の朗読会の予約が一日でいっぱいになります。店主の伊藤さんは20脚の椅子を用意し、参加を希望する何人かを断ります。ところが、会が始まると、予約された席のうち六つが空いたままでした。\n\n若い助手のダイチは腹を立てます。来なかった人の予約は今後受け付けないようにしようと提案します。参加費がかからないので、大切な催しだと思わなかった人がいるのだろうと考えたのです。\n\n伊藤さんも、空席は問題だと認めます。その一つ一つは、別の聞き手が逃した機会を意味します。しかし、対応を決める前に、欠席した人たちに連絡してみるようダイチに頼みます。\n\n一人は忘れていたと認めます。別の人は確認の連絡が来ると思っていて、予約できていなかったと考えていました。もう一人は、急に家族の世話をする必要が生じていました。どの行動も同じ空席を生みましたが、理由はそれぞれ違ったのです。\n\nだからといって、予約に責任が伴わなくてよいという意味ではありません。むしろ店には、その責任をもっと明確に説明し、取り消しを可能にする方法が必要です。結果だけに基づく規則では、主催者が解決を手伝える問題を見落とすことがあります。\n\n次の朗読会に向けて、ダイチは予約時の案内文を変えます。日付を確認し、予定が変わったら取り消すよう参加者にお願いします。短い返事だけで十分とし、電話を好む人のために電話番号も載せます。また、席が空いたら連絡してよいという許可を得たうえで、キャンセル待ちの名簿も作ります。\n\nダイチは最初、取り消す人全員に理由を説明してもらおうとします。伊藤さんは反対します。店が知る必要があるのは席が空くかどうかであり、家族や健康についての私的な事情ではありません。取り消しの連絡を個人的な取り調べのように感じさせれば、まさに求めている返事を遠ざけてしまうかもしれません。\n\n次の会では、その日の午後に一人が取り消しを申し出ます。ダイチがキャンセル待ちの人に席を案内すると、喜んで受け入れてくれます。不確実なことは残りますが、今の仕組みは双方に役立つ行動の選択肢を与えています。\n\n無料の文化イベントは、チケットの購入をためらう人も迎え入れられます。しかし、料金がゼロでも、時間や場所、準備が無限になるわけではありません。参加の機会は、参加者と主催者がどのように意思を伝え合うかにも左右されます。\n\nダイチは、出席するかどうかを人柄の単純なテストと考えるのをやめます。使われない席のことは、今も気にしています。そのうえで、今の運営方法が思いやりを行動に移しやすくしているかも考えるようになります。予約は、名簿に書かれた名前以上のものです。一人の変わりゆく予定と、別の一人の機会とをつないでいるのです。",
+    "vocab": [
+      [
+        "turn someone away",
+        "「人の入場や参加を断る」。満席などで受け入れられない場合にも使います。someoneには具体的な人を置きます。",
+        "The small theater had to turn several visitors away."
+      ],
+      [
+        "carry responsibility",
+        "「責任を伴う」。役割や決定には果たすべき責任もあることを表します。",
+        "Leading a team carries responsibility for clear communication."
+      ],
+      [
+        "overlook",
+        "「見落とす、十分に考慮しない」。情報や問題の存在に気づかなかったり、重要性を捉え損ねたりするときに使います。",
+        "The new plan overlooked the needs of people without cars."
+      ],
+      [
+        "with permission to ...",
+        "「〜する許可を得て」。toのあとに動詞の原形を置き、何を許されているかを示します。",
+        "We kept their addresses with permission to send event invitations."
+      ],
+      [
+        "discourage",
+        "「〜する気をなくさせる、妨げる」。discourage someone from ...で「人が〜するのを思いとどまらせる」と表せます。",
+        "A complicated form may discourage people from applying."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-19-1700.jpg",
+    "image_alt": "夕方の書店で、朗読会の空席を電話で案内する若い助手と店主、開演を待つ参加者たち"
+  },
+  {
+    "date": "2026-12-19",
+    "category": "文化・社会",
     "title": "[12:00] The Lunch Box We Asked About",
     "ja_title": "お弁当について聞いてみたら",
     "en": "During a school lunch break, Rina opened a box of small sandwiches. Her classmate Ken looked inside and noticed slices of apple between the bread. He had never seen that filling before.\n\n\"That is strange,\" he said.\n\nRina closed the lid a little. \"My father makes them sometimes. I like them.\"\n\nKen had meant that the sandwiches were new to him. However, his words sounded as if something was wrong with her lunch. He could see that Rina no longer wanted to talk about it.\n\nLater that day, the class prepared a small display about meals at home. Their teacher asked each student to draw a familiar meal and write a few sentences. Ken drew noodles with vegetables. Rina drew her sandwiches.\n\nWhen they put the pictures on the wall, Ken found another drawing of noodles. The dish looked almost like his, but the student ate it cold. Ken usually ate his noodles hot. Two similar pictures held different memories.\n\nHe thought again about the sandwiches. Perhaps his own lunch would surprise someone else. Being familiar with a meal did not make it the only normal choice.\n\nThe next day, he spoke to Rina.\n\n\"I am sorry about yesterday. I chose the wrong word. How did your family start making those sandwiches?\"\n\nRina explained that her father had tried different fillings when she was younger. The apple sandwiches had become a favorite. They were a family habit, not a dish that everyone in a whole country ate.\n\nKen asked whether the apples stayed crisp. Soon they were discussing textures instead of deciding which lunch looked normal. Rina seemed happy to explain, but she did not offer him a sandwich. Ken did not ask for one. A friendly conversation did not require sharing food.\n\nAt the display, the teacher added an empty card beside every drawing. Other students could write a kind question there. Some asked about ingredients. Others asked who usually cooked the meal.\n\nFood can open a conversation, but our first words matter. \"I have not seen that before\" tells someone about our experience. \"That is strange\" can sound like a judgment about theirs.\n\nWe do not need to enjoy every meal or taste everything we see. We can still listen with interest. A lunch box holds food, and sometimes a small family story. A respectful question gives that story room to appear.",
