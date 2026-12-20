@@ -2,6 +2,44 @@
   {
     "date": "2026-12-20",
     "category": "AI・テクノロジー",
+    "title": "[17:00] The Tower That Was Never in the Photograph",
+    "ja_title": "元の写真にはなかった塔",
+    "en": "In a fictional school history project, Nao finds an old photograph of a shopping street. A corner is torn away, leaving an empty space above the rooftops. She scans the photograph and tries an AI image tool that can fill missing areas.\n\nWithin seconds, a small clock tower appears in the gap. Its shadows match the surrounding buildings, and its surface looks appropriately old. Nao is delighted. She adds the improved picture to a draft exhibition poster.\n\nHer classmate asks when the tower was built. Nao opens her notes, then realizes that she has no information about it. The tower came from the tool, not from the surviving photograph.\n\nThey compare the scan with the generated version. The undamaged section offers evidence about the street. The added section offers a possible scene. Although the two sections look equally convincing, they do not have the same basis.\n\nNao searches other photographs in the project's collection. None confirms a tower at that location. This does not prove that no tower ever existed there. It does mean that she cannot present this particular tower as a recovered historical fact.\n\nHer teacher suggests keeping the original scan visible. If Nao wants to show the generated image, she should label it clearly as an imagined completion and identify the area the AI added. A small note saying merely \"improved\" would leave visitors unsure about what had changed.\n\nNao also decides that the exhibition's main poster does not need the completion. The torn corner can remain. Beside it, she places a question about what might have stood beyond the photograph's edge.\n\nThe missing area now invites investigation instead of hiding uncertainty. Visitors can distinguish what the photograph records from what the students still hope to discover.\n\nGenerative tools can support creative work. An invented tower might be perfect for a fictional story, where imagination is the purpose. In a history display, however, a convincing invention can quietly become misleading evidence if its origin disappears.\n\nThe useful question is therefore more specific than whether the picture looks real. Which parts came from the source, which parts were generated, and what is the image being used to claim?\n\nNao has not made her poster more complete in appearance. She has made its meaning clearer. Sometimes responsible use of a powerful tool means showing the gap it could easily cover. An honest blank can teach more than a beautiful detail that nobody has verified.",
+    "ja": "架空の学校の歴史調査で、ナオは商店街の古い写真を見つけます。角が破れていて、屋根の上の部分が欠けています。ナオは写真をスキャンし、欠けた部分を埋められるAI画像ツールを試します。\n\n数秒のうちに、欠けた場所に小さな時計塔が現れます。影は周囲の建物と合っていて、表面も昔の建物らしく見えます。ナオは喜びます。見栄えのよくなった画像を、展示ポスターの下書きに加えます。\n\nクラスメートが、その塔はいつ建てられたのか尋ねます。ナオはメモを開き、塔についての情報が何もないと気づきます。塔はツールが作ったものであり、残っていた写真に写っていたものではありません。\n\n二人は、スキャン画像と生成した画像を比べます。傷んでいない部分は、通りについての証拠になります。付け加えた部分は、あり得そうな風景を示しています。どちらも同じように本物らしく見えても、根拠は同じではありません。\n\nナオは、調査用に集めたほかの写真を探します。その場所に塔があったと確認できる写真はありません。だからといって、そこに塔が存在したことは一度もないと証明されたわけではありません。ただ、この画像の塔を、取り戻された歴史的事実として示すことはできないのです。\n\n先生は、元のスキャン画像を見える形で残すよう提案します。生成した画像も見せたいなら、想像による補完だとはっきり表示し、AIが加えた範囲を示すべきです。単に「改善した」と小さく書くだけでは、来場者は何が変わったのか判断できません。\n\nナオは、展示のメインポスターには補完画像を使わなくてよいとも考えます。破れた角は、そのままにできます。横には、写真の端の向こうに何があったのだろう、という問いを添えます。\n\n欠けた部分は、不確かさを隠すものではなく、調べるきっかけになりました。来場者は、写真が記録していることと、生徒たちがこれから発見したいことを区別できます。\n\n生成ツールは創作を助けてくれます。架空の物語なら、作り出された塔がぴったり合うかもしれません。そこでは想像すること自体が目的だからです。しかし歴史展示では、出どころが分からなくなると、もっともらしい創作がいつの間にか誤解を招く証拠になりかねません。\n\nそのため、役立つ問いは、画像が本物らしく見えるかどうかよりも具体的なものです。どの部分が資料に由来し、どの部分が生成され、この画像を使って何を主張しているのでしょうか。\n\nナオのポスターは、見た目の上で完全になったわけではありません。伝える意味が明確になったのです。強力な道具を責任を持って使うとは、ときには、その道具なら簡単に覆い隠せる空白を見せることでもあります。正直に残した空白のほうが、誰も確かめていない美しい細部より、多くを教えてくれることがあります。",
+    "vocab": [
+      [
+        "fill missing areas",
+        "「欠けた部分を埋める」。fillは空間や不足を満たすときに使い、画像の空白などにも使えます。",
+        "The artist used a new pattern to fill missing areas in the design."
+      ],
+      [
+        "surviving",
+        "「残っている、現存する」。損傷や時間の経過を経ても残った資料などを説明します。",
+        "The surviving letters helped us understand her journey."
+      ],
+      [
+        "convincing",
+        "「本当らしい、説得力のある」。見た目や説明が人を納得させることを表しますが、正しいとは限りません。",
+        "The drawing was convincing, but it was based on imagination."
+      ],
+      [
+        "distinguish ... from ...",
+        "「〜を…と区別する」。似て見えるものの違いを見分けるときに使います。",
+        "We must distinguish confirmed facts from guesses."
+      ],
+      [
+        "be used to claim ...",
+        "「〜と主張するために使われる」。be used toのあとに動詞の原形を置き、利用の目的を示しています。",
+        "The chart was used to claim that the new plan had worked."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-20-1700.jpg",
+    "image_alt": "欠けた古い商店街の写真と、AIが時計塔を補った画面を、生徒二人と先生が慎重に見比べる様子"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "AI・テクノロジー",
     "title": "[12:00] The Names That Lost Their Scores",
     "ja_title": "名前と点数が離れてしまった表",
     "en": "In an imaginary school puzzle club, Yuna keeps the results of a team game on a computer. Her spreadsheet has three columns: team name, points, and number of puzzles completed. Each row describes one team.\n\nAfter the game, Yuna wants to put the team names in alphabetical order. She selects only the names and starts a sort. When the program asks whether she wants to include the nearby data, she keeps her smaller selection. The names move, while the numbers stay where they were.\n\nThe sheet looks tidy. Every name is easy to find, and no numbers have disappeared. Yuna is about to print it when her friend Leo notices a problem.\n\n\"Our team completed four puzzles,\" he says. \"Why does this say two?\"\n\nYuna checks the paper record from the game. The numbers on the screen are still real results, but several now stand beside the wrong names. She has changed the connections between the facts.\n\nAt first, she tries sorting the names in the opposite direction. Leo stops her. Reversing the new order would not necessarily bring back the original order. They need the earlier arrangement, not another guess.\n\nYuna uses Undo immediately and compares the restored sheet with the paper record. Then she makes a copy for practice. This time, she includes all three columns in the area to be sorted and uses the team name as the sorting rule. The entries in each row move together.\n\nBefore printing, they check several teams, including one from the middle of the list. Each name still has its correct points and puzzle count. The new order has changed where the rows appear without changing what they mean.\n\nA spreadsheet can make information look clear, but a neat appearance does not prove that the information is correct. Sometimes the important part is a relationship: this score belongs to this team, and these details belong together.\n\nYuna adds a short reminder beside her computer. Before sorting, she will ask what should move together. After sorting, she will check that those connections remain.\n\nShe still uses the computer to save time. However, she no longer checks only whether the list looks organized. She also asks whether it tells the same story as before. A useful tool can rearrange facts very quickly. The person using it must decide which facts should stay connected.",
