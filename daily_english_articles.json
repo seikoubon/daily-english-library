@@ -2,6 +2,44 @@
   {
     "date": "2026-12-20",
     "category": "AI・テクノロジー",
+    "title": "[12:00] The Names That Lost Their Scores",
+    "ja_title": "名前と点数が離れてしまった表",
+    "en": "In an imaginary school puzzle club, Yuna keeps the results of a team game on a computer. Her spreadsheet has three columns: team name, points, and number of puzzles completed. Each row describes one team.\n\nAfter the game, Yuna wants to put the team names in alphabetical order. She selects only the names and starts a sort. When the program asks whether she wants to include the nearby data, she keeps her smaller selection. The names move, while the numbers stay where they were.\n\nThe sheet looks tidy. Every name is easy to find, and no numbers have disappeared. Yuna is about to print it when her friend Leo notices a problem.\n\n\"Our team completed four puzzles,\" he says. \"Why does this say two?\"\n\nYuna checks the paper record from the game. The numbers on the screen are still real results, but several now stand beside the wrong names. She has changed the connections between the facts.\n\nAt first, she tries sorting the names in the opposite direction. Leo stops her. Reversing the new order would not necessarily bring back the original order. They need the earlier arrangement, not another guess.\n\nYuna uses Undo immediately and compares the restored sheet with the paper record. Then she makes a copy for practice. This time, she includes all three columns in the area to be sorted and uses the team name as the sorting rule. The entries in each row move together.\n\nBefore printing, they check several teams, including one from the middle of the list. Each name still has its correct points and puzzle count. The new order has changed where the rows appear without changing what they mean.\n\nA spreadsheet can make information look clear, but a neat appearance does not prove that the information is correct. Sometimes the important part is a relationship: this score belongs to this team, and these details belong together.\n\nYuna adds a short reminder beside her computer. Before sorting, she will ask what should move together. After sorting, she will check that those connections remain.\n\nShe still uses the computer to save time. However, she no longer checks only whether the list looks organized. She also asks whether it tells the same story as before. A useful tool can rearrange facts very quickly. The person using it must decide which facts should stay connected.",
+    "ja": "架空の学校のパズルクラブで、ユナはチーム対抗ゲームの結果をパソコンに記録しています。表計算のシートには、チーム名、点数、完成させたパズルの数という三つの列があります。一つの行が、一つのチームについて表しています。\n\nゲームのあと、ユナはチーム名をアルファベット順に並べたいと思います。名前だけを選んで、並べ替えを始めます。近くのデータも含めるかとソフトに聞かれますが、狭い選択範囲のままにします。名前は動きますが、数字は元の場所に残ります。\n\nシートはすっきりしています。どの名前も見つけやすく、数字も消えていません。印刷しようとしたとき、友人のレオが問題に気づきます。\n\n「僕たちのチームは四つ完成させたよ。どうして二つって書いてあるの？」\n\nユナは、ゲーム中に付けた紙の記録を調べます。画面の数字は、確かに実際の結果です。でも、いくつかは違う名前の横に並んでいます。事実同士のつながりを変えてしまったのです。\n\n最初、ユナは名前を逆の順序に並べ替えようとします。レオが止めます。新しい並び順を逆にしても、必ず元の並び順に戻るとは限りません。必要なのは前の配置であり、もう一度推測することではありません。\n\nユナはすぐに「元に戻す」を使い、戻ったシートを紙の記録と比べます。それから、練習用のコピーを作ります。今度は、並べ替える範囲に三つの列をすべて含め、チーム名を並べ替えの基準にします。それぞれの行の内容が、一緒に動きます。\n\n印刷する前に、リストの真ん中のチームも含めて、いくつかのチームを確認します。どの名前にも、正しい点数とパズル数が付いたままです。新しい並び順によって行の位置は変わりましたが、意味は変わっていません。\n\n表計算は情報を見やすくしてくれますが、整った見た目は情報が正しい証拠にはなりません。大切なのは、ときに関係そのものです。この点数はこのチームのものであり、これらの詳細は一まとまりなのです。\n\nユナは、パソコンのそばに短い注意書きを添えます。並べ替える前に、何を一緒に動かすべきか考えます。並べ替えたあとには、そのつながりが残っているか確認します。\n\nユナは今でも、時間を節約するためにパソコンを使います。でも、もうリストの見た目が整理されているかだけでは判断しません。以前と同じ内容を伝えているかも考えます。便利な道具は、事実をとても速く並べ直せます。どの事実をつなげたままにするかを決めるのは、その道具を使う人なのです。",
+    "vocab": [
+      [
+        "in alphabetical order",
+        "「アルファベット順に」。名前や単語をAからZの順で並べる場合に使います。",
+        "Please put the names in alphabetical order."
+      ],
+      [
+        "selection",
+        "「選択した範囲、選択」。表計算などでは、操作の対象として選んだセルなどを指します。",
+        "Check your selection before deleting the cells."
+      ],
+      [
+        "not necessarily",
+        "「必ずしも〜とは限らない」。いつでもそうなる、という考えをやわらかく否定します。",
+        "A longer answer is not necessarily a better answer."
+      ],
+      [
+        "compare ... with ...",
+        "「〜を…と比べる」。二つのものを照合し、違いや一致を調べるときに使います。",
+        "Compare your notes with the original message."
+      ],
+      [
+        "stay connected",
+        "「つながったままでいる」。情報同士の関係や人とのつながりを保つことを表せます。",
+        "Each photograph and its description should stay connected."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-20-1200.jpg",
+    "image_alt": "パズルクラブの二人の生徒が、紙の成績記録とパソコンの三列の表を見比べ、行のつながりを確かめる様子"
+  },
+  {
+    "date": "2026-12-20",
+    "category": "AI・テクノロジー",
     "title": "[07:00] The Sensor Under the Leaf",
     "ja_title": "葉っぱの下のセンサー",
     "en": "In an imaginary school science club, Sora and Mei make a small light meter. It has a sensor and a screen. The sensor checks the light at one place. On their screen, a larger number means more light.\n\nThe two students want to compare places for a classroom plant. They put the plant near a window and place the sensor beside its pot. They write the number in a notebook. Then they move both things to a table farther from the window. The number becomes smaller.\n\n\"The window looks better,\" Sora says.\n\nThe next morning, Mei checks the meter again. The plant is still by the window, but the number is much lower. She looks outside. The sky is bright.\n\n\"Maybe our meter is broken,\" she says.\n\nSora brings another plant to the window. Its number is higher. Now he thinks something is wrong with the first plant.\n\nTheir teacher comes over. She does not change the meter or move the plant. Instead, she asks them to look carefully at the sensor.\n\nA large leaf is hanging just above it. The sensor is in the leaf's shadow. Mei gently moves the sensor a little to the side. The number rises.\n\n\"The meter was checking the light here,\" the teacher explains. She points to the small dark space under the leaf. \"It was not checking every leaf at once.\"\n\nSora draws the pot, the leaf, and the sensor in their notebook. Mei adds a note about the shadow. They also write down the time. Next, they compare the readings at several places around the plant.\n\nThey do not choose the largest number and forget the others. They keep all the notes, including where they put the sensor. A number is easier to understand when they know how they got it.\n\nThe club has not learned everything about growing plants. Light is only one thing to think about. However, the students have learned something useful about their new tool.\n\nA sensor can help us notice a change. It cannot explain the whole situation by itself. Before we say that a number is good, bad, or wrong, we can ask a simple question: what did this tool actually check?\n\nMei still likes watching the numbers change. Now she looks at the space around the sensor, too. The small screen tells one part of the story. Her eyes and notes help her find the rest.",
