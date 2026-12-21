@@ -2,6 +2,44 @@
   {
     "date": "2026-12-21",
     "category": "投資・経済",
+    "title": "[12:00] The Cheaper Sketchbook Across Town",
+    "ja_title": "町の向こうの安いスケッチブック",
+    "en": "In this imaginary shopping story, Aya needs a new sketchbook for her art class. The shop near her home sells it for twelve hundred yen. An advertisement from a store across town shows the same sketchbook for one thousand yen.\n\n\"That saves two hundred yen,\" Aya tells her brother. She puts the advertisement in her bag and checks the bus timetable.\n\nBefore she leaves, her brother asks about the journey. A return bus ticket costs three hundred yen. Aya had looked carefully at the two price tags, but she had not included the cost of reaching the second store.\n\nShe writes two short lists. The nearby shop would cost twelve hundred yen, and she could walk there. The distant store would cost one thousand yen for the book and three hundred yen for the bus. That makes thirteen hundred yen altogether.\n\nThe lower price on the shelf would lead to a higher total payment. Aya checks the numbers again. For this trip, buying locally would leave her with one hundred yen more.\n\nShe also looks at the time. Walking to the nearby shop takes ten minutes. The bus journey, including waiting, would take much longer. She wants to finish a drawing that afternoon, so the difference matters to her.\n\nHer brother does not say that the distant store is always a bad choice. If Aya were already going to that part of town, the journey would be part of a different plan. If she needed several items, she would have more prices to compare. The advertisement alone cannot answer every question.\n\nAya chooses the nearby shop today. She buys the sketchbook, walks home, and begins drawing. She has not found the lowest shelf price, but she has chosen the plan that works better for this particular afternoon.\n\nThe next week, a friend shows her another sale notice. This time, Aya asks where the store is before discussing the discount. Her friend laughs, then opens a map.\n\nA price tag tells us something useful: how much the seller asks for an item. It does not always tell us everything we must pay to get it. Delivery charges, travel costs, and the size of an order can change the comparison.\n\nWe do not need a long calculation for every small purchase. However, when a bargain requires another journey, one extra line on our list may help. The important number is sometimes the total at the end, rather than the large number in the advertisement.",
+    "ja": "この架空の買い物の話では、アヤは美術の授業に使う新しいスケッチブックを必要としています。家の近くの店では1200円で売っています。町の向こうの店の広告には、同じスケッチブックが1000円と載っています。\n\n「200円節約できるね」とアヤは兄に言います。広告をかばんに入れ、バスの時刻表を調べます。\n\n出かける前に、兄が移動について尋ねます。往復のバス代は300円です。アヤは二つの値札をよく見比べましたが、二つ目の店まで行く費用を含めていませんでした。\n\n二つの短いリストを書きます。近くの店なら1200円で、歩いて行けます。遠くの店なら本体が1000円、バス代が300円です。全部で1300円になります。\n\n店頭の値段が低いほうを選ぶと、支払う合計金額は高くなるのでした。アヤはもう一度計算を確かめます。今回の買い物では、近くで買うほうが手元に100円多く残ります。\n\n時間も確認します。近くの店へは歩いて10分です。待ち時間を含むバスでの移動には、ずっと長くかかります。その日の午後に絵を完成させたいので、アヤにとってこの違いは大切です。\n\n兄は、遠くの店がいつでも悪い選択だとは言いません。もともとその地域へ行く予定なら、移動は別の計画の一部になります。いくつかの商品が必要なら、比べる値段も増えます。広告だけで、すべての問いに答えることはできません。\n\n今日、アヤは近くの店を選びます。スケッチブックを買って歩いて帰り、絵を描き始めます。最も低い店頭価格を見つけたわけではありませんが、この日の午後にはよりよく合う計画を選びました。\n\n翌週、友人が別のセールの案内を見せてくれます。今度は、割引の話をする前に、アヤは店の場所を聞きます。友人は笑ってから地図を開きます。\n\n値札は、役立つことを教えてくれます。売り手が商品にいくらを求めているかです。でも、それを手に入れるために支払うもののすべてを、いつも教えてくれるわけではありません。送料や交通費、注文の量によって、比較の結果は変わります。\n\n小さな買い物のたびに、長い計算をする必要はありません。それでも、お買い得品のために別の移動が必要なら、リストにもう一行加えると役立つかもしれません。大切なのは、ときには広告で大きく示された数字よりも、最後の合計金額なのです。",
+    "vocab": [
+      [
+        "include the cost of ...",
+        "「〜の費用を含める」。比較や計算に入れる費用を示すときに使います。",
+        "Our plan includes the cost of renting a room."
+      ],
+      [
+        "altogether",
+        "「全部で、合計で」。複数の金額や数量をまとめた結果を表します。",
+        "The two tickets cost eight hundred yen altogether."
+      ],
+      [
+        "for this particular ...",
+        "「この特定の〜については」。いつでも同じとは限らず、今回の条件に絞って話す表現です。",
+        "This bag is useful for this particular trip."
+      ],
+      [
+        "delivery charge",
+        "「送料、配達料金」。商品本体とは別に、届けるためにかかる料金を表します。",
+        "Please check the delivery charge before ordering."
+      ],
+      [
+        "rather than ...",
+        "「〜よりも、〜ではなく」。二つの選択や考えを対比するときに使います。",
+        "We chose a quiet room rather than a larger one."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-21-1200.jpg",
+    "image_alt": "スケッチブックの広告と交通費を含む二つの買い物リストを、家のテーブルで兄妹が見比べる様子"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "投資・経済",
     "title": "[07:00] The Payment That Came on Friday",
     "ja_title": "金曜日に届く代金",
     "en": "In an imaginary school art club, Emi and her friends make small cloth flags. A nearby shop wants ten flags for its window. The club agrees to sell all ten for three thousand yen.\n\nOn Monday, the students bring the flags to the shop. The owner checks them and smiles. She gives Emi a note with the price and the payment day. She will pay the club on Friday.\n\nBack at school, Emi tells her friends about the sale. They want to make more flags for another event.\n\n\"We can buy new cloth now,\" one student says. \"We have three thousand yen.\"\n\nEmi opens the club's money box. There are only five hundred yen inside. The new cloth will cost two thousand yen.\n\n\"But we sold the flags,\" she says. \"Where is our money?\"\n\nTheir teacher looks at the note from the shop.\n\n\"The shop will pay you on Friday,\" he says. \"You have made the sale, but you have not received the payment yet.\"\n\nEmi draws a simple calendar. She marks Monday as the day they delivered the flags. She marks Friday as the day the money should arrive. She also writes down the price of the new cloth.\n\nNow the problem is clear. They need money before they will receive it. The sale is real, but the money is not in their box today.\n\nThe students check the date of their next event. It is still two weeks away. They can wait until Friday to buy the cloth. They tell the other club members about the new plan.\n\nOn Friday, the shop owner pays the three thousand yen. Emi counts it and puts it in the box. Then the students buy their cloth. They keep the receipt and write the payment in their notebook.\n\nThe club does not decide that every sale must follow the same rule. Instead, the students learn to ask about dates as well as prices. When will they deliver their work? When will the buyer pay? When must they pay for materials?\n\nMoney has a calendar, too. A number on a note cannot always help us buy something today. We need to know when that money will arrive.\n\nEmi keeps the calendar beside the club's notebook. Before the next project, she checks both. A sale tells her how much the buyer has agreed to pay. The money box tells her what the club can use right now.",
