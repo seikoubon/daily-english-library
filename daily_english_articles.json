@@ -2,6 +2,44 @@
   {
     "date": "2026-12-22",
     "category": "米国ベストセラー書籍",
+    "title": "[17:00] The Reply We Stopped Expecting at Night",
+    "ja_title": "夜の返事を待たなくなった私たち",
+    "en": "Choosing when to put down a phone can become difficult when other people expect us to stay connected. In The Anxious Generation, a number one New York Times bestseller, Jonathan Haidt argues for a childhood with more independent exploration and less dependence on smartphones. He also examines problems that require people to change their behavior together. These are the author's arguments, rather than rules that automatically settle every family's decisions.\n\nConsider an imaginary school festival committee. Its group chat began as a useful place to share schedules. Gradually, discussions continued late into the evening. A message about ribbon colors could receive five answers within minutes.\n\nMina wanted to leave her phone in another room while drawing. However, she worried that silence would make her seem unhelpful. Several classmates felt the same way, although each assumed that everyone else enjoyed the constant conversation.\n\nAt their next meeting, Mina asked a practical question: when did a message actually need an answer? The committee discovered that most decisions could wait until the following afternoon. Their rapid replies had created an expectation that nobody had clearly chosen.\n\nThey agreed that ordinary messages sent in the evening would not require a reply that night. Important decisions would be summarized in one shared note, so missing a long discussion would not mean missing the result. They also discussed a separate way to handle genuinely urgent changes with their teacher.\n\nThe agreement did not require everyone to use their phones identically. Some students still enjoyed chatting. Others needed their phones for family arrangements or travel. The change concerned what the group demanded from its members, not what each person was allowed to enjoy.\n\nA week later, Mina opened the chat after breakfast. There were new messages, but no complaint about her absence. She read the summary and answered the question that concerned her task. Her friends had made room for her to be unavailable.\n\nThis example is my own reflection, not an event described in Haidt's book. It does not show that one chat agreement can solve every problem involving young people and technology. It shows a smaller possibility: expectations can be discussed instead of silently inherited.\n\nA personal choice becomes easier when others understand it. Before telling someone simply to check their phone less, we might ask what would happen if they did. Would they miss essential information, disappoint a friend, or merely answer later? Sometimes the first useful change is in the invitation we send, and the response we expect.",
+    "ja": "ほかの人からつながり続けることを期待されていると、いつスマートフォンを置くか決めるのは難しくなることがあります。ニューヨーク・タイムズのベストセラーで1位となった『The Anxious Generation』で、ジョナサン・ハイトは、自分で探検する機会を増やし、スマートフォンへの依存を減らした子ども時代を提唱しています。また、人々が一緒に行動を変える必要のある問題も検討しています。これらは著者の主張であり、すべての家庭の判断を自動的に決める規則ではありません。\n\n架空の学校祭の委員会を考えてみましょう。グループチャットは、予定を共有する便利な場所として始まりました。やがて、話し合いは夜遅くまで続くようになります。リボンの色についてのメッセージに、数分以内に五つも返事が来ることがありました。\n\nミナは、絵を描く間、スマートフォンを別の部屋に置いておきたいと思っていました。でも、返事をしないと非協力的に見えるのではないかと心配していました。何人かのクラスメートも同じように感じていましたが、それぞれ、自分以外は絶え間ない会話を楽しんでいるのだと思い込んでいました。\n\n次の集まりで、ミナは実際的な質問をしました。メッセージへの答えは、本当はいつ必要なのでしょうか。委員会は、ほとんどの決定は翌日の午後まで待てると気づきます。素早い返事を重ねるうちに、誰もはっきり選んでいない期待ができあがっていたのです。\n\n一同は、夜に送る通常のメッセージには、その晩の返事を求めないと合意しました。重要な決定は一つの共有メモにまとめ、長い議論を見ていなくても、結論を見逃さないようにします。また、本当に急ぐ変更には別の方法で対応することを、先生と相談しました。\n\nこの合意は、全員に同じスマートフォンの使い方を求めるものではありませんでした。おしゃべりを楽しむ生徒もいました。家族との調整や移動のためにスマートフォンが必要な生徒もいました。変えたのは、一人ひとりが何を楽しんでよいかではなく、グループがメンバーに何を要求するかでした。\n\n一週間後、ミナは朝食のあとにチャットを開きました。新しいメッセージはありましたが、不在についての苦情はありませんでした。まとめを読み、自分の担当に関係する質問に答えました。友人たちは、ミナが応答できない時間の余地を作ってくれたのです。\n\nこの例は私自身の考察であり、ハイトの本に書かれた出来事ではありません。一つのチャットの合意で、若者と技術に関わるすべての問題を解決できると示すものでもありません。示しているのは、もっと小さな可能性です。期待は、黙って受け継ぐのではなく、話し合えるのです。\n\n個人の選択は、ほかの人に理解してもらえると、実行しやすくなります。単にスマートフォンを見る回数を減らそうと言う前に、実際に減らしたら何が起こるのか尋ねてもよいでしょう。大切な情報を逃すのでしょうか。友人をがっかりさせるのでしょうか。それとも、返事が遅くなるだけでしょうか。最初の役立つ変化は、ときには、こちらから送る呼びかけと、相手に期待する返事の中にあります。",
+    "vocab": [
+      [
+        "stay connected",
+        "「つながった状態でいる」。連絡を取り続けたり、オンラインで応答できる状態を保ったりすることを表します。",
+        "They felt pressure to stay connected throughout the evening."
+      ],
+      [
+        "assume that ...",
+        "「〜だと思い込む、想定する」。確かめないまま前提にする場合にも使います。",
+        "I assumed that everyone had already read the message."
+      ],
+      [
+        "genuinely urgent",
+        "「本当に緊急の」。単に早い返事が欲しいことと、待てない用件とを区別するときに使えます。",
+        "Please call the office if the change is genuinely urgent."
+      ],
+      [
+        "make room for ...",
+        "「〜のための余地を作る」。物理的な場所だけでなく、時間や選択肢を確保する意味にも使います。",
+        "The new schedule makes room for different working styles."
+      ],
+      [
+        "instead of ...",
+        "「〜の代わりに、〜ではなく」。名詞や動名詞を続けて、別の行動を示します。",
+        "We discussed the rule instead of accepting it without question."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-22-1700.jpg",
+    "image_alt": "夜の部屋でスマートフォンを離れた棚に置き、学校祭の飾りのスケッチに落ち着いて取り組む生徒"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "米国ベストセラー書籍",
     "title": "[12:00] The Question We Asked the Wrong Person",
     "ja_title": "質問する相手を間違えていた",
     "en": "We often judge understanding by the answers we can hear. Out of My Mind, a New York Times bestselling novel by Sharon M. Draper, asks readers to look beyond that habit. Its main character, eleven-year-old Melody, has cerebral palsy and cannot communicate through ordinary speech. People around her often fail to recognize how much she understands. Her story challenges the connection they make between speaking and thinking.\n\nThe book leads me to imagine a different scene. The following example is my own, not an episode from the novel.\n\nAt a pottery afternoon, a student volunteer named Yui welcomes a visitor who uses a wheelchair and a communication tablet. His sister walks beside him. Yui smiles at them, then asks the sister which activity he would like.\n\nBefore she answers, the visitor begins selecting words on his tablet. Yui is already pointing out a place where he can watch. She has mistaken the pause for a reason to decide for him.\n\nHis sister gently asks her to wait. The tablet then gives his answer: he wants to make a bowl.\n\nYui apologizes and turns toward him. She asks where he would prefer to work. He indicates a table with space for his chair. When she asks whether he needs help with the materials, he explains what would be useful. She follows his request instead of creating a plan without him.\n\nNothing extraordinary has to happen afterward. He does not need to make the most beautiful bowl or surprise everyone with a special talent. He simply takes part, makes choices, and changes his design when he wishes.\n\nThis is the point I want to carry from my reading into everyday life. Respect should not depend on someone proving that we underestimated them. A person deserves to be addressed directly before we know anything about their skills.\n\nPeople also have different ways of communicating. One visitor's tablet does not tell us what every other visitor will need. Asking and listening remain necessary.\n\nA conversation can seem friendly while leaving its main person outside it. Yui had offered a smile and a seat, but she had not yet offered a real choice. Waiting for an answer changed that.\n\nAfter the workshop, she adds a reminder to her welcome notes: ask the person who will make the choice. Then allow time for the reply. Listening begins before we hear the words, with our decision to leave space for someone else's answer.",
