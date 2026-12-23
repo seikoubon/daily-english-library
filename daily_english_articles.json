@@ -2,6 +2,44 @@
   {
     "date": "2026-12-23",
     "category": "科学",
+    "title": "[12:00] The Purple Cup We Kept for Comparison",
+    "ja_title": "比べるために残した紫色のカップ",
+    "en": "In an imaginary science club, Rina's teacher prepares a purple liquid from red cabbage leaves and water. It looks more like something from an art lesson than a science experiment. Rina expects the class to use it as a dye.\n\nInstead, the teacher places three clear cups on a tray. Each contains the same amount of cabbage liquid. The students wear safety glasses, and the teacher reminds them that the experiment is not for tasting.\n\nThey leave the first cup unchanged. To the second, the teacher adds a little vinegar. The purple becomes pink. In the third cup, she adds a prepared solution of baking soda and water. Its color moves toward blue-green.\n\n\"Did you put different paints in them?\" Rina asks.\n\nThe teacher points to the two ingredients. Neither one supplied pink or green paint. The change comes from the cabbage's color-producing substances reacting to their surroundings.\n\nRed cabbage contains pigments called anthocyanins. They can act as acid-base indicators: substances whose colors change under different acidic or basic conditions. Vinegar is acidic, while baking soda dissolved in water is mildly basic. The indicator helps make that difference visible.\n\nRina wants to mix the remaining purple liquid into the colorful cups. Her partner stops her and points to the first cup.\n\n\"We still need that one,\" he says.\n\nBeside the original purple sample, the pink and blue-green colors are easier to compare. Without it, they would have to depend on their memory of the starting color.\n\nThe students sketch the three cups and label the substances added. They keep the cups in the same light while looking at them. Rina notices that the greenish cup appears darker near the shaded side of the tray. A change in lighting is different from a change in the liquid.\n\nThe teacher explains that the exact shade can depend on the mixture. These colors are useful clues, but they do not give the students a precise measurement by themselves. The class should describe what it observed rather than force every cup to match a perfect picture.\n\nAt the end, Rina's notebook contains more than three attractive colors. It records the starting sample, what they added, and what happened afterward.\n\nA science observation becomes stronger when there is something fair to compare it with. The untouched cup may look less exciting than the others, yet it helps explain their changes. Sometimes the most useful part of an experiment is the one we deliberately leave alone.",
+    "ja": "架空の科学クラブで、リナの先生が紫キャベツの葉と水から紫色の液体を用意します。科学実験というより、美術の授業で使うもののように見えます。リナは、染料として使うのだろうと思います。\n\nところが先生は、透明なカップを三つ、トレーに置きます。それぞれに同じ量のキャベツ液が入っています。生徒たちは保護めがねをかけ、先生は、味見をする実験ではないと念を押します。\n\n一つ目のカップには何も加えません。二つ目に、先生は少量の酢を入れます。紫色がピンクに変わります。三つ目には、あらかじめ重曹を水に溶かした液を加えます。色は青緑のほうへ変わっていきます。\n\n「違う絵の具を入れたんですか？」とリナは尋ねます。\n\n先生は、加えた二つの材料を指さします。どちらも、ピンクや緑の絵の具を加えたわけではありません。キャベツの色を作る物質が、周りの条件に反応して変化したのです。\n\n紫キャベツには、アントシアニンと呼ばれる色素が含まれています。これは、酸性や塩基性の条件によって色が変わる、酸塩基指示薬として働きます。酢は酸性で、重曹を水に溶かしたものは弱い塩基性です。指示薬は、その違いを目で見えるようにする助けになります。\n\nリナは、残っている紫色の液体を、色の変わったカップに混ぜたくなります。ペアの生徒が止めて、一つ目のカップを指さします。\n\n「これはまだ必要だよ」と言います。\n\n元の紫色の試料と並べると、ピンクと青緑を比べやすくなります。元の試料がなければ、最初の色の記憶に頼ることになります。\n\n生徒たちは三つのカップを描き、加えた物質を書き添えます。観察中は、同じ光の下にカップを置きます。リナは、トレーの日陰側で、緑がかったカップが暗く見えることに気づきます。光の変化と、液体そのものの変化は別のものです。\n\n先生は、正確な色合いは混ざり具合によっても変わると説明します。色は役立つ手がかりですが、それだけで正確な測定値が分かるわけではありません。クラスは、どのカップも完璧な図と同じ色にしようとするのではなく、観察したことを記述すべきです。\n\n最後にリナのノートに残ったのは、三つのきれいな色だけではありません。最初の試料、何を加えたか、そのあと何が起きたかも記録されています。\n\n科学の観察は、公平に比べられる相手があると、より確かなものになります。何も加えないカップは、ほかほど面白く見えないかもしれません。それでも、ほかの変化を説明する助けになります。実験でいちばん役立つ部分は、ときには、あえて手を加えずにおくものなのです。",
+    "vocab": [
+      [
+        "leave ... unchanged",
+        "「〜を変えずに残す」。比較の基準を保つときなどに使える表現です。",
+        "We left the first drawing unchanged for comparison."
+      ],
+      [
+        "react to ...",
+        "「〜に反応する」。物質の変化だけでなく、人が出来事に反応する場合にも使えます。",
+        "The material reacts to changes in temperature."
+      ],
+      [
+        "indicator",
+        "「指示薬、目印となるもの」。本文では、酸性や塩基性の違いを色で示す物質を指します。",
+        "The indicator changed color when we added vinegar."
+      ],
+      [
+        "depend on ...",
+        "「〜に頼る、〜次第である」。本文では、記憶に頼る意味と、条件によって変わる意味で使っています。",
+        "The final color may depend on the amount of water."
+      ],
+      [
+        "deliberately",
+        "「意図的に、あえて」。偶然ではなく、目的を持って行うことを表します。",
+        "We deliberately kept one sample in its original state."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-23-1200.jpg",
+    "image_alt": "保護めがねを着けた先生と生徒が、紫キャベツ液の紫・ピンク・青緑の三つのカップを比べて記録する様子"
+  },
+  {
+    "date": "2026-12-23",
+    "category": "科学",
     "title": "[07:00] The Ice Above the Line",
     "ja_title": "印の線を越えた氷",
     "en": "In an imaginary science lesson, Hana's teacher puts water into a clear plastic cup made for use in a freezer. She fills it only halfway. Hana draws a line on the outside to show the water level. The teacher places the open cup on a tray in the freezer.\n\nThe next day, the class looks at the cup again. The water has become ice, and its top is above Hana's line.\n\n\"Did someone add more water?\" Hana asks.\n\n\"No,\" the teacher says. \"The water takes up more space when it freezes.\"\n\nHana looks carefully. The ice seems hard and solid. She thought that making something solid would always make it smaller. Today, the cup tells a different story.\n\nWater is made of tiny parts called molecules. We cannot see one water molecule with our eyes. In ordinary ice, the molecules form a pattern with more space between them than in liquid water. The same amount of water therefore needs more room as ice.\n\nThis also helps explain why an ice cube floats in water. Ice is less dense than liquid water. Here, that means the same space holds less mass when it is filled with ice.\n\nThe teacher brings a bowl of water and adds an ice cube. Part of the cube stays above the surface, but most is below it. Hana draws what she sees instead of drawing the whole cube on top.\n\nLater, the teacher leaves the cup of ice on a classroom tray. The students return to it after the ice has melted. The liquid takes up less space than the ice did. Hana compares it with her first drawing.\n\nThe class has looked at two things: what happens to the space water needs when it freezes, and what an ice cube does in liquid water. The ideas are connected, but the students record each observation separately.\n\nThe teacher also explains why they left plenty of empty space in the cup. Freezing water needs room to expand. They did not use a full, tightly closed glass bottle.\n\nThat afternoon, Hana sees ice cubes in a drink. She has seen this many times, but now she has a new question to remember. Looking solid does not always mean being packed more tightly.\n\nHer small line on the cup helped her notice something surprising. A simple mark, a careful comparison, and time to watch can turn a familiar piece of ice into a science question.",
