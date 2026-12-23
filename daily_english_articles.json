@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-24",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Words Below the Video",
+    "ja_title": "動画の下に出てきた言葉",
+    "en": "This is a story about an imaginary school club. Emi and Ben are making a short video about their reading room. They want to show new students where they can find books and enjoy a quiet afternoon. Emi speaks, and Ben holds the camera.\n\nAt the start, Emi stands beside the door. \"Our book club meets here,\" she says. A chair makes a loud sound behind her. She stops for a moment, but then she smiles and continues. They finish the video before lunch and sit down to watch it together.\n\nTheir video tool can make captions. These are words on the screen that show what a person is saying. The tool listens to the sound and makes the words for them. Emi is excited. She thinks their work is almost finished.\n\nThen Ben points to the screen. The captions say, \"Our book club eats here.\" He looks at the empty table in the video. \"Are we a lunch club now?\" he asks. They both laugh. However, Emi soon thinks about a new student who may read those words without hearing her voice.\n\nAutomatic captions can be helpful, but they can contain mistakes. Background noise and the way people speak can make the words wrong. The people who make a video should check its automatic captions and correct mistakes. The tool has saved Emi and Ben some time, but they still have a job to do.\n\nThey play the video again. This time, they listen carefully and read every line. They correct \"eats\" to \"meets.\" They also ask their friend May to watch it with the sound off. She reads the captions and tells them what she understands. Then they show her the video with sound and talk about the difference.\n\nEmi writes three short questions on a piece of paper. Do the words match our voices? Do they appear at the right time? Can someone follow our message without hearing us? Ben puts the paper beside the computer. They will use it for their next club video, too.\n\nWhen the video is ready, Emi watches the opening one more time. The room is the same. The books are the same. The words are now right. A small change has made their welcome clearer.\n\nEmi closes the computer and picks up a book. She is pleased with the tool, but she is also pleased that they took time to look again. Their video is ready for its first new reader.",
+    "ja": "これは架空の学校のクラブの物語です。エミとベンは、自分たちの読書室について短い動画を作っています。新しく入る生徒に、本を見つけて静かな午後を楽しめる場所を紹介したいのです。エミが話し、ベンがカメラを持ちます。\n\n最初に、エミはドアの横に立ちます。「私たちの読書クラブはここで集まります」と言います。後ろで椅子が大きな音を立てます。エミは少し止まりますが、笑顔になって話を続けます。二人は昼食前に撮影を終え、座って一緒に動画を見ます。\n\n動画のツールには字幕を作る機能があります。字幕とは、人が話している内容を画面に文字で示すものです。ツールは音を聞いて、二人の代わりに文字にしてくれます。エミはわくわくします。作業はもう少しで終わりだと思います。\n\nそのとき、ベンが画面を指さします。字幕には「私たちの読書クラブはここで食べます」と出ています。ベンは動画の中の何も置いていないテーブルを見ます。「僕たち、今度は昼食クラブになったの？」と尋ねます。二人は笑います。しかし、エミはすぐに、自分の声を聞かずにその文字を読む新入生のことを考えます。\n\n自動字幕は便利ですが、間違いが含まれることがあります。周りの雑音や話し方のために、言葉が間違って文字になることがあるのです。動画を作る人は、自動字幕を確認し、間違いを直す必要があります。ツールのおかげでエミとベンは時間を節約できましたが、まだすることが残っています。\n\n二人はもう一度動画を再生します。今度は注意深く聞き、一行ずつ読みます。「食べる」という意味の eats を、「集まる」という意味の meets に直します。また、友人のメイに音を消して動画を見てもらいます。メイは字幕を読んで、分かったことを伝えます。それから二人は音を出して動画を見せ、違いについて話します。\n\nエミは紙に短い質問を三つ書きます。文字は自分たちの声と合っているか。正しいタイミングで出てくるか。声を聞かなくても伝えたいことが分かるか。ベンはその紙をパソコンの横に置きます。次のクラブの動画でも使うつもりです。\n\n動画が完成すると、エミは冒頭をもう一度見ます。部屋も本も同じです。言葉は正しくなりました。小さな変更で、歓迎のメッセージがより分かりやすくなったのです。\n\nエミはパソコンを閉じ、本を一冊手に取ります。ツールに満足していますが、時間をかけてもう一度確認したことにもうれしくなります。二人の動画は、初めての新しい読み手を迎える準備ができました。",
+    "vocab": [
+      [
+        "point to",
+        "「〜を指さす」。見てほしい物や場所を示すときに使う。",
+        "Ben points to a word on the screen."
+      ],
+      [
+        "without ...ing",
+        "「〜しないで」。without の後ろに動詞を置くときは ing 形にする。",
+        "I watched the video without hearing any sound."
+      ],
+      [
+        "contain mistakes",
+        "「間違いを含む」。文章や答えに誤りがあることを表す。",
+        "This short message may contain mistakes."
+      ],
+      [
+        "with the sound off",
+        "「音を消した状態で」。動画やテレビを見る場面で使う。",
+        "May watched the video with the sound off."
+      ],
+      [
+        "take time to",
+        "「時間をかけて〜する」。丁寧に何かをするために時間を使うことを表す。",
+        "Please take time to check your answers."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-24-0700.png",
+    "image_alt": "読書室でノートパソコンの動画と字幕を一緒に確認する三人の生徒"
+  },
+  {
     "date": "2026-12-23",
     "category": "科学",
     "title": "[17:00] The Tide That Did Not Follow the Clock",
