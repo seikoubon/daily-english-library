@@ -2,6 +2,44 @@
   {
     "date": "2026-12-24",
     "category": "AI・テクノロジー",
+    "title": "[12:00] The Map We Packed Before the Trip",
+    "ja_title": "出発前に用意した地図",
+    "en": "In this fictional story, Yui is preparing for a family visit to a museum in another town. Her father will drive, and she wants to help with the journey. She puts a notebook, a bottle of water, and her phone into her bag. Then her father asks, \"Have you packed the map?\"\n\nYui holds up her phone. \"It is already here,\" she answers. Her father smiles. He means something more specific. If the phone cannot connect to the internet, will the map still be available? Yui has never checked that before. She usually opens the app and expects everything to appear.\n\nWhile they are still at home, they look at the help page for Google Maps. It explains that users can download a supported area for offline use. Driving directions can work without an internet connection when the whole route is inside the downloaded area. However, offline driving does not provide traffic information or alternative routes.\n\nYui chooses an area that covers their journey and downloads it using their home connection. After checking that the download is complete, she tests the saved map with the internet connection turned off. Her father sits beside her at the kitchen table. They would rather discover a problem here than during the trip.\n\nThe streets are still visible. Yui feels pleased, but she has another question. \"Does saving the map also save tomorrow's traffic?\" Her father asks her to think about a photograph of their kitchen. A photograph can show where the table stands. It cannot show who will be sitting there tomorrow.\n\nYui understands the difference. Keeping information on a device makes it available without asking an online service for it again. It does not turn that information into a report of everything happening now. A road on a saved map and cars moving along that road are different kinds of information.\n\nShe writes a short note for herself: \"Saved does not mean live.\" She also writes down the museum's address on paper. The downloaded map will be useful, but she does not want one phone to hold every part of their plan.\n\nThe next morning, Yui checks her bag again. She has packed the water and notebook, and she has prepared the map. She has also learned a better question to ask about a digital tool. Instead of asking only, \"Does it work?\" she can ask, \"Which parts work under these conditions?\"\n\nHer father picks up the car keys. This time, Yui knows exactly what he means when he asks about the map.",
+    "ja": "これは架空の物語です。ユイは、家族で別の町の博物館へ行く準備をしています。父が運転する予定で、ユイも道中の手伝いをしたいと思っています。ノート、水のボトル、スマートフォンをかばんに入れます。すると父が「地図は用意した？」と尋ねます。\n\nユイはスマートフォンを持ち上げます。「もうここにあるよ」と答えます。父はほほ笑みます。父が言いたかったのは、もう少し具体的なことでした。スマートフォンがインターネットにつながらなくても、地図は使えるのでしょうか。ユイはこれまで確かめたことがありません。いつもアプリを開けば、すべて表示されると思っていました。\n\nまだ家にいるうちに、二人はGoogle マップのヘルプページを読みます。そこには、対応している地域の地図をダウンロードして、オフラインで使えると説明されています。経路全体がダウンロードした範囲に入っていれば、インターネット接続がなくても車の経路案内を使えます。ただし、オフラインでの車の案内では、交通情報や別の経路は提供されません。\n\nユイは移動する道のりを含む範囲を選び、自宅の回線でダウンロードします。完了を確かめてから、インターネット接続を切って保存した地図を試します。父は台所のテーブルで隣に座っています。二人は、旅の途中よりも、ここで問題を見つけておきたいのです。\n\n道路はそのまま表示されています。ユイはうれしくなりますが、もう一つ疑問が浮かびます。「地図を保存したら、明日の交通状況も保存されるの？」父は、台所の写真を考えてみるように言います。写真にはテーブルの位置が写っています。でも、明日そこに誰が座るかは写せません。\n\nユイは違いを理解します。端末に情報を保存すれば、オンラインのサービスにもう一度取りに行かなくても利用できます。しかし、その情報が、今起きていることすべてを伝える報告に変わるわけではありません。保存した地図上の道路と、そこを走っている車は、種類の違う情報なのです。\n\nユイは自分用に「保存済みは、リアルタイムという意味ではない」と短くメモします。博物館の住所も紙に書き留めます。ダウンロードした地図は役立ちますが、計画のすべてを一台のスマートフォンだけに任せたくはありません。\n\n翌朝、ユイはもう一度かばんを確認します。水とノートを入れ、地図も準備しました。さらに、デジタルの道具について、よりよい質問をすることも学びました。ただ「使える？」と尋ねる代わりに、「この条件では、どの機能が使える？」と尋ねられます。\n\n父が車の鍵を手に取ります。今度は地図について聞かれたとき、父が何を意味しているか、ユイにははっきり分かっています。",
+    "vocab": [
+      [
+        "be available",
+        "「利用できる・手に入る」。情報や機能、物が使える状態にあることを表す。",
+        "The saved document is available without an internet connection."
+      ],
+      [
+        "cover the journey",
+        "「道のりを含む・網羅する」。地図などが移動範囲を十分に含むことを表す。",
+        "We chose a map that covers the journey from the hotel to the lake."
+      ],
+      [
+        "would rather ... than ...",
+        "「〜するより、むしろ…したい」。好みや望ましい選択を比べ、動詞は原形を使う。",
+        "I would rather check the plan now than find a mistake tomorrow."
+      ],
+      [
+        "write down",
+        "「書き留める」。忘れないよう情報を紙などに記録するときに使う。",
+        "Please write down the address before you leave."
+      ],
+      [
+        "under these conditions",
+        "「この条件の下では」。ある機能や結果が成り立つ状況を示す。",
+        "We need to know how the device works under these conditions."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-24-1200.png",
+    "image_alt": "出発前の台所で、父と一緒にスマートフォンの保存済み地図を確認する少女"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI・テクノロジー",
     "title": "[07:00] The Words Below the Video",
     "ja_title": "動画の下に出てきた言葉",
     "en": "This is a story about an imaginary school club. Emi and Ben are making a short video about their reading room. They want to show new students where they can find books and enjoy a quiet afternoon. Emi speaks, and Ben holds the camera.\n\nAt the start, Emi stands beside the door. \"Our book club meets here,\" she says. A chair makes a loud sound behind her. She stops for a moment, but then she smiles and continues. They finish the video before lunch and sit down to watch it together.\n\nTheir video tool can make captions. These are words on the screen that show what a person is saying. The tool listens to the sound and makes the words for them. Emi is excited. She thinks their work is almost finished.\n\nThen Ben points to the screen. The captions say, \"Our book club eats here.\" He looks at the empty table in the video. \"Are we a lunch club now?\" he asks. They both laugh. However, Emi soon thinks about a new student who may read those words without hearing her voice.\n\nAutomatic captions can be helpful, but they can contain mistakes. Background noise and the way people speak can make the words wrong. The people who make a video should check its automatic captions and correct mistakes. The tool has saved Emi and Ben some time, but they still have a job to do.\n\nThey play the video again. This time, they listen carefully and read every line. They correct \"eats\" to \"meets.\" They also ask their friend May to watch it with the sound off. She reads the captions and tells them what she understands. Then they show her the video with sound and talk about the difference.\n\nEmi writes three short questions on a piece of paper. Do the words match our voices? Do they appear at the right time? Can someone follow our message without hearing us? Ben puts the paper beside the computer. They will use it for their next club video, too.\n\nWhen the video is ready, Emi watches the opening one more time. The room is the same. The books are the same. The words are now right. A small change has made their welcome clearer.\n\nEmi closes the computer and picks up a book. She is pleased with the tool, but she is also pleased that they took time to look again. Their video is ready for its first new reader.",
