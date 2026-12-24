@@ -2,6 +2,44 @@
   {
     "date": "2026-12-24",
     "category": "AI・テクノロジー",
+    "title": "[17:00] The Score That Hid Five Cracked Cups",
+    "ja_title": "五つのひびを隠した高得点",
+    "en": "In this fictional story, Riku visits a pottery workshop with his school technology club. The owner shows them a prototype that sorts photographs of cups into two groups: cracked and undamaged. Its report displays an impressive result: 95 percent accuracy. Riku immediately imagines a machine saving the workers hours of careful inspection.\n\nHis teacher asks to see the individual results. There are one hundred test photographs. Ninety-five show undamaged cups, while five show cups with visible cracks. The prototype has labeled every photograph \"undamaged.\" It has therefore answered ninety-five questions correctly. It has also missed every crack.\n\nRiku checks the calculation twice. The score is mathematically correct, yet his first conclusion was wrong. He thought the machine was good at finding damaged cups. The number actually described the share of all predictions that matched the correct labels. Those are different claims.\n\nThis problem can arise when the groups in a dataset have very different sizes. Such data is called imbalanced. If most examples belong to one group, always choosing that group can produce high accuracy. The smaller group may disappear inside a reassuring overall result, even when identifying it is the main purpose of the tool.\n\nThe teacher introduces another measure, recall. For cracks, it asks how many of the genuinely cracked cups the system successfully identifies. In this test, it finds none of the five, so its recall for cracks is zero. That result tells Riku something the large accuracy score did not.\n\nHowever, he soon suggests an equally unhelpful solution: label every cup \"cracked.\" This would catch all five damaged examples, but it would also send ninety-five undamaged cups for unnecessary checks. The owner would have to inspect everything again. Finding problems and avoiding false alarms both matter.\n\nThe club changes its presentation plan. Instead of placing one large percentage on the first slide, they explain what the tool is supposed to accomplish. They then report missed cracks and false alarms separately. They also make clear that one small test cannot establish how the system will perform on every future cup.\n\nBefore leaving, Riku looks at a blue cup on the owner's desk. A thin line runs near its handle. He no longer asks simply whether the prototype has a high score. He asks what it overlooks and what happens when it is wrong.\n\nThe workshop has taught him a lesson about more than pottery. A useful measurement should help people understand the job, rather than merely admire the number.",
+    "ja": "これは架空の物語です。リクは学校の技術クラブの仲間と陶器工房を訪れます。工房の主人は、カップの写真を「ひびあり」と「損傷なし」の二つに分類する試作システムを見せます。報告には、正解率95％という立派な結果が表示されています。リクはすぐに、機械が作業員の入念な検品時間を何時間も節約する姿を思い浮かべます。\n\n先生は、一件ずつの結果を見せてほしいと言います。テスト写真は100枚です。95枚には損傷のないカップが、5枚には目に見えるひびのあるカップが写っています。試作システムは、すべての写真を「損傷なし」と判定していました。したがって、95問には正解しています。同時に、ひびを一つ残らず見逃していました。\n\nリクは計算を二度確かめます。得点は数学的に正しいのに、最初に出した自分の結論は間違っていました。機械は傷んだカップを見つけるのが得意なのだと思っていたのです。しかし、その数字が実際に示していたのは、すべての予測のうち、正しいラベルと一致した割合でした。これは別々の主張です。\n\nこの問題は、データの中のグループの大きさが大きく違う場合に起こり得ます。こうしたデータは「不均衡」と呼ばれます。ほとんどの例が一つのグループに属していれば、いつもそのグループを選ぶだけでも、高い正解率になります。少数のグループを見分けることが道具の主な目的でも、そのグループの成績が、安心できそうな全体の結果に埋もれてしまうことがあります。\n\n先生は、再現率という別の指標を紹介します。ひびについての再現率では、本当にひびのあるカップのうち、システムがいくつ正しく見つけたかを考えます。このテストでは5個中一つも見つけていないので、ひびの再現率はゼロです。リクはこの結果から、高い正解率だけでは分からなかったことを知ります。\n\nしかし、リクはすぐに、同じくらい役に立たない解決策を提案します。すべてのカップを「ひびあり」とすればよい、というのです。そうすれば損傷のある5個はすべて見つかりますが、損傷のない95個にも不要な再確認が必要になります。主人は結局、全部をもう一度調べなければなりません。問題を見つけることも、誤警報を避けることも大切なのです。\n\nクラブは発表の計画を変えます。最初のスライドに大きな百分率を一つ置く代わりに、その道具が何を達成するためのものかを説明します。そして、ひびの見逃しと誤警報を別々に報告します。また、一度の小規模なテストだけでは、将来のすべてのカップでの性能を確かめられないことも明確にします。\n\n帰る前に、リクは主人の机にある青いカップを見ます。取っ手の近くに細い線が走っています。もう、試作システムの得点が高いかどうかだけを尋ねることはありません。何を見落とし、間違えたときに何が起こるのかを尋ねます。\n\n工房で学んだのは、陶器についてだけではありませんでした。役に立つ測定は、人々に数字の立派さを感心させるだけでなく、仕事そのものの理解を助けるべきなのです。",
+    "vocab": [
+      [
+        "careful inspection",
+        "「入念な検査・検品」。傷や問題がないかを丁寧に調べることを表す。",
+        "The cups need careful inspection before they are packed."
+      ],
+      [
+        "the share of",
+        "「〜の割合」。全体のうち、ある部分が占める比率を述べるときに使う。",
+        "The report shows the share of orders that arrived on time."
+      ],
+      [
+        "belong to",
+        "「〜に属する」。人や物があるグループに含まれることを表す。",
+        "Most examples belong to the larger group."
+      ],
+      [
+        "false alarm",
+        "「誤警報」。実際には問題がないのに、問題ありと知らせることを表す。",
+        "The warning was a false alarm, but someone still had to check it."
+      ],
+      [
+        "establish how",
+        "「どのように〜するかを確かめる・明らかにする」。証拠に基づいて性質や結果を確認するときに使う。",
+        "More observations are needed to establish how the system performs outdoors."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-24-1700.png",
+    "image_alt": "陶器工房で、先生と職人に見守られながら青いカップのひびを確かめる高校生"
+  },
+  {
+    "date": "2026-12-24",
+    "category": "AI・テクノロジー",
     "title": "[12:00] The Map We Packed Before the Trip",
     "ja_title": "出発前に用意した地図",
     "en": "In this fictional story, Yui is preparing for a family visit to a museum in another town. Her father will drive, and she wants to help with the journey. She puts a notebook, a bottle of water, and her phone into her bag. Then her father asks, \"Have you packed the map?\"\n\nYui holds up her phone. \"It is already here,\" she answers. Her father smiles. He means something more specific. If the phone cannot connect to the internet, will the map still be available? Yui has never checked that before. She usually opens the app and expects everything to appear.\n\nWhile they are still at home, they look at the help page for Google Maps. It explains that users can download a supported area for offline use. Driving directions can work without an internet connection when the whole route is inside the downloaded area. However, offline driving does not provide traffic information or alternative routes.\n\nYui chooses an area that covers their journey and downloads it using their home connection. After checking that the download is complete, she tests the saved map with the internet connection turned off. Her father sits beside her at the kitchen table. They would rather discover a problem here than during the trip.\n\nThe streets are still visible. Yui feels pleased, but she has another question. \"Does saving the map also save tomorrow's traffic?\" Her father asks her to think about a photograph of their kitchen. A photograph can show where the table stands. It cannot show who will be sitting there tomorrow.\n\nYui understands the difference. Keeping information on a device makes it available without asking an online service for it again. It does not turn that information into a report of everything happening now. A road on a saved map and cars moving along that road are different kinds of information.\n\nShe writes a short note for herself: \"Saved does not mean live.\" She also writes down the museum's address on paper. The downloaded map will be useful, but she does not want one phone to hold every part of their plan.\n\nThe next morning, Yui checks her bag again. She has packed the water and notebook, and she has prepared the map. She has also learned a better question to ask about a digital tool. Instead of asking only, \"Does it work?\" she can ask, \"Which parts work under these conditions?\"\n\nHer father picks up the car keys. This time, Yui knows exactly what he means when he asks about the map.",
