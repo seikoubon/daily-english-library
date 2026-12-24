@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-25",
+    "category": "投資・経済",
+    "title": "[07:00] The Bookmark with No Fixed Price",
+    "ja_title": "最初には値段のないしおり",
+    "en": "This is a story about an imaginary school fair. The art club has made bookmarks to raise money for new library books. Most bookmarks have a price tag. However, one special bookmark has no price on it. A student has painted a small fox under a winter tree.\n\nNao wants to buy it for her older sister. She looks for a price, but she finds only a small card. It says that the bookmark will be sold in an auction. Nao knows that word, but she has never joined one before.\n\nHer teacher explains the rules for this small event. People will say how much they are ready to pay. Each new offer must be at least fifty yen higher than the last one. When no one wants to offer more, the teacher will close the auction. The person with the highest offer will buy the bookmark for that amount.\n\nBefore the event starts, Nao looks in her purse. She has five hundred yen, but she decides that three hundred yen is her limit for this bookmark. She wants to keep the rest for another day. She writes her limit on a small piece of paper.\n\nThe teacher starts at one hundred yen. Nao raises her hand. Another student offers one hundred and fifty yen. The price slowly rises. When Nao offers three hundred yen, she begins to feel excited. Perhaps the fox will soon be hers.\n\nThen Mika offers three hundred and fifty yen. Nao almost raises her hand again. She wants the bookmark, and she also wants to win. But she remembers the paper in her pocket. She keeps her hand down. Nobody offers more, so Mika buys it for three hundred and fifty yen.\n\nAfter the auction, Mika shows Nao the picture. Her little brother loves foxes, so she plans to give it to him. Nao smiles. They both liked the same bookmark, but they did not choose the same amount to pay.\n\nThe final price was not written before the event. It came from the offers people made under the school's rules. Nao also notices that the price tells her what happened in this sale. It does not tell her what every fox bookmark will cost.\n\nShe chooses a different bookmark for her sister. It has a blue tree and a price tag of two hundred yen. As she leaves, she checks her purse again. She did not win the auction, but she understands the price much better now.",
+    "ja": "これは架空の学校のバザーの物語です。美術クラブは、図書室の新しい本を買うお金を集めるために、しおりを作りました。ほとんどのしおりには値札が付いています。でも、特別なしおり一枚には値段がありません。生徒の一人が、冬の木の下に小さなキツネを描いたものです。\n\nナオは姉のためにそれを買いたいと思います。値段を探しますが、小さなカードしかありません。オークションで売ると書いてあります。ナオはその言葉を知っていますが、参加したことはありません。\n\n先生が、この小さな催しのルールを説明します。参加者は、自分が払ってもよい金額を言います。次に申し出る金額は、前の金額より少なくとも50円高くなければなりません。それ以上を申し出る人がいなくなったら、先生がオークションを終了します。最も高い金額を申し出た人が、その金額でしおりを買います。\n\n始まる前に、ナオは財布を見ます。500円持っていますが、このしおりに払う上限は300円と決めます。残りは別の日のために取っておきたいのです。小さな紙に上限を書きます。\n\n先生は100円から始めます。ナオが手を挙げます。別の生徒が150円を申し出ます。値段は少しずつ上がります。ナオが300円を申し出ると、わくわくしてきます。もうすぐキツネが自分のものになるかもしれません。\n\nすると、ミカが350円を申し出ます。ナオはもう一度手を挙げそうになります。しおりが欲しいし、勝ちたくもあります。でも、ポケットの紙を思い出します。手は下げたままにします。それ以上を申し出る人はいないので、ミカが350円で買います。\n\n終了後、ミカはナオに絵を見せます。弟がキツネを大好きなので、プレゼントするつもりです。ナオはほほ笑みます。二人とも同じしおりを気に入っていましたが、払おうと決めた金額は同じではありませんでした。\n\n最終的な値段は、始まる前には書かれていませんでした。学校のルールの下で参加者が申し出た金額によって決まったのです。また、ナオは、その値段が今回の販売で起きたことを表していると気付きます。すべてのキツネのしおりがいくらになるかを示すものではありません。\n\nナオは姉のために別のしおりを選びます。青い木が描いてあり、200円の値札が付いています。帰るとき、もう一度財布を確かめます。オークションには勝てませんでしたが、値段については前よりよく分かるようになりました。",
+    "vocab": [
+      [
+        "raise money",
+        "「お金を集める」。活動や目的に必要な資金を集めるときに使う。",
+        "The club will raise money for new books."
+      ],
+      [
+        "be ready to pay",
+        "「進んで払うつもりがある」。ある金額を払ってもよいと考えていることを表す。",
+        "How much are you ready to pay for this picture?"
+      ],
+      [
+        "at least",
+        "「少なくとも」。最低限の数量や金額を示す。",
+        "Please bring at least two pencils."
+      ],
+      [
+        "keep the rest",
+        "「残りを取っておく」。使わなかったお金や物を残すときに使う。",
+        "I will spend two hundred yen and keep the rest."
+      ],
+      [
+        "keep ... down",
+        "「〜を下げたままにする」。手などを上げない状態に保つことを表す。",
+        "Nao kept her hand down when the price went up."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-25-0700.png",
+    "image_alt": "学校のバザーで、キツネのしおりを前にオークションへ参加する生徒と先生"
+  },
+  {
     "date": "2026-12-24",
     "category": "AI・テクノロジー",
     "title": "[17:00] The Score That Hid Five Cracked Cups",
