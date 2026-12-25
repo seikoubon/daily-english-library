@@ -2,6 +2,44 @@
   {
     "date": "2026-12-25",
     "category": "投資・経済",
+    "title": "[17:00] The Table That Changed the Calculation",
+    "ja_title": "計算を変えた一台のテーブル",
+    "en": "In this fictional school project, ten clubs are planning a joint exhibition. Each club will bring one framed photograph. For their classroom exercise, the students assume that replacing any damaged frame would cost one thousand yen. Rina suggests that each club contribute one hundred yen to a shared emergency fund.\n\nTogether, the clubs would collect one thousand yen. If one frame were accidentally broken, the fund could pay for its replacement. No single club would suddenly have to find the entire amount. Rina draws a box around the total and writes, \"Ready for an accident.\"\n\nHer teacher does not question the addition. Instead, he asks where the photographs will stand. Rina points to a long display table in the room. To save space, all ten frames are going on that table. The teacher asks another question: \"What if the table falls?\"\n\nRina looks back at her notebook. She had pictured separate accidents: a frame slipping here, another being knocked over somewhere else. A falling table could damage several frames together. In their example, six broken frames would require six thousand yen, while the fund would still contain only one thousand.\n\nThe arithmetic has not changed, but the situation behind it has. Counting ten clubs does not mean counting ten separate sources of trouble. One event could create several losses at once. The students need to examine what could happen together, as well as what might happen to each club individually.\n\nSharing losses is an important idea behind insurance. However, putting contributions into one fund does not make every possible loss affordable. Risks connected to the same event can place pressure on the fund at the same time. The number of participants alone cannot tell the whole story.\n\nRina changes the title of her plan. It now says, \"A fund large enough for one replacement.\" She adds questions about how several damaged frames would be handled and who would decide when the money could be used. The group also asks school staff to review the display arrangement before setting it up.\n\nThey have not created a complete insurance plan. They have built a simple model that reveals an assumption they had overlooked. Their original total answered how much money they would collect. It did not answer how much they might need.\n\nBefore leaving, Rina looks at the empty table once more. Nothing has broken, and no money has been lost. Yet the discussion has already improved the plan. She has learned to look beyond the size of a group and ask whether its members could all face the same problem.",
+    "ja": "これは架空の学校のプロジェクトです。十のクラブが合同展示会を計画しています。各クラブは、額に入れた写真を一枚ずつ持ち寄ります。教室での練習として、傷んだ額を交換する費用は、どれでも1,000円と仮定します。リナは、各クラブが100円ずつ、共同の緊急用資金に出すことを提案します。\n\n合わせると1,000円が集まります。もし額が一つ偶然に壊れたら、その資金で交換費用を払えます。一つのクラブが突然、全額を用意しなくても済みます。リナは合計額を枠で囲み、「事故への備えができた」と書きます。\n\n先生は足し算を疑いません。その代わり、写真をどこに置くのか尋ねます。リナは部屋にある長い展示用テーブルを指さします。場所を節約するため、十個の額をすべてそこに置く予定です。先生はもう一つ尋ねます。「もし、そのテーブルが倒れたら？」\n\nリナはノートを見直します。考えていたのは、ある場所で額が滑り落ち、別の場所で別の額が倒される、といった別々の事故でした。テーブルが倒れれば、複数の額が一緒に傷むかもしれません。この例では、六個壊れると6,000円必要ですが、資金には1,000円しかありません。\n\n計算自体は変わっていません。しかし、その背景にある状況は変わりました。クラブが十あるからといって、問題の原因が十個別々にあるとは限りません。一つの出来事が、同時に複数の損失を生むことがあります。生徒たちは、各クラブに個別に何が起こり得るかだけでなく、何が一緒に起こり得るかも調べる必要があります。\n\n損失を分かち合うことは、保険の基礎にある重要な考え方です。しかし、拠出金を一つに集めても、あらゆる損失を払えるようになるわけではありません。同じ出来事につながるリスクは、同時に資金を圧迫することがあります。参加者の数だけでは、全体は分かりません。\n\nリナは計画の見出しを変えます。今度は「一個の交換に足りる資金」とします。複数の額が傷んだ場合にどうするか、いつお金を使えるかを誰が決めるか、という質問も加えます。また、設営前に、展示の配置を学校の職員に確認してもらうことにします。\n\n生徒たちは、完全な保険の仕組みを作ったわけではありません。見落としていた前提を明らかにする、簡単なモデルを作ったのです。最初の合計額が答えていたのは、いくら集まるかでした。いくら必要になるかもしれないか、という問いには答えていませんでした。\n\n帰る前に、リナは空のテーブルをもう一度見ます。何も壊れず、お金も失われていません。それでも、話し合いによって計画はすでによくなっています。集団の大きさだけで判断せず、参加者が皆、同じ問題に直面する可能性がないかを問うことを学んだのです。",
+    "vocab": [
+      [
+        "contribute ... to ...",
+        "「…を…に拠出する・提供する」。共同の目的のために、お金や時間などを出すときに使う。",
+        "Each club will contribute one hundred yen to the fund."
+      ],
+      [
+        "at once",
+        "「同時に・一度に」。複数の出来事がまとめて起こることを表す。",
+        "One accident could damage several items at once."
+      ],
+      [
+        "place pressure on",
+        "「〜を圧迫する・負担をかける」。資金や制度などへの負担が増す場面で使う。",
+        "Several unexpected bills placed pressure on the group's budget."
+      ],
+      [
+        "an assumption ... had overlooked",
+        "「…が見落としていた前提」。検討の土台にある、気付かなかった仮定を指す。",
+        "The discussion revealed an assumption we had overlooked."
+      ],
+      [
+        "look beyond",
+        "「〜だけにとらわれず、その先を見る」。表面的な数字や印象以外にも目を向けるときに使う。",
+        "We should look beyond the total and consider how the money might be used."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-25-1700.png",
+    "image_alt": "額入り写真とノートを前に、展示用テーブルと共同資金の計画について先生と考える生徒"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "投資・経済",
     "title": "[12:00] The Price That Stayed at Ten Dollars",
     "ja_title": "10ドルのままの値段",
     "en": "In this fictional classroom story, Mei is helping her art club compare the cost of paint sets. Her teacher gives the students a page from an imaginary American shop. One set costs ten US dollars. Mei writes the price in her notebook and asks a simple question: \"How many yen is that?\"\n\nThe teacher places a card beside the picture. It says that one US dollar can be exchanged for 150 yen. These numbers are made up for the lesson. They are not today's exchange rate. Mei multiplies ten by 150 and writes 1,500 yen below the dollar price.\n\nThen the teacher replaces the card. The new one says that one US dollar can be exchanged for 140 yen. Mei looks at the paint set again. The shop still asks for ten dollars. However, ten times 140 is 1,400. The same dollar price now has a different value in yen.\n\n\"Did the shop lower its price?\" her classmate asks. Mei nearly says yes. Then she points to the ten-dollar label. Nothing has changed there. Only the number used to change dollars into yen is different. In the second example, they need one hundred fewer yen to obtain the ten dollars.\n\nAn exchange rate expresses the price of one currency in another currency. In this example, fewer yen are needed for each dollar, so the yen has become stronger against the dollar. Mei first finds this confusing. The number on the card has become smaller, yet each yen can buy more dollars than before.\n\nShe draws two boxes in her notebook and checks both calculations. She also writes the currency beside every number. Without those small labels, 140 and 150 would be easy to misunderstand. The important question is not simply whether a number rises or falls. She needs to know what the number measures.\n\nThe teacher reminds the class that their exercise leaves out delivery charges, taxes, and payment fees. It compares only the paint set's dollar price converted at the two given rates. A real purchase would require more information, and tomorrow's exchange rate is not something this exercise can tell them.\n\nMei closes the imaginary shop page. Nobody has ordered any paint, but she has learned why two people can discuss the same price and mean different amounts. One may be looking at dollars while the other is thinking in yen.\n\nBefore returning to her painting, she adds one final line: \"Check the currency before comparing the price.\" The paint set never changed. Her understanding of its price did.",
