@@ -2,6 +2,44 @@
   {
     "date": "2026-12-25",
     "category": "投資・経済",
+    "title": "[12:00] The Price That Stayed at Ten Dollars",
+    "ja_title": "10ドルのままの値段",
+    "en": "In this fictional classroom story, Mei is helping her art club compare the cost of paint sets. Her teacher gives the students a page from an imaginary American shop. One set costs ten US dollars. Mei writes the price in her notebook and asks a simple question: \"How many yen is that?\"\n\nThe teacher places a card beside the picture. It says that one US dollar can be exchanged for 150 yen. These numbers are made up for the lesson. They are not today's exchange rate. Mei multiplies ten by 150 and writes 1,500 yen below the dollar price.\n\nThen the teacher replaces the card. The new one says that one US dollar can be exchanged for 140 yen. Mei looks at the paint set again. The shop still asks for ten dollars. However, ten times 140 is 1,400. The same dollar price now has a different value in yen.\n\n\"Did the shop lower its price?\" her classmate asks. Mei nearly says yes. Then she points to the ten-dollar label. Nothing has changed there. Only the number used to change dollars into yen is different. In the second example, they need one hundred fewer yen to obtain the ten dollars.\n\nAn exchange rate expresses the price of one currency in another currency. In this example, fewer yen are needed for each dollar, so the yen has become stronger against the dollar. Mei first finds this confusing. The number on the card has become smaller, yet each yen can buy more dollars than before.\n\nShe draws two boxes in her notebook and checks both calculations. She also writes the currency beside every number. Without those small labels, 140 and 150 would be easy to misunderstand. The important question is not simply whether a number rises or falls. She needs to know what the number measures.\n\nThe teacher reminds the class that their exercise leaves out delivery charges, taxes, and payment fees. It compares only the paint set's dollar price converted at the two given rates. A real purchase would require more information, and tomorrow's exchange rate is not something this exercise can tell them.\n\nMei closes the imaginary shop page. Nobody has ordered any paint, but she has learned why two people can discuss the same price and mean different amounts. One may be looking at dollars while the other is thinking in yen.\n\nBefore returning to her painting, she adds one final line: \"Check the currency before comparing the price.\" The paint set never changed. Her understanding of its price did.",
+    "ja": "これは架空の教室の物語です。メイは美術クラブのために、絵の具セットの値段を比べる手伝いをしています。先生は、架空のアメリカの店のページを生徒に配ります。一組の値段は10米ドルです。メイはノートに値段を書き、素朴な質問をします。「それは何円ですか？」\n\n先生は絵の横にカードを置きます。1米ドルを150円と交換できると書かれています。この数字は授業用に作ったものです。今日の為替レートではありません。メイは10に150を掛け、ドルの値段の下に1,500円と書きます。\n\n次に先生はカードを取り替えます。新しいカードには、1米ドルを140円と交換できるとあります。メイはもう一度絵の具を見ます。店の値段はまだ10ドルです。しかし、10掛ける140は1,400です。同じドル建ての値段でも、円で表すと金額が変わりました。\n\n「店が値下げしたの？」とクラスメートが尋ねます。メイは、はいと言いそうになります。それから、10ドルという表示を指さします。そこは何も変わっていません。変わったのは、ドルを円に換算する数字だけです。二つ目の例では、10ドルを手に入れるために必要な円が100円少なくなっています。\n\n為替レートは、ある通貨の値段を別の通貨で表したものです。この例では、1ドルに必要な円が少なくなったので、円はドルに対して強くなったことになります。メイは最初、不思議に感じます。カードの数字は小さくなったのに、1円で買えるドルは前より多くなっているのです。\n\nメイはノートに二つの枠を描き、両方の計算を確かめます。また、数字の横には必ず通貨も書きます。こうした小さな表示がないと、140と150は簡単に誤解してしまいます。大切なのは、数字が上がるか下がるかだけではありません。何を表す数字なのかを知る必要があります。\n\n先生は、この練習では送料、税金、支払いの手数料を含めていないことを確認します。比較しているのは、指定された二つのレートで、絵の具のドル価格を換算した金額だけです。実際の購入には、さらに情報が必要です。また、この練習から明日の為替レートが分かるわけではありません。\n\nメイは架空の店のページを閉じます。誰も絵の具を注文していませんが、同じ値段について話している二人が、違う金額を考えていることもある理由が分かりました。一人はドルを見ていて、もう一人は円を考えているかもしれません。\n\n絵を描く作業に戻る前に、最後の一行を加えます。「値段を比べる前に、通貨を確認すること」。絵の具は変わっていません。変わったのは、その値段についてのメイの理解でした。",
+    "vocab": [
+      [
+        "exchange rate",
+        "「為替レート」。ある通貨を別の通貨に交換するときの比率を表す。",
+        "The exchange rate in this exercise is not a real market quote."
+      ],
+      [
+        "multiply ... by ...",
+        "「…に…を掛ける」。掛け算を説明するときに使う。",
+        "Multiply ten by 150 to find the amount in yen."
+      ],
+      [
+        "lower its price",
+        "「値段を下げる」。店や企業が商品の販売価格を引き下げることを表す。",
+        "The shop did not lower its price."
+      ],
+      [
+        "leave out",
+        "「含めない・除く」。計算や説明の対象から何かを外すときに使う。",
+        "This simple calculation leaves out delivery charges."
+      ],
+      [
+        "require more information",
+        "「さらに情報を必要とする」。判断や作業を進める前に追加情報が必要なことを表す。",
+        "A careful comparison may require more information."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-25-1200.png",
+    "image_alt": "美術室で絵の具セットとノートを前に、先生のカードで為替の仕組みを学ぶ生徒たち"
+  },
+  {
+    "date": "2026-12-25",
+    "category": "投資・経済",
     "title": "[07:00] The Bookmark with No Fixed Price",
     "ja_title": "最初には値段のないしおり",
     "en": "This is a story about an imaginary school fair. The art club has made bookmarks to raise money for new library books. Most bookmarks have a price tag. However, one special bookmark has no price on it. A student has painted a small fox under a winter tree.\n\nNao wants to buy it for her older sister. She looks for a price, but she finds only a small card. It says that the bookmark will be sold in an auction. Nao knows that word, but she has never joined one before.\n\nHer teacher explains the rules for this small event. People will say how much they are ready to pay. Each new offer must be at least fifty yen higher than the last one. When no one wants to offer more, the teacher will close the auction. The person with the highest offer will buy the bookmark for that amount.\n\nBefore the event starts, Nao looks in her purse. She has five hundred yen, but she decides that three hundred yen is her limit for this bookmark. She wants to keep the rest for another day. She writes her limit on a small piece of paper.\n\nThe teacher starts at one hundred yen. Nao raises her hand. Another student offers one hundred and fifty yen. The price slowly rises. When Nao offers three hundred yen, she begins to feel excited. Perhaps the fox will soon be hers.\n\nThen Mika offers three hundred and fifty yen. Nao almost raises her hand again. She wants the bookmark, and she also wants to win. But she remembers the paper in her pocket. She keeps her hand down. Nobody offers more, so Mika buys it for three hundred and fifty yen.\n\nAfter the auction, Mika shows Nao the picture. Her little brother loves foxes, so she plans to give it to him. Nao smiles. They both liked the same bookmark, but they did not choose the same amount to pay.\n\nThe final price was not written before the event. It came from the offers people made under the school's rules. Nao also notices that the price tells her what happened in this sale. It does not tell her what every fox bookmark will cost.\n\nShe chooses a different bookmark for her sister. It has a blue tree and a price tag of two hundred yen. As she leaves, she checks her purse again. She did not win the auction, but she understands the price much better now.",
