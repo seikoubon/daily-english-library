@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-28",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Two Zeros That Disappeared",
+    "ja_title": "消えてしまった二つのゼロ",
+    "en": "In an imaginary school library, Yuna helps make a new list of books. Each book has a small label with four digits. Yuna's job is to copy these labels into a spreadsheet. Beside each label, she will write the title of the book.\n\nShe starts with a book about birds. Its label says 0042. She types the four digits into a cell in Excel for the web and presses Enter. The screen shows 42. Yuna looks at the book again. Two zeros have disappeared. She tries another book, and the same thing happens.\n\n\"Perhaps the computer thinks they are not important,\" she tells the librarian. The librarian asks what the entry means. Is it the number of books on a shelf, or is it a label used to find one particular book?\n\nYuna sees the difference. If she counts forty-two books, she does not need zeros in front of 42. But the library's label has four digits. The new list should match the label, including the zeros. They are copying names for books, not doing a math exercise.\n\nThe librarian explains that Excel can remove zeros at the start when it treats an entry as a number. To keep those zeros, they can set the empty cells to Text before typing the labels. Then the entries can stay as written.\n\nThey try this in a new column. First, they set its empty cells to Text. Next, Yuna reads 0042 from the original book label and enters it again. This time, all four digits remain. She checks another label before continuing with the rest of the books.\n\nYuna does not guess how many zeros belong in the earlier entries. She goes back to the books and checks their labels. Changing a setting does not tell her what she forgot to keep. The original information helps her correct the list.\n\nBefore they finish, Yuna and the librarian compare a few rows with the books on the table. They check both the titles and the labels. A list can look tidy on the screen and still need careful checking.\n\nYuna puts the bird book back on its shelf. She has learned something useful about working with a computer. An entry that looks like a number may have a different job. Before asking a tool to store it, she should think about what it means.\n\nThe two zeros are small, but they are part of the information she was asked to keep. Now they are back where they belong.",
+    "ja": "これは架空の学校の図書室です。ユナは新しい図書一覧を作る手伝いをしています。本にはそれぞれ、四桁の数字を書いた小さなラベルが付いています。ユナの仕事は、そのラベルを表計算ソフトに写すことです。横には本の題名も書きます。\n\n鳥の本から始めます。ラベルには0042とあります。Web版Excelのセルに四桁を入力してEnterキーを押すと、画面には42と表示されます。ユナはもう一度本を見ます。ゼロが二つ消えています。別の本でも試すと、同じことが起こります。\n\n「パソコンは、ゼロは大事ではないと思っているのかもしれません」と司書に言います。司書は、その入力内容が何を意味するのか尋ねます。棚にある本の冊数でしょうか。それとも、特定の本を見つけるためのラベルでしょうか。\n\nユナは違いに気付きます。本を42冊と数えるなら、42の前にゼロは要りません。でも、図書室のラベルは四桁です。新しい一覧は、ゼロも含めてラベルと一致する必要があります。本の名前のようなものを写しているのであって、算数の練習をしているのではありません。\n\n司書は、Excelが入力を数値として扱うと、先頭のゼロを取り除くことがあると説明します。ゼロを残すには、入力前に空のセルを文字列形式に設定できます。そうすれば、書かれたとおりの形を保てます。\n\n二人は新しい列で試します。まず、空のセルを文字列形式にします。次に、ユナは元の本のラベルで0042を確認し、もう一度入力します。今度は四桁すべてが残ります。ほかのラベルも確かめてから、残りの本の作業を続けます。\n\nユナは、すでに入力した項目にゼロが何個あったかを推測しません。本に戻ってラベルを確認します。設定を変えても、失われた情報が何だったかが分かるわけではありません。元の情報が、一覧を直す助けになります。\n\n終える前に、ユナと司書は、何行かをテーブルの本と比べます。題名とラベルの両方を確かめます。画面ではきれいな一覧に見えても、注意深い確認が必要なことがあるのです。\n\nユナは鳥の本を棚に戻します。パソコンで作業するときに役立つことを学びました。数字のように見える入力にも、別の役割があるかもしれません。道具に保存を任せる前に、何を意味するか考える必要があります。\n\n二つのゼロは小さくても、残すように頼まれた情報の一部です。今は、本来あるべき場所に戻っています。",
+    "vocab": [
+      [
+        "a particular book",
+        "「ある特定の一冊」。本一般ではなく、具体的な一冊を指すときに使う。",
+        "This label helps us find a particular book."
+      ],
+      [
+        "in front of",
+        "「〜の前に」。場所だけでなく、文字や数字の並びにも使う。",
+        "There are two zeros in front of 42."
+      ],
+      [
+        "match the label",
+        "「ラベルと一致する」。入力内容が元の表示と同じか確かめるときに使う。",
+        "The entry should match the label on the book."
+      ],
+      [
+        "go back to",
+        "「〜に戻る」。元の場所や情報を再び確認するときにも使う。",
+        "Yuna went back to the books to check the labels."
+      ],
+      [
+        "as written",
+        "「書かれたとおりに」。文字や数字の形を変えずに保つことを表す。",
+        "Please copy the label exactly as written."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-28-0700.png",
+    "image_alt": "学校の図書室で、本のラベルと表計算の一覧を司書と一緒に確認する生徒"
+  },
+  {
     "date": "2026-12-27",
     "category": "文化・社会",
     "title": "[17:00] The Photograph We Did Not Call Typical",
