@@ -2,6 +2,44 @@
   {
     "date": "2026-12-28",
     "category": "AI・テクノロジー",
+    "title": "[12:00] The Green Dot on a Gray Page",
+    "ja_title": "灰色の紙で分からなくなった緑の印",
+    "en": "In this fictional story, Emi helps her school make a web page for a collection of board games. Students can borrow the games during lunch. Beside each title, Emi places a small dot. Green means a game is available, while red means someone has borrowed it. The page looks simple and bright.\n\nHer friend Kenta asks for a printed copy to put beside the game cupboard. Emi prints the page in black and white. However, the two kinds of dots look almost the same shade of gray on this copy. Kenta can read the titles, but he cannot tell which games are available.\n\nEmi points to the explanation at the top of the page. It tells readers what red and green mean. Then she stops. The explanation does not help if a person cannot tell those colors apart. Knowing the rule and being able to use it are different things.\n\nTheir teacher suggests adding information that does not depend only on color. People do not all see colors in the same way, and some displays show only a limited range of colors. Words or different shapes can provide another way to understand the message.\n\nEmi adds \"Available\" or \"On loan\" beside every game. She keeps the colored dots because she still likes them, but the words now carry the same information. A reader does not have to identify a particular color to know what the page says.\n\nShe prints another black-and-white copy. This time, Kenta can explain the status of each game without looking at the screen. Emi also asks a classmate who has not seen the earlier version to try it. The classmate understands the labels without needing Emi's explanation.\n\nDuring the test, they notice another issue. One long game title pushes its status far to the right. Emi adjusts the layout so the title and its label are clearly connected. Adding words is useful only if readers can see which item those words describe.\n\nThe group has improved the design, but it still needs to keep the information current when games are borrowed or returned. Clear labels cannot correct an old record. Emi asks the teacher who will be responsible for updating the page during lunch.\n\nBefore closing her laptop, she looks at the original colorful version again. It seemed clear because she already knew what every dot meant and could see the difference. The printed copy helped her notice a question she had missed: can someone get the same information without using that color difference?\n\nNow the page has more than one way to answer.",
+    "ja": "これは架空の物語です。エミは、学校にあるボードゲームの貸出用ウェブページを作る手伝いをしています。生徒は昼休みに借りられます。エミは各ゲーム名の横に小さな丸印を置きます。緑は貸出可能、赤は誰かが借りていることを表します。ページは簡潔で明るく見えます。\n\n友達のケンタは、ゲームの戸棚の横に置く印刷版を頼みます。エミが白黒で印刷すると、二種類の丸印が、その紙ではほとんど同じ濃さの灰色に見えます。ケンタは名前を読めますが、どのゲームが借りられるか分かりません。\n\nエミはページ上部の説明を指さします。赤と緑の意味が書いてあります。そこで、はっとします。色の違いが分からなければ、その説明も役立ちません。ルールを知っていることと、それを使えることは別なのです。\n\n先生は、色だけに頼らない情報も加えることを提案します。すべての人が同じように色を見ているわけではなく、表示できる色の種類が限られた画面もあります。文字や異なる形を使えば、別の方法で意味を伝えられます。\n\nエミは、各ゲームの横に「貸出可能」または「貸出中」と加えます。色の丸印も気に入っているので残しますが、今は文字にも同じ情報があります。何と書いてあるかを理解するために、特定の色を見分ける必要はありません。\n\nもう一度、白黒で印刷します。今度はケンタも、画面を見ずに各ゲームの状態を説明できます。エミは、前の版を見ていないクラスメートにも試してもらいます。その人も、エミの説明なしに表示を理解できます。\n\n試すうちに、別の問題にも気付きます。長いゲーム名が一つあり、その状態表示が右の遠い位置に押し出されています。エミは、名前と表示のつながりが明確になるよう配置を調整します。文字を加えても、どの項目についての文字か分からなければ役立ちません。\n\nグループはデザインを改善しましたが、ゲームが貸し出されたり返されたりしたら、情報も最新に保つ必要があります。分かりやすい表示でも、古い記録は直せません。エミは先生に、昼休みのページ更新は誰が担当するかを尋ねます。\n\nパソコンを閉じる前に、最初のカラフルな版をもう一度見ます。自分にはすべての丸印の意味が分かり、色の違いも見えたので、分かりやすく感じていたのです。印刷版のおかげで、見落としていた問いに気付きました。その色の違いを使わなくても、同じ情報を受け取れるでしょうか。\n\n今は、ページに複数の伝え方があります。",
+    "vocab": [
+      [
+        "tell ... apart",
+        "「…を見分ける」。よく似たものの違いを判断するときに使う。",
+        "Kenta could not tell the two gray dots apart."
+      ],
+      [
+        "depend only on",
+        "「〜だけに頼る」。情報や判断を一つの手掛かりに任せることを表す。",
+        "The message should not depend only on color."
+      ],
+      [
+        "on loan",
+        "「貸出中で」。本や道具などが誰かに貸されている状態を表す。",
+        "The game is on loan until tomorrow."
+      ],
+      [
+        "keep ... current",
+        "「…を最新に保つ」。記録や情報を変化に合わせて更新することを表す。",
+        "The group needs to keep the game list current."
+      ],
+      [
+        "be responsible for",
+        "「〜を担当する・〜に責任を持つ」。作業の担当者を確認するときに使う。",
+        "Who will be responsible for updating the page?"
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-28-1200.png",
+    "image_alt": "色付きの画面と白黒の印刷物を見比べ、表示の分かりやすさを確かめる生徒たちと先生"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "AI・テクノロジー",
     "title": "[07:00] The Two Zeros That Disappeared",
     "ja_title": "消えてしまった二つのゼロ",
     "en": "In an imaginary school library, Yuna helps make a new list of books. Each book has a small label with four digits. Yuna's job is to copy these labels into a spreadsheet. Beside each label, she will write the title of the book.\n\nShe starts with a book about birds. Its label says 0042. She types the four digits into a cell in Excel for the web and presses Enter. The screen shows 42. Yuna looks at the book again. Two zeros have disappeared. She tries another book, and the same thing happens.\n\n\"Perhaps the computer thinks they are not important,\" she tells the librarian. The librarian asks what the entry means. Is it the number of books on a shelf, or is it a label used to find one particular book?\n\nYuna sees the difference. If she counts forty-two books, she does not need zeros in front of 42. But the library's label has four digits. The new list should match the label, including the zeros. They are copying names for books, not doing a math exercise.\n\nThe librarian explains that Excel can remove zeros at the start when it treats an entry as a number. To keep those zeros, they can set the empty cells to Text before typing the labels. Then the entries can stay as written.\n\nThey try this in a new column. First, they set its empty cells to Text. Next, Yuna reads 0042 from the original book label and enters it again. This time, all four digits remain. She checks another label before continuing with the rest of the books.\n\nYuna does not guess how many zeros belong in the earlier entries. She goes back to the books and checks their labels. Changing a setting does not tell her what she forgot to keep. The original information helps her correct the list.\n\nBefore they finish, Yuna and the librarian compare a few rows with the books on the table. They check both the titles and the labels. A list can look tidy on the screen and still need careful checking.\n\nYuna puts the bird book back on its shelf. She has learned something useful about working with a computer. An entry that looks like a number may have a different job. Before asking a tool to store it, she should think about what it means.\n\nThe two zeros are small, but they are part of the information she was asked to keep. Now they are back where they belong.",
