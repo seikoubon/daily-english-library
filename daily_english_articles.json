@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-29",
+    "category": "投資・経済",
+    "title": "[07:00] The Tickets That Were Already Paid For",
+    "ja_title": "先にお金を払ってあった券",
+    "en": "In this imaginary story, Sora goes to a school fair with eight hundred yen. At the entrance, she sees a table selling tickets. The food and craft stalls inside accept these tickets. Each ticket can be used for one hundred yen of goods at the fair.\n\nSora gives the person at the table five hundred yen and receives five tickets. She puts them in one pocket and her remaining three hundred yen in another. Her friend Yui looks at the colorful paper. \"Now you have tickets and money,\" she says. Sora smiles. For a moment, she feels richer.\n\nAt a food stall, Sora chooses a small cake priced at two hundred yen. She hands over two tickets. No coins leave her purse this time. \"That felt almost free,\" she tells Yui. Then she remembers the five hundred yen she paid at the entrance.\n\nThe cake is not free. Two of the tickets she bought have now been used. She has three tickets left, along with three hundred yen in cash. She writes both amounts in a small notebook. This helps her see what she can still use.\n\nLater, the friends walk past a shop outside the fair. A pen Sora likes costs four hundred yen. She takes out her three remaining tickets, but Yui points to the school name printed on them. These are fair tickets. This shop does not accept them.\n\nSora has enough value in her tickets and coins together to make the number four hundred. However, she does not have four hundred yen in the kind of payment this shop accepts. She puts the tickets away and decides to wait before buying the pen.\n\nBack at the fair, she uses one ticket to buy a handmade card. She now understands why giving a ticket feels different from handing over a coin. The cash payment happened earlier. Using the ticket does not create another cash payment, but it does use part of what she already bought.\n\nIn her notebook, Sora keeps the two actions clear: cash paid for tickets, and tickets used at stalls. She does not record purchases made with tickets as new cash payments. She also does not count the tickets as extra money that appeared for nothing.\n\nBefore leaving, she looks at the last two tickets and the stalls where she can use them. She wants to choose carefully, just as she would with coins. The paper is colorful and light, but it still represents something she paid for.",
+    "ja": "これは架空の物語です。ソラは800円を持って学校のバザーへ行きます。入口には券を売る机があります。中の食べ物や工作品の売り場では、この券が使えます。一枚で、バザー内の100円分の商品を買えます。\n\nソラは係の人に500円を渡し、券を五枚受け取ります。券を一方のポケットに、残りの300円をもう一方に入れます。友達のユイが色鮮やかな紙を見ます。「券もお金もあるね」と言います。ソラはほほ笑みます。一瞬、お金持ちになった気がします。\n\n食べ物の売り場で、ソラは200円の小さなケーキを選びます。券を二枚渡します。今度は財布から硬貨が出ていきません。「ほとんど無料みたいだったね」とユイに言います。それから、入口で500円を払ったことを思い出します。\n\nケーキは無料ではありません。買ってあった券を二枚使ったのです。手元には券が三枚と、現金300円があります。両方の残りを小さなノートに書きます。まだ何が使えるかを確認する助けになります。\n\nその後、二人はバザーの外にある店の前を通ります。ソラが気に入ったペンは400円です。残り三枚の券を取り出しますが、ユイはそこに印刷された学校名を指さします。これはバザーの券です。この店では使えません。\n\n券と硬貨を合わせた価値だけを考えれば、400という数字には足ります。でも、この店が受け付ける支払い方法で400円を持っているわけではありません。ソラは券をしまい、ペンを買うのは待つことにします。\n\nバザーに戻ると、券を一枚使って手作りのカードを買います。券を渡すことが硬貨を渡すことと違う感じがする理由が分かりました。現金での支払いは、先に済んでいたのです。券を使っても、新たな現金払いが生まれるわけではありませんが、すでに買ってあったものの一部を使います。\n\nソラはノートで、二つの行動をはっきり分けます。券を買うために払った現金と、売り場で使った券です。券での買い物を、新しく現金を払ったものとしては記録しません。また、券を何もせずに増えたお金とも数えません。\n\n帰る前に、最後の二枚の券と、使える売り場を見ます。硬貨を使うときと同じように、よく考えて選びたいと思います。紙は色鮮やかで軽くても、先にお金を払ったものを表しているのです。",
+    "vocab": [
+      [
+        "remaining",
+        "「残っている」。お金や時間など、使った後にまだある分を表す。",
+        "Sora put her remaining coins in her purse."
+      ],
+      [
+        "hand over",
+        "「手渡す」。お金や物を相手に渡す動作を表す。",
+        "She handed over two tickets at the food stall."
+      ],
+      [
+        "along with",
+        "「〜と一緒に・〜に加えて」。複数の物が同時にあることを伝えるときに使う。",
+        "She had three tickets along with three hundred yen in cash."
+      ],
+      [
+        "accept a payment",
+        "「支払いを受け付ける」。店などがある支払い方法を利用できるようにしていることを表す。",
+        "This stall accepts payment with school fair tickets."
+      ],
+      [
+        "already paid for",
+        "「すでに代金を払ってある」。後で使う物に先に支払ってあることを表す。",
+        "The tickets represent something she has already paid for."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-29-0700.png",
+    "image_alt": "冬の学校のバザーで、色とりどりの券と小銭を確かめる生徒と友達"
+  },
+  {
     "date": "2026-12-28",
     "category": "AI・テクノロジー",
     "title": "[17:00] The Two Links Behind One Lesson",
