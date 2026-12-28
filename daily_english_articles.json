@@ -2,6 +2,44 @@
   {
     "date": "2026-12-28",
     "category": "AI・テクノロジー",
+    "title": "[17:00] The Two Links Behind One Lesson",
+    "ja_title": "一つの教材を届ける二つの接続",
+    "en": "In this fictional school story, Aki prepares to listen to an interview recorded by her language club. The file is stored on an online service. She connects her wireless headphones to her phone, opens the lesson page, and waits. A message says the phone has no internet access. The interview does not begin.\n\nAki checks the headphone connection. The phone still reports that the headphones are connected by Bluetooth. She almost disconnects them and starts again, but her teacher asks a question: which connection would bring the interview file to the phone?\n\nThey separate the task into two stages. First, the phone needs to obtain the recording from the online service. Then it can send the sound to the headphones. The Bluetooth connection handles the nearby link between the phone and the headphones. It does not, by itself, fetch a recording from a distant online service.\n\nBluetooth technology can connect devices directly without requiring a wireless router. A working connection of that kind does not guarantee that the phone has internet access. In Aki's situation, the phone needs a separate route to the internet, such as an internet-connected Wi-Fi network or mobile data, to obtain the online interview.\n\nTo check the local sound path, Aki opens a short recording of her own voice already saved on the phone. Her recorder app can play this file offline. She hears it clearly through the headphones, even though the phone still has no internet access. The headphones do not need replacing.\n\nLater, the teacher helps restore the phone's internet connection. The interview now loads and plays. Both stages work, but Aki can finally describe what each one does. The word \"connected\" had hidden a question: connected to what?\n\nShe writes three headings in her notebook: the source of the file, the device playing it, and the device producing the sound. For each stage, she notes what must be available. This makes her plan for the next club session more specific than simply checking whether a wireless symbol appears.\n\nShe also avoids turning one successful test into a rule for every app. An app may have its own requirements, and a file shown in a list may still be stored online. She will check the actual lesson with the app she intends to use.\n\nBefore the next session, Aki tests the complete listening process. She chooses the correct file and confirms that the sound reaches the intended headphones. A lesson can depend on several working parts. Understanding their separate jobs helps her ask a useful question when one part stops.",
+    "ja": "これは架空の学校の物語です。アキは語学クラブで録音したインタビューを聞く準備をしています。ファイルはオンラインのサービスに保存されています。ワイヤレスヘッドホンをスマートフォンにつなぎ、教材のページを開いて待ちます。端末がインターネットに接続されていないというメッセージが出て、インタビューは始まりません。\n\nアキはヘッドホンの接続を確かめます。スマートフォンには、Bluetoothで接続済みと表示されています。接続を切ってやり直そうとしますが、先生が尋ねます。インタビューのファイルをスマートフォンまで運ぶのは、どの接続でしょうか。\n\n二人は作業を二段階に分けます。まず、スマートフォンがオンラインのサービスから録音を取得する必要があります。それから、音をヘッドホンへ送れます。Bluetooth接続が担当するのは、近くにあるスマートフォンとヘッドホンの間です。その接続だけで、遠くのオンラインサービスから録音を取り寄せるわけではありません。\n\nBluetoothは、無線ルーターを必要とせずに機器同士を直接つなげられます。その接続が働いていても、スマートフォンがインターネットに接続できている保証にはなりません。アキの場合、オンラインのインタビューを取得するには、インターネットにつながるWi-Fiネットワークやモバイル通信など、別の経路が必要です。\n\n手元の音の経路を確認するため、アキはスマートフォンに保存済みの、自分の声の短い録音を開きます。この録音アプリは、そのファイルをオフラインで再生できます。端末はまだインターネットにつながっていませんが、ヘッドホンから声がはっきり聞こえます。ヘッドホンを買い替える必要はありません。\n\nその後、先生が手伝ってインターネット接続を回復させます。今度はインタビューが読み込まれ、再生されます。両方の段階が働き、アキはそれぞれの役割を説明できるようになりました。「接続済み」という言葉の中には、一つの問いが隠れていました。何に接続されているのでしょうか。\n\nノートに三つの見出しを書きます。ファイルの取得元、再生する機器、音を出す機器です。各段階で何が利用できる必要があるかを書きます。これで、次のクラブ活動の準備は、ワイヤレスの記号が出るかどうかを確認するだけより具体的になります。\n\nまた、一度うまくいったテストを、すべてのアプリに通じるルールにはしません。アプリには独自の条件があるかもしれず、一覧に見えるファイルもオンラインに置かれたままかもしれません。実際に使う予定のアプリで、教材そのものを確かめることにします。\n\n次の活動の前に、アキは聞くための流れ全体を試します。正しいファイルを選び、意図したヘッドホンに音が届くか確認します。一つの教材にも、複数の部分が正しく動く必要があるのです。それぞれの仕事を理解すると、一部が止まったときに、役立つ問いを立てられます。",
+    "vocab": [
+      [
+        "obtain ... from ...",
+        "「…を…から取得する」。必要な情報やファイルを入手するときに使う。",
+        "The phone must obtain the file from the online service."
+      ],
+      [
+        "by itself",
+        "「それだけで・単独で」。一つの機能だけで何ができるかを説明するときに使う。",
+        "A headphone connection does not provide internet access by itself."
+      ],
+      [
+        "restore the connection",
+        "「接続を回復させる」。使えなくなった通信を再び使える状態にすることを表す。",
+        "The teacher helped restore the connection."
+      ],
+      [
+        "turn ... into a rule",
+        "「…をルールにしてしまう」。限られた経験を一般的な決まりとして扱うことを表す。",
+        "We should not turn one successful test into a rule for every device."
+      ],
+      [
+        "the intended ...",
+        "「意図した…・目的の…」。複数の候補の中で、使うつもりの対象を示す。",
+        "Check that the sound reaches the intended headphones."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-28-1700.png",
+    "image_alt": "スマートフォンとワイヤレスヘッドホンで録音の再生を確認し、接続の役割を先生と考える生徒"
+  },
+  {
+    "date": "2026-12-28",
+    "category": "AI・テクノロジー",
     "title": "[12:00] The Green Dot on a Gray Page",
     "ja_title": "灰色の紙で分からなくなった緑の印",
     "en": "In this fictional story, Emi helps her school make a web page for a collection of board games. Students can borrow the games during lunch. Beside each title, Emi places a small dot. Green means a game is available, while red means someone has borrowed it. The page looks simple and bright.\n\nHer friend Kenta asks for a printed copy to put beside the game cupboard. Emi prints the page in black and white. However, the two kinds of dots look almost the same shade of gray on this copy. Kenta can read the titles, but he cannot tell which games are available.\n\nEmi points to the explanation at the top of the page. It tells readers what red and green mean. Then she stops. The explanation does not help if a person cannot tell those colors apart. Knowing the rule and being able to use it are different things.\n\nTheir teacher suggests adding information that does not depend only on color. People do not all see colors in the same way, and some displays show only a limited range of colors. Words or different shapes can provide another way to understand the message.\n\nEmi adds \"Available\" or \"On loan\" beside every game. She keeps the colored dots because she still likes them, but the words now carry the same information. A reader does not have to identify a particular color to know what the page says.\n\nShe prints another black-and-white copy. This time, Kenta can explain the status of each game without looking at the screen. Emi also asks a classmate who has not seen the earlier version to try it. The classmate understands the labels without needing Emi's explanation.\n\nDuring the test, they notice another issue. One long game title pushes its status far to the right. Emi adjusts the layout so the title and its label are clearly connected. Adding words is useful only if readers can see which item those words describe.\n\nThe group has improved the design, but it still needs to keep the information current when games are borrowed or returned. Clear labels cannot correct an old record. Emi asks the teacher who will be responsible for updating the page during lunch.\n\nBefore closing her laptop, she looks at the original colorful version again. It seemed clear because she already knew what every dot meant and could see the difference. The printed copy helped her notice a question she had missed: can someone get the same information without using that color difference?\n\nNow the page has more than one way to answer.",
