@@ -2,6 +2,44 @@
   {
     "date": "2026-12-29",
     "category": "投資・経済",
+    "title": "[12:00] A Lower Cost Is Not the Whole Story",
+    "ja_title": "1冊当たりの安さだけでは決められない",
+    "en": "In this imaginary story, Emi runs a small neighborhood shop. She wants to sell original notebooks with a blue bird on the cover. Before placing an order, she asks a local printer for two possible prices. The printer explains that preparing the design costs three thousand yen, whatever the order size.\n\nPrinting each notebook then costs two hundred yen. If Emi orders thirty, the total bill will be nine thousand yen. If she orders sixty, it will be fifteen thousand yen. She divides each total by the number of notebooks. The smaller order costs three hundred yen per notebook, while the larger one costs two hundred and fifty.\n\nEmi's friend looks at the figures. \"Sixty seems better because each notebook is cheaper,\" he says. Emi nearly agrees. However, she notices that the larger order requires six thousand yen more today. A lower cost per item does not mean a smaller total payment.\n\nShe has fifteen thousand yen available for this project. Ordering sixty would use the whole amount. Ordering thirty would leave six thousand yen for other needs. She may need a sign for the display or materials for packing. These expenses are not included in the printer's bill.\n\nThere is another question: how many customers will actually buy a notebook? Emi has heard several people praise the design, but kind words are not completed sales. She cannot assume that every notebook will find a buyer immediately. Unsold notebooks would take up space and keep some of her money tied up in stock.\n\nEmi decides to begin with thirty. This choice does not make the cost per notebook lower. Instead, it limits how much cash she puts into an uncertain product. She writes down the reason so that she can review her decision later, rather than judging it only by the first day's sales.\n\nShe also asks about another order in the future. The printer says that a later order would have its own preparation charge. Starting small could therefore cost more overall if demand turns out to be strong. Emi accepts this possibility. She is choosing flexibility, and flexibility can have a price.\n\nWhen the notebooks arrive, Emi records the printing bill separately from her other project expenses. Over the following weeks, she watches sales and listens to customers. She knows that thirty was not a perfect answer guaranteed to bring success.\n\nHer useful discovery is a question she can ask again: \"Cheaper in which way?\" Comparing unit costs is helpful, but total spending, uncertain demand, and money needed elsewhere belong in the same decision.",
+    "ja": "これは架空の物語です。エミは近所の小さな店を経営しています。表紙に青い鳥を描いたオリジナルのノートを売りたいと考えています。発注する前に、地元の印刷業者に二通りの価格を尋ねます。業者によると、発注数にかかわらず、デザインの準備には3,000円かかります。\n\nそのうえで、ノートの印刷には1冊200円かかります。30冊なら請求額の合計は9,000円です。60冊なら15,000円です。エミはそれぞれの合計を冊数で割ります。少ない発注では1冊300円、多い発注では1冊250円になります。\n\n友人が数字を見ます。「1冊ずつが安くなるから、60冊のほうがよさそうだね」と言います。エミも同意しかけます。しかし、多い発注では今日払うお金が6,000円増えることに気づきます。1点当たりの原価が低くても、支払い総額が小さくなるとは限りません。\n\nこの企画に使えるお金は15,000円あります。60冊発注すると全額を使います。30冊なら、ほかの必要なことに6,000円を残せます。売り場の看板や包装用の材料が必要になるかもしれません。こうした費用は印刷業者の請求には含まれていません。\n\nもう一つ疑問があります。実際に何人のお客さんがノートを買うのでしょうか。何人かがデザインを褒めてくれましたが、好意的な言葉は売買の成立ではありません。すべてのノートがすぐに売れるとは考えられません。売れ残りは場所を取り、お金の一部を在庫に固定することになります。\n\nエミは30冊から始めることにします。これで1冊当たりの原価が下がるわけではありません。代わりに、売れるかどうか分からない商品に投じる現金を抑えます。初日の売れ行きだけで判断せず、後から決定を振り返れるよう、その理由を書いておきます。\n\n将来の追加発注についても尋ねます。印刷業者によると、後から発注する場合にも、その注文の準備費がかかります。そのため、需要が強かった場合には、少量から始めることで全体の費用が増える可能性があります。エミはその可能性を受け入れます。柔軟に動けることを選んでおり、その柔軟性には代価が伴うこともあるのです。\n\nノートが届くと、エミは印刷代と、企画にかかったほかの費用を分けて記録します。その後の数週間、売れ行きを見守り、お客さんの声を聞きます。30冊という数が、成功を保証する完璧な答えではなかったことも分かっています。\n\n役立つ発見は、これからも繰り返し使える問いです。「どういう意味で安いのだろう？」。1点当たりの原価を比べるのは有益ですが、支払い総額、不確かな需要、ほかに必要なお金も、同じ判断の中で考える必要があります。",
+    "vocab": [
+      [
+        "per item",
+        "「1点当たり」。単価や原価などを、一つの商品を基準に表すときに使う。",
+        "The larger order has a lower cost per item."
+      ],
+      [
+        "be included in",
+        "「〜に含まれる」。料金や内容に何が入っているかを説明するときに使う。",
+        "Packing materials are not included in the printing bill."
+      ],
+      [
+        "tie up money in stock",
+        "「お金を在庫に固定する」。商品が売れるまで、その購入に使った資金をほかに回せない状態を表す。",
+        "Unsold products can tie up money in stock."
+      ],
+      [
+        "turn out to be",
+        "「結果的に〜だと分かる」。予想していたことの実際の結果を述べるときに使う。",
+        "Demand may turn out to be stronger than expected."
+      ],
+      [
+        "take up space",
+        "「場所を取る」。物が保管場所などを占めることを表す。",
+        "Extra boxes take up space in the shop."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-29-1200.png",
+    "image_alt": "文房具店で青い鳥の表紙のノートの山を見比べ、発注数を考える店主"
+  },
+  {
+    "date": "2026-12-29",
+    "category": "投資・経済",
     "title": "[07:00] The Tickets That Were Already Paid For",
     "ja_title": "先にお金を払ってあった券",
     "en": "In this imaginary story, Sora goes to a school fair with eight hundred yen. At the entrance, she sees a table selling tickets. The food and craft stalls inside accept these tickets. Each ticket can be used for one hundred yen of goods at the fair.\n\nSora gives the person at the table five hundred yen and receives five tickets. She puts them in one pocket and her remaining three hundred yen in another. Her friend Yui looks at the colorful paper. \"Now you have tickets and money,\" she says. Sora smiles. For a moment, she feels richer.\n\nAt a food stall, Sora chooses a small cake priced at two hundred yen. She hands over two tickets. No coins leave her purse this time. \"That felt almost free,\" she tells Yui. Then she remembers the five hundred yen she paid at the entrance.\n\nThe cake is not free. Two of the tickets she bought have now been used. She has three tickets left, along with three hundred yen in cash. She writes both amounts in a small notebook. This helps her see what she can still use.\n\nLater, the friends walk past a shop outside the fair. A pen Sora likes costs four hundred yen. She takes out her three remaining tickets, but Yui points to the school name printed on them. These are fair tickets. This shop does not accept them.\n\nSora has enough value in her tickets and coins together to make the number four hundred. However, she does not have four hundred yen in the kind of payment this shop accepts. She puts the tickets away and decides to wait before buying the pen.\n\nBack at the fair, she uses one ticket to buy a handmade card. She now understands why giving a ticket feels different from handing over a coin. The cash payment happened earlier. Using the ticket does not create another cash payment, but it does use part of what she already bought.\n\nIn her notebook, Sora keeps the two actions clear: cash paid for tickets, and tickets used at stalls. She does not record purchases made with tickets as new cash payments. She also does not count the tickets as extra money that appeared for nothing.\n\nBefore leaving, she looks at the last two tickets and the stalls where she can use them. She wants to choose carefully, just as she would with coins. The paper is colorful and light, but it still represents something she paid for.",
