@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-31",
+    "category": "科学",
+    "title": "[07:00] The Water on the Outside",
+    "ja_title": "ボトルの外にあった水",
+    "en": "In this imaginary science class, Aki puts a cold bottle of water on her desk. A few minutes later, she sees small drops on the outside. There is also a wet circle under the bottle. She checks the cap. It is closed tightly.\n\n\"Is the bottle leaking?\" she asks her friend Ken. He looks at it but cannot find a hole. Aki wipes the outside with a dry cloth. Soon, small drops appear again. She wants to know where the water is coming from.\n\nTheir teacher gives them a second bottle of the same kind. It contains the same amount of water, but it has been sitting in the classroom. Its water is not cold. The students close both caps and dry both bottles carefully.\n\nThey put each bottle on a clean, dry plate. Both plates stay on the same desk, away from direct sunlight. Aki draws two simple pictures in her notebook. Ken writes down the time. They decide to look at both bottles again after the same short wait.\n\nThe cold bottle has new drops on its sides. The other bottle still looks dry. Aki first writes, \"The cold bottle makes water.\" Then she stops. That sentence tells more than she has seen. She changes it to, \"Drops appeared on the cold bottle.\"\n\nThe teacher explains that air contains water vapor. This is water in the form of a gas, and we cannot see the vapor itself. When air near a cold surface becomes cool enough, some of that water can become liquid drops. This change is called condensation.\n\n\"So the bottle does not have to leak,\" Aki says. \"Water from the air can collect on the outside.\" The teacher agrees. The cold bottle has not created new water. Water that was already in the air has changed its form.\n\nKen thinks of a bathroom mirror that becomes wet during a shower. Aki remembers drops on a cold window. These examples give them new questions. They do not assume that every wet surface has the same cause. A spill or a leak is also possible.\n\nBefore the lesson ends, they compare their notes. Using similar bottles and keeping them in the same place helped them focus on the difference in temperature. Their small activity was not a test of every possible condition.\n\nAki adds one final line below her pictures: write what happened before explaining why. The drops were easy to see. Understanding them required a question, a comparison, and a little care with words.",
+    "ja": "これは架空の理科の授業です。アキは冷たい水のボトルを机に置きます。数分後、外側に小さな水滴が見えます。ボトルの下にも、ぬれた輪ができています。ふたを確認すると、しっかり閉まっています。\n\n「ボトルから漏れているのかな」と友達のケンに尋ねます。ケンは見てみますが、穴は見つかりません。アキは乾いた布で外側を拭きます。すると、またすぐに小さな水滴が現れます。どこから来る水なのか知りたくなります。\n\n先生が、同じ種類のボトルをもう一本渡します。同じ量の水が入っていますが、こちらは教室に置いてあったものです。中の水は冷たくありません。二人は両方のふたを閉め、どちらのボトルも丁寧に拭いて乾かします。\n\nそれぞれのボトルを、清潔で乾いた皿に置きます。二枚の皿は、直射日光を避け、同じ机の上に置きます。アキはノートに簡単な絵を二つ描きます。ケンは時刻を書きます。同じ短い時間がたってから、両方をもう一度見ることにします。\n\n冷たいボトルの側面には、新しい水滴ができています。もう一方は、まだ乾いて見えます。アキは最初に「冷たいボトルが水を作る」と書きます。でも、そこで手を止めます。この文は、実際に見たこと以上を述べています。「冷たいボトルに水滴が現れた」と書き直します。\n\n先生は、空気には水蒸気が含まれていると説明します。これは気体の形の水で、水蒸気そのものは見えません。冷たい表面の近くの空気が十分に冷えると、その水の一部が液体の滴になることがあります。この変化を凝結と呼びます。\n\n「だから、ボトルから漏れていなくてもいいんですね」とアキは言います。「空気中の水が、外側に集まることがあるんだ」。先生はうなずきます。冷たいボトルが新しい水を生み出したわけではありません。すでに空気中にあった水が、形を変えたのです。\n\nケンは、シャワーの間にぬれる浴室の鏡を思い浮かべます。アキは、冷たい窓についた水滴を思い出します。こうした例から、新しい疑問が生まれます。ただし、ぬれた表面にはどれも同じ原因がある、と決めつけはしません。こぼれた水や、水漏れの可能性もあります。\n\n授業が終わる前に、二人は記録を比べます。似たボトルを使い、同じ場所に置いたことで、温度の違いに目を向けやすくなりました。この小さな活動は、考えられるあらゆる条件を試したものではありません。\n\nアキは、絵の下に最後の一行を書き加えます。理由を説明する前に、何が起きたかを書く。水滴は簡単に見えました。でも、それを理解するには、問いと比較、そして言葉を少し注意深く使うことが必要でした。",
+    "vocab": [
+      [
+        "on the outside",
+        "「外側に」。容器や物の外側にあるものを説明するときに使う。",
+        "Small drops appeared on the outside of the bottle."
+      ],
+      [
+        "wipe",
+        "「拭く」。布などで表面の水や汚れを取る動作を表す。",
+        "Aki wiped the bottle with a dry cloth."
+      ],
+      [
+        "the same amount of",
+        "「同じ量の〜」。二つの条件や物の量を比べるときに使う。",
+        "Both bottles contained the same amount of water."
+      ],
+      [
+        "turn into",
+        "「〜に変わる」。形や状態が別のものになることを表す。",
+        "Water vapor can turn into liquid drops."
+      ],
+      [
+        "focus on",
+        "「〜に注目する」。観察や考えの対象を、ある点に絞るときに使う。",
+        "The students focused on the difference in temperature."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-31-0700.png",
+    "image_alt": "理科の教室で、外側に水滴のついた冷たいボトルと乾いたボトルを見比べる二人の生徒"
+  },
+  {
     "date": "2026-12-30",
     "category": "米国ベストセラー書籍",
     "title": "[17:00] The Box We Checked Too Soon",
