@@ -2,6 +2,44 @@
   {
     "date": "2026-12-30",
     "category": "米国ベストセラー書籍",
+    "title": "[17:00] The Box We Checked Too Soon",
+    "ja_title": "早すぎたチェック印",
+    "en": "The Checklist Manifesto, by Atul Gawande, is a New York Times bestselling book about using checklists to support complicated work. It examines why knowing what to do does not always mean that every necessary step gets done. The following photography exhibition story is original fiction, not an incident from the book.\n\nYuri is helping organize a small exhibition of photographs taken by local residents. The volunteers are experienced and enthusiastic. They know how to arrange the pictures and welcome visitors. Nevertheless, during their previous exhibition, several photographs were displayed beside the wrong descriptions.\n\nThis time, Yuri prepares a checklist. One item says, \"Descriptions ready.\" A volunteer ticks the box because all the descriptions have been printed. Everyone feels relieved and returns to arranging the room. However, printing the descriptions does not prove that they match the photographs on the wall.\n\nDuring a final walk through the exhibition, Yuri discovers the same problem they wanted to avoid. A picture of a riverside garden has a description about an old station. The paper exists, but the connection is wrong. Their checklist has confirmed a vague idea rather than a clear result.\n\nYuri changes the item. Before the doors open, two volunteers will compare each photograph's number with the number on its description. One reads the numbers, and the other checks the printed text. They agree to tick the box only after that comparison is complete.\n\nAt first, one volunteer feels uncomfortable. She worries that asking another person to check her work suggests a lack of trust. Yuri explains that she also wants her own work checked. The purpose is to catch mistakes while they are still easy to correct, regardless of who made them.\n\nThe team tries the revised list during preparation. They remove several items that are obvious and add one brief question about information received after printing. A photographer has changed a picture's title, so the printed description needs updating even though its number is correct.\n\nThe list does not choose the most interesting photographs or decide how the exhibition should feel. Those choices still require discussion and judgment. It simply helps the volunteers pause at a useful moment and confirm a few details that could otherwise be missed.\n\nWhen visitors arrive, Yuri cannot promise that every possible problem has been prevented. Yet the descriptions have been checked against the actual photographs, and changes have been discussed.\n\nShe keeps the list for their next event, along with a note: a check mark should record something we have verified, not something we merely expect to be true.",
+    "ja": "アトゥール・ガワンデの『The Checklist Manifesto』は、複雑な仕事をチェックリストで支えることを扱った、ニューヨーク・タイムズのベストセラーです。何をすべきか知っていても、必要な手順がすべて実行されるとは限らない理由を考察しています。これから読む写真展の物語はオリジナルのフィクションであり、本に出てくる出来事ではありません。\n\nユリは、地域の人が撮った写真を集めた小さな展覧会の準備を手伝っています。ボランティアは経験豊かで、意欲もあります。写真の並べ方も、来場者の迎え方も知っています。それでも、前回の展覧会では、何枚かの写真の横に別の写真の説明が置かれていました。\n\n今回はユリがチェックリストを用意します。その一項目は「説明の準備完了」です。すべての説明文が印刷されたので、あるボランティアがチェックをつけます。皆は安心し、会場の設営に戻ります。しかし、説明を印刷したことは、それが壁の写真と一致している証明にはなりません。\n\n開場前に会場を一巡すると、ユリは、避けたかったのと同じ問題を見つけます。川沿いの庭の写真に、古い駅についての説明が添えられています。紙はあるのに、組み合わせが間違っています。チェックリストで確認していたのは、明確な結果ではなく、曖昧な考えだったのです。\n\nユリは項目を変更します。開場前に、二人のボランティアが、一枚ずつ写真の番号と説明の番号を照合します。一人が番号を読み、もう一人が印刷された文章を確認します。比較が終わってからチェックをつけることに合意します。\n\n最初は、あるボランティアが居心地の悪さを感じます。ほかの人に自分の仕事を確認してもらうのは、信頼されていないという意味ではないかと心配するのです。ユリは、自分の仕事も確認してほしいと説明します。目的は、誰が間違えたかにかかわらず、まだ簡単に直せるうちに間違いを見つけることです。\n\n準備中に、改訂したリストを試します。当たり前すぎる項目をいくつか削り、印刷後に届いた情報について短い質問を一つ加えます。ある撮影者が写真の題名を変えたため、番号は正しくても、印刷済みの説明を更新する必要があるのです。\n\nこのリストは、最も興味深い写真を選んだり、展覧会をどんな雰囲気にするか決めたりはしません。そうした選択には、依然として話し合いと判断が必要です。リストは、役立つタイミングで一度立ち止まり、そうしなければ見落としかねない細部をいくつか確認する助けになるだけです。\n\n来場者が到着しても、考えられるすべての問題を防げたとユリは約束できません。それでも、説明は実際の写真と照合され、変更についても話し合われています。\n\nユリは次の催しのためにリストを残し、メモを添えます。チェック印が記録するべきなのは、単にそうだろうと思っていることではなく、実際に確認したことなのです。",
+    "vocab": [
+      [
+        "nevertheless",
+        "「それでも・にもかかわらず」。前の内容から予想されることと異なる事実を続けるときに使う。",
+        "The volunteers were experienced; nevertheless, mistakes occurred."
+      ],
+      [
+        "a vague idea",
+        "「曖昧な考え」。何を意味するかや、どう確認するかが明確でない内容を表す。",
+        "The first checklist item expressed only a vague idea."
+      ],
+      [
+        "a lack of trust",
+        "「信頼の欠如」。相手を信用していない状態を表す。",
+        "Checking a colleague's work does not have to mean a lack of trust."
+      ],
+      [
+        "regardless of",
+        "「〜にかかわらず」。条件や違いによって対応を変えないことを表す。",
+        "The team corrected mistakes regardless of who made them."
+      ],
+      [
+        "check against",
+        "「〜と照合する」。別の情報や実物を基準に、正しさや一致を確かめるときに使う。",
+        "They checked each description against the actual photograph."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-30-1700.png",
+    "image_alt": "地域の写真展で、展示写真と説明カードを照合する二人のボランティア"
+  },
+  {
+    "date": "2026-12-30",
+    "category": "米国ベストセラー書籍",
     "title": "[12:00] The Map That Used More Than Drawing",
     "ja_title": "絵を描く力だけでは作れなかった地図",
     "en": "Range is a book by David Epstein. Its American publisher identifies it as a number one New York Times bestseller. The book discusses the value of broad experience, especially when problems are complex. The following library story is original fiction, not an example taken from the book.\n\nNao volunteers at a small community library. She enjoys drawing maps, taking photographs, and helping at her grandfather's vegetable shop. Sometimes she worries that her interests are too different. Other volunteers seem to have one clear skill, while she has several activities that do not appear connected.\n\nOne afternoon, the librarian asks her to make a guide to the shelves. Visitors often ask where to find travel books and local history. Nao immediately begins drawing a beautiful map. She adds careful shadows, small plants, and a detailed picture of every table.\n\nWhen she shows the map to a visitor, he smiles but cannot quickly find the travel section. Nao realizes that a picture can be attractive without being easy to use. Her drawing skill has helped, but it has not answered the whole question.\n\nShe remembers working at the vegetable shop. Her grandfather places clear names beside unfamiliar vegetables because customers may not recognize them. Nao decides that each important shelf needs a simple name on the map. She removes details that compete with those names.\n\nNext, she thinks about photography. When she takes a picture, she considers what the person looking at it will notice first. She makes the entrance easy to see and gives the main path more space. The map begins to explain a journey instead of showing every object equally.\n\nFinally, she walks through the library with another volunteer. A route that looks clear on paper passes behind a display. They change the guide and test it again. A visitor also points out that the small letters are difficult to read. Nao makes them larger.\n\nThe finished guide is simpler than her first drawing. It is also the result of more than one kind of experience. Drawing helped her show space, shop work helped her think about unfamiliar names, and photography helped her choose what to emphasize.\n\nNao does not decide that trying many things always produces better work. She still needs practice, feedback, and help from people who know the library well. Her different interests have given her possible ideas, not automatic answers.\n\nShe leaves with a new question for future projects: where else have I met a problem like this? An experience from another place might suggest a useful starting point.",
