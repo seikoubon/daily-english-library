@@ -2,6 +2,44 @@
   {
     "date": "2026-12-31",
     "category": "科学",
+    "title": "[12:00] The Pencil That Only Looked Bent",
+    "ja_title": "曲がって見えただけの鉛筆",
+    "en": "In this imaginary science lesson, Rina places a pencil at an angle in a clear container of water. From her seat, the pencil seems to bend where it enters the water. She quickly lifts it out. It is still straight. When she puts it back, the strange shape returns.\n\nHer first thought is that the water has changed the pencil. However, the straight pencil in her hand makes that explanation less likely. Her partner, Daichi, suggests drawing what they see before choosing an explanation. Rina sketches the container and the apparent break in the pencil's shape.\n\nThey move their eyes to another position without moving the container. The underwater part appears in a different place. Then they look from above. The view changes again. They write down where they were looking from because a drawing alone would not record that important detail.\n\nTheir teacher explains that light can change direction when it passes from one material into another. Light travels at different speeds in different materials. A change in direction at a boundary is called refraction. It helps explain why an object partly under water can appear displaced.\n\nThe light reaching Rina's eyes from the underwater part has followed a different path from the light coming from the part above water. The apparent bend is a change in the image she sees, rather than a bend in the wood. The container's walls can also affect the view.\n\nDaichi asks whether every object in water must always look broken. The teacher says the result depends on the materials, the shape of the container, and the direction from which they look. Their observation is one example, not a rule that every view will be identical.\n\nThe students try the same pencil in an empty container. They keep the position of the pencil and their viewing position as similar as possible. Comparing the two situations helps them notice the effect of adding water. It does not remove every possible influence, but it gives them a useful comparison.\n\nRina now understands why lifting the pencil out was a helpful step. It let her check the object directly instead of relying only on its image through water. Yet the surprising view was not simply a mistake to ignore. It was a clue about how light behaves.\n\nAt the end, she writes two statements: the pencil looked bent, and the pencil itself remained straight. Both can be true. Careful observation includes describing an appearance accurately and recognizing that an explanation requires more than a first glance.",
+    "ja": "これは架空の理科の授業です。リナは、水を入れた透明な容器に鉛筆を斜めに置きます。席から見ると、水に入るところで鉛筆が曲がっているように見えます。すぐに取り出してみます。鉛筆はまっすぐなままです。元に戻すと、不思議な形がまた現れます。\n\n最初は、水が鉛筆を変えてしまったのだと思います。しかし、手の中のまっすぐな鉛筆を見ると、その説明の可能性は低そうです。相手のダイチは、説明を選ぶ前に、見えているものを描こうと提案します。リナは容器と、鉛筆の形が途切れて見える部分をスケッチします。\n\n容器を動かさずに、目の位置を変えます。水中の部分が、違う場所にあるように見えます。次に上から見ます。また見え方が変わります。絵だけではその大切な情報が残らないので、どの位置から見たのかを書いておきます。\n\n先生は、光がある物質から別の物質へ進むとき、向きを変えることがあると説明します。光の進む速さは、物質によって異なります。境界で進む向きが変わることを屈折と呼びます。物の一部が水中にあると、位置がずれて見える理由を説明する助けになります。\n\n水中の部分からリナの目に届く光は、水面より上の部分から来る光とは違う道筋を通っています。曲がって見えるのは、木そのものが曲がったからではなく、見えている像が変わったためです。容器の壁も見え方に影響することがあります。\n\nダイチは、水中の物はどれも必ず折れたように見えるのかと尋ねます。先生によると、結果は物質、容器の形、見る向きによって変わります。今回の観察は一つの例であり、どんな位置から見ても同じ見え方になる、という決まりではありません。\n\n二人は、同じ鉛筆を空の容器にも入れてみます。鉛筆の位置と自分たちの見る位置を、できるだけそろえます。二つの状況を比べると、水を加えた影響に気づきやすくなります。考えられるすべての影響を取り除いたわけではありませんが、役立つ比較になります。\n\nリナは、鉛筆を取り出したことが役立つ手順だった理由を理解します。水越しに見える像だけに頼らず、物そのものを直接確かめられたのです。それでも、驚くような見え方は、単に無視すればよい間違いではありませんでした。光の振る舞いを知る手がかりだったのです。\n\n最後に、二つの文を書きます。鉛筆は曲がって見えた。鉛筆そのものはまっすぐなままだった。どちらも本当であり得ます。注意深い観察には、見え方を正確に述べることと、説明にはひと目見ただけでは足りないと気づくことが含まれるのです。",
+    "vocab": [
+      [
+        "at an angle",
+        "「斜めに・角度をつけて」。物をまっすぐでない向きに置くことなどを表す。",
+        "Rina placed the pencil at an angle in the water."
+      ],
+      [
+        "apparent",
+        "「見かけの・そう見える」。実物の状態と、見えている状態を区別するときに使う。",
+        "The apparent bend disappeared when she lifted the pencil out."
+      ],
+      [
+        "depend on",
+        "「〜によって変わる・〜次第である」。結果に影響する条件を示すときに使う。",
+        "The view depends on where you look from."
+      ],
+      [
+        "rely on",
+        "「〜に頼る」。情報や判断のよりどころにすることを表す。",
+        "They did not rely only on the first image they saw."
+      ],
+      [
+        "at first glance",
+        "「ひと目見たところでは」。詳しく確かめる前の最初の印象を述べるときに使う。",
+        "At first glance, the pencil seemed to be broken."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2026-12-31-1200.png",
+    "image_alt": "理科の教室で、水を入れた透明な容器の鉛筆を横から観察する二人の生徒"
+  },
+  {
+    "date": "2026-12-31",
+    "category": "科学",
     "title": "[07:00] The Water on the Outside",
     "ja_title": "ボトルの外にあった水",
     "en": "In this imaginary science class, Aki puts a cold bottle of water on her desk. A few minutes later, she sees small drops on the outside. There is also a wet circle under the bottle. She checks the cap. It is closed tightly.\n\n\"Is the bottle leaking?\" she asks her friend Ken. He looks at it but cannot find a hole. Aki wipes the outside with a dry cloth. Soon, small drops appear again. She wants to know where the water is coming from.\n\nTheir teacher gives them a second bottle of the same kind. It contains the same amount of water, but it has been sitting in the classroom. Its water is not cold. The students close both caps and dry both bottles carefully.\n\nThey put each bottle on a clean, dry plate. Both plates stay on the same desk, away from direct sunlight. Aki draws two simple pictures in her notebook. Ken writes down the time. They decide to look at both bottles again after the same short wait.\n\nThe cold bottle has new drops on its sides. The other bottle still looks dry. Aki first writes, \"The cold bottle makes water.\" Then she stops. That sentence tells more than she has seen. She changes it to, \"Drops appeared on the cold bottle.\"\n\nThe teacher explains that air contains water vapor. This is water in the form of a gas, and we cannot see the vapor itself. When air near a cold surface becomes cool enough, some of that water can become liquid drops. This change is called condensation.\n\n\"So the bottle does not have to leak,\" Aki says. \"Water from the air can collect on the outside.\" The teacher agrees. The cold bottle has not created new water. Water that was already in the air has changed its form.\n\nKen thinks of a bathroom mirror that becomes wet during a shower. Aki remembers drops on a cold window. These examples give them new questions. They do not assume that every wet surface has the same cause. A spill or a leak is also possible.\n\nBefore the lesson ends, they compare their notes. Using similar bottles and keeping them in the same place helped them focus on the difference in temperature. Their small activity was not a test of every possible condition.\n\nAki adds one final line below her pictures: write what happened before explaining why. The drops were easy to see. Understanding them required a question, a comparison, and a little care with words.",
