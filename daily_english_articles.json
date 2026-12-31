@@ -1,5 +1,43 @@
 [
   {
+    "date": "2027-01-01",
+    "category": "AI・テクノロジー",
+    "title": "[07:00] The Plan That Forgot the Wheels",
+    "ja_title": "台車のことを知らなかった道案内",
+    "en": "In this imaginary story, Yuna is taking books to a small book exchange at a community room. The books are heavy, so her father lends her a cart. She puts two boxes on it and checks that they will not fall when she moves.\n\nBefore leaving, Yuna asks an AI helper to suggest a route. She gives it a simple map that her father drew. The map shows two ways to the community room. One crosses a bridge with steps. The other follows a longer, flat path beside the river.\n\nYuna asks, \"Which way is shorter?\" The helper chooses the bridge. Its answer looks clear and useful. She thanks it and begins putting on her coat. Then her father asks, \"How will you take the cart up those steps?\"\n\nYuna looks at the map again. The helper answered the question she asked. However, she did not tell it about the cart. A shorter walking route is not always the easier route when someone is moving heavy boxes on wheels.\n\nShe writes a new message: \"I am taking two boxes of books on a cart. I need a path without steps. Which route on this map fits that need?\" This time, the helper suggests the flat path. It also explains that the longer distance may be worth choosing for this trip.\n\nYuna does not leave immediately. The map is only a drawing, and the helper cannot know whether a path is open today from that drawing alone. Her father confirms that he walked along the river that morning. They still agree to turn back if they find a problem.\n\nOn the way, Yuna notices that the flat path has a narrow corner. She slows down and keeps the boxes steady. The route suggestion did not include every small detail. She still needs to look around and make choices as she goes.\n\nAt the community room, a volunteer helps her bring the books inside. Yuna tells him about the two questions she asked. He smiles and says, \"The cart was part of your problem, even before you mentioned it.\"\n\nLater, Yuna adds a note beside her map: say what I am trying to do, and explain what matters. She does not need to write a long message every time. She needs to include information that could change the answer.\n\nThe helper gave her a useful starting point. Her own knowledge, her father's recent visit, and careful attention during the walk helped turn that suggestion into a workable plan.",
+    "ja": "これは架空の物語です。ユナは、地域の集会室で開かれる小さな本の交換会へ本を運びます。本は重いので、父が台車を貸してくれます。箱を二つ載せ、動かしたときに落ちないか確かめます。\n\n出発前に、AIの手伝いアプリに道順を提案してもらいます。父が描いた簡単な地図を渡します。集会室への道が二つ載っています。一つは階段のある橋を渡る道です。もう一つは、川沿いの長くて平らな道です。\n\nユナは「どちらが短いですか」と尋ねます。AIは橋の道を選びます。答えは分かりやすく、役立ちそうです。お礼を言い、コートを着始めます。すると父が「その階段で、どうやって台車を上げるの？」と尋ねます。\n\nユナはもう一度地図を見ます。AIは、尋ねられた質問に答えました。でも、台車のことを伝えていませんでした。重い箱を車輪で運ぶとき、歩く距離が短い道が、いつも楽な道とは限りません。\n\n新しいメッセージを書きます。「台車で本の箱を二つ運びます。階段のない道が必要です。この地図では、どの道がその条件に合いますか」。今度は平らな道が提案されます。また、この移動では、距離が長くても選ぶ価値がありそうだと説明されます。\n\nユナはすぐには出発しません。地図は絵にすぎず、その絵だけでは、今日その道が通れるかをAIは知りません。父が、今朝、川沿いを歩いたと確認してくれます。それでも、問題を見つけたら引き返すことにします。\n\n途中、平らな道に狭い曲がり角があることに気づきます。速度を落とし、箱がぐらつかないようにします。道順の提案には、すべての細かな情報が含まれていたわけではありません。進みながら、自分で周囲を見て判断する必要があります。\n\n集会室では、ボランティアが本を中へ運ぶのを手伝ってくれます。ユナは、二通りの質問をした話をします。その人はほほ笑み、「言葉にする前から、台車も解決したいことの一部だったんだね」と言います。\n\nその後、地図の横にメモを加えます。何をしようとしているのか、何が大事なのかを伝える。毎回長いメッセージを書く必要はありません。答えを変える可能性のある情報を入れる必要があるのです。\n\nAIは役立つ出発点をくれました。自分自身の知識、父が最近その道を歩いたこと、道中で注意を払ったことが、その提案を実行できる計画にする助けになりました。",
+    "vocab": [
+      [
+        "on wheels",
+        "「車輪に載せて・車輪のついた」。台車などで物を動かす様子を表す。",
+        "Moving heavy boxes on wheels can be easier."
+      ],
+      [
+        "fit a need",
+        "「必要な条件に合う」。目的や事情に適していることを表す。",
+        "The flat path fits Yuna's need."
+      ],
+      [
+        "turn back",
+        "「引き返す」。進んでいた道を戻るときに使う。",
+        "They will turn back if the path is closed."
+      ],
+      [
+        "look around",
+        "「周囲を見る」。近くの状況や物を確認するときに使う。",
+        "Yuna looked around before moving the cart."
+      ],
+      [
+        "a starting point",
+        "「出発点・最初の手がかり」。計画や考えを進めるための最初の案を表す。",
+        "The suggestion gave her a useful starting point."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2027-01-01-0700.png",
+    "image_alt": "本の箱を載せた台車のそばで、地図とスマートフォンを見ながら川沿いの道を考える親子"
+  },
+  {
     "date": "2026-12-31",
     "category": "科学",
     "title": "[17:00] The Tallest Plant Was Not the Whole Answer",
