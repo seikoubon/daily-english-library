@@ -1,5 +1,43 @@
 [
   {
+    "date": "2027-01-02",
+    "category": "投資・経済",
+    "title": "[07:00] The Coins That Came with a Promise",
+    "ja_title": "返す約束と一緒に来た硬貨",
+    "en": "In this imaginary story, Miki has saved seven hundred yen. She keeps the coins in a small box and writes the amount in a notebook. She wants a sketchbook for her drawings. At a nearby shop, she finds one that costs eight hundred yen.\n\nHer older sister offers to lend her three hundred yen. They agree that Miki will return the money the following week. Miki adds the coins to her box. Now there are one thousand yen inside. She feels happy because the number has grown.\n\nBefore they leave, her sister asks, \"How much of that money will you need to give back?\" Miki answers, \"Three hundred yen.\" She writes another line in her notebook: money borrowed from my sister. The coins are in her box, but they came with a promise.\n\nAt the shop, Miki pays eight hundred yen for the sketchbook. She has two hundred yen left. Near the door, she sees some colorful stickers and begins to choose a small set. Then she remembers the second line in her notebook.\n\nThe remaining coins are not enough to repay the whole loan. She still needs another hundred yen. Spending the two hundred yen on stickers would leave an even larger amount to find before the day she agreed to repay her sister.\n\nMiki puts the stickers back. She does not write that the sketchbook was free because someone helped her buy it. She also does not count the borrowed coins as money she earned. Borrowing gave her money to use sooner, but it did not remove the need to repay it.\n\nAt home, she draws a simple record. She started with seven hundred yen, borrowed three hundred, and spent eight hundred. Two hundred remain in the box. Separately, she records the three hundred yen she still owes her sister. Both numbers matter.\n\nThe following week, Miki receives her usual hundred yen of pocket money. She adds it to the two hundred yen she kept. Together, the coins make three hundred yen. She gives them to her sister and marks the loan as repaid.\n\nHer box is now empty. However, the record helps her understand where the money went. Her original savings and the new pocket money paid for the sketchbook. Her sister's loan helped with the timing.\n\nMiki opens the sketchbook and draws the little coin box. Under the picture, she writes a question for her next purchase: how much can I spend after keeping the promises I have already made?",
+    "ja": "これは架空の物語です。ミキは700円を貯めています。小さな箱に硬貨を入れ、ノートに金額を書いています。絵を描くためのスケッチブックが欲しいと思っています。近くの店で、800円のものを見つけます。\n\n姉が300円貸そうかと申し出ます。翌週、ミキが返すと約束します。ミキは箱に硬貨を加えます。今度は中に1,000円あります。数字が増えたので、うれしくなります。\n\n出かける前に、姉が「そのうち、いくら返す必要があるの？」と尋ねます。ミキは「300円」と答えます。ノートにもう一行、姉から借りたお金、と書きます。硬貨は自分の箱にありますが、返す約束と一緒に来たものです。\n\n店で、ミキはスケッチブックに800円払います。200円残ります。入口の近くで色とりどりのシールを見つけ、小さなセットを選び始めます。そのとき、ノートの二行目を思い出します。\n\n残った硬貨だけでは、借りたお金を全部返せません。まだ100円必要です。200円をシールに使ってしまうと、返すと約束した日までに用意しなければならない金額は、さらに大きくなります。\n\nミキはシールを戻します。誰かが買うのを助けてくれたからといって、スケッチブックが無料だったとは書きません。また、借りた硬貨を、自分が稼いだお金とも数えません。借りることで、早く使えるお金は手に入りましたが、返す必要がなくなったわけではありません。\n\n家で、簡単な記録を描きます。最初に700円あり、300円を借り、800円を使いました。箱には200円残っています。それとは別に、姉にまだ300円返す必要があることも記録します。どちらの数字も大切です。\n\n翌週、いつもの100円のお小遣いを受け取ります。取っておいた200円に加えます。合わせて300円になります。姉に渡し、借りたお金は返した、と印をつけます。\n\n箱は空になりました。それでも記録を見ると、お金がどう使われたかを理解できます。最初の貯金と、新しくもらったお小遣いで、スケッチブックの代金を払ったのです。姉から借りたお金は、買える時期を早める助けになりました。\n\nミキはスケッチブックを開き、小さな硬貨の箱を描きます。その下に、次の買い物に向けた問いを書きます。すでにした約束を守るためのお金を残したら、いくら使えるだろうか。",
+    "vocab": [
+      [
+        "lend",
+        "「貸す」。相手に返してもらう約束で、お金や物を渡すことを表す。",
+        "Her sister offered to lend her three hundred yen."
+      ],
+      [
+        "give back",
+        "「返す」。借りた物や預かった物などを、元の相手に戻すときに使う。",
+        "Miki agreed to give back the money the following week."
+      ],
+      [
+        "have ... left",
+        "「〜が残っている」。お金や時間などが、使った後にまだあることを表す。",
+        "She had two hundred yen left after buying the sketchbook."
+      ],
+      [
+        "owe",
+        "「返す必要がある・借りがある」。相手にまだ支払うべきお金がある状態を表す。",
+        "Miki still owed her sister three hundred yen."
+      ],
+      [
+        "keep a promise",
+        "「約束を守る」。約束したことを実行するときに使う。",
+        "She kept her promise and repaid the loan."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2027-01-02-0700.png",
+    "image_alt": "小さな硬貨の箱とノートを前に、借りたお金を返す約束について話す姉妹"
+  },
+  {
     "date": "2027-01-01",
     "category": "AI・テクノロジー",
     "title": "[17:00] The Posters Missing from the Test",
