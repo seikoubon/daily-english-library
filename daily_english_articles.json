@@ -2,6 +2,44 @@
   {
     "date": "2027-01-01",
     "category": "AI・テクノロジー",
+    "title": "[12:00] When a Suggestion Became a Decision",
+    "ja_title": "提案が決定に変わってしまった要約",
+    "en": "In this imaginary story, a neighborhood gardening group holds a short meeting. Members discuss the place for their next seed exchange. Haru takes notes on a laptop. After the meeting, he asks an AI writing helper to turn his notes into a short, easy-to-read summary.\n\nThe summary looks excellent at first. It has clear headings and short sentences. One line says that the next exchange will be held in the park. Haru nearly sends the message to everyone because the neat format makes the work seem finished.\n\nThen he remembers that the group had not chosen a place. One member had suggested the park, but another wanted to check whether enough tables would be available. They had agreed to ask about the tables before making a final decision. The summary has changed a possible plan into a certain one.\n\nHaru opens his original notes. They say, \"Park suggested. Tables? Ask before deciding.\" The words are short, and the question is not fully explained. He realizes that the helper was working from these rough notes, not from a complete record of the conversation.\n\nHe changes his request. He asks for separate sections for suggestions, decisions, and questions that still need answers. He also asks the helper to leave unclear points marked as unclear. A smooth sentence is less useful if it gives readers the wrong idea about what happened.\n\nThe new version is closer to the meeting. However, Haru does not assume that a better request has made every line correct. He compares it with his notes and asks the member responsible for checking the tables to read the relevant part. Together, they confirm what action was agreed.\n\nThey also notice a missing detail. The notes did not say who would report back to the group. Instead of letting the helper invent a name, Haru contacts the meeting leader. She agrees to share the answer when it arrives. He adds that newly confirmed information clearly.\n\nThe final message is still short. It says that the park is a suggestion, the tables need checking, and the leader will share an update. Nobody is told to arrive at a place that has not been chosen.\n\nHaru keeps using the helper to organize his writing. He has learned to check more than spelling or friendly language. Words such as \"might,\" \"will,\" and \"agreed\" can change what readers believe they should do.\n\nThe useful result is not simply fewer words. It is a shorter message that keeps the difference between an idea, an open question, and a decision.",
+    "ja": "これは架空の物語です。地域の園芸グループが短い会議を開きます。次の種の交換会の場所について話し合います。ハルはノートパソコンでメモを取ります。会議後、AIの文章作成アプリに、メモを短く読みやすい要約にしてもらいます。\n\n最初は、とてもよい要約に見えます。見出しは分かりやすく、文も短くなっています。ある一行には、次の交換会は公園で開かれると書かれています。整った形式を見ると作業が終わったように思え、ハルは全員に送信しかけます。\n\nそのとき、グループはまだ場所を選んでいなかったと思い出します。一人が公園を提案しましたが、別の人は、十分な数のテーブルを使えるか確認したいと言っていました。最終決定の前にテーブルについて尋ねる、と合意していたのです。要約では、あり得る計画が、確定した計画に変わってしまっています。\n\nハルは元のメモを開きます。「公園の提案。テーブル？　決める前に尋ねる」とあります。言葉は短く、疑問の内容も十分には説明されていません。AIが使っていたのは、会話の完全な記録ではなく、この粗いメモだったと気づきます。\n\n依頼を変えます。提案、決定、まだ答えの必要な疑問を、それぞれ別の項目にするよう頼みます。また、はっきりしない点は、はっきりしないと分かる形で残すよう求めます。出来事について読者に誤った印象を与えるなら、滑らかな文も役に立ちにくいのです。\n\n新しい版は、会議の内容に近づきます。しかし、依頼を改善したからといって、すべての行が正しくなったとは考えません。メモと照合し、テーブルを確認する担当者にも、関係する箇所を読んでもらいます。二人で、どんな行動に合意したかを確かめます。\n\n抜けていた点にも気づきます。誰がグループに結果を報告するか、メモには書かれていませんでした。AIに名前を作らせるのではなく、ハルは会議のリーダーに連絡します。リーダーは、返事が届いたら知らせることを引き受けます。ハルは、新たに確認できた情報を明確に追記します。\n\n最後のメッセージも短いままです。公園は提案であること、テーブルの確認が必要であること、リーダーが続報を伝えることが書かれています。まだ決まっていない場所に来るよう指示される人はいません。\n\nハルは、その後も文章を整理するためにAIを使います。つづりや親しみやすい言葉だけでなく、さらに確認すべきことを学びました。「かもしれない」「する予定だ」「合意した」といった言葉は、読者が自分は何をすべきだと考えるかを変えることがあります。\n\n役立つ成果は、単に文字数が減ることではありません。考え、未解決の疑問、決定の違いを保ちながら、短くなったメッセージなのです。",
+    "vocab": [
+      [
+        "at first",
+        "「最初は」。後で印象や状況が変わることと対比して、初めの状態を述べる。",
+        "At first, the summary looked ready to send."
+      ],
+      [
+        "a final decision",
+        "「最終決定」。検討や確認を経て確定した判断を表す。",
+        "The group had not made a final decision about the place."
+      ],
+      [
+        "rough notes",
+        "「走り書きのメモ・未整理の記録」。省略が多く、後で説明を補う必要のあるメモを指す。",
+        "The helper worked from Haru's rough notes."
+      ],
+      [
+        "be responsible for",
+        "「〜の担当である・責任を持つ」。行動や仕事を受け持つ人を説明する。",
+        "One member was responsible for checking the tables."
+      ],
+      [
+        "report back",
+        "「結果を報告する」。調べたり確認したりした後で、依頼した相手などに知らせる。",
+        "The leader will report back when the answer arrives."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2027-01-01-1200.png",
+    "image_alt": "園芸グループの集会室で、ノートの記録とAIによる要約を照合する男性とリーダー"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "AI・テクノロジー",
     "title": "[07:00] The Plan That Forgot the Wheels",
     "ja_title": "台車のことを知らなかった道案内",
     "en": "In this imaginary story, Yuna is taking books to a small book exchange at a community room. The books are heavy, so her father lends her a cart. She puts two boxes on it and checks that they will not fall when she moves.\n\nBefore leaving, Yuna asks an AI helper to suggest a route. She gives it a simple map that her father drew. The map shows two ways to the community room. One crosses a bridge with steps. The other follows a longer, flat path beside the river.\n\nYuna asks, \"Which way is shorter?\" The helper chooses the bridge. Its answer looks clear and useful. She thanks it and begins putting on her coat. Then her father asks, \"How will you take the cart up those steps?\"\n\nYuna looks at the map again. The helper answered the question she asked. However, she did not tell it about the cart. A shorter walking route is not always the easier route when someone is moving heavy boxes on wheels.\n\nShe writes a new message: \"I am taking two boxes of books on a cart. I need a path without steps. Which route on this map fits that need?\" This time, the helper suggests the flat path. It also explains that the longer distance may be worth choosing for this trip.\n\nYuna does not leave immediately. The map is only a drawing, and the helper cannot know whether a path is open today from that drawing alone. Her father confirms that he walked along the river that morning. They still agree to turn back if they find a problem.\n\nOn the way, Yuna notices that the flat path has a narrow corner. She slows down and keeps the boxes steady. The route suggestion did not include every small detail. She still needs to look around and make choices as she goes.\n\nAt the community room, a volunteer helps her bring the books inside. Yuna tells him about the two questions she asked. He smiles and says, \"The cart was part of your problem, even before you mentioned it.\"\n\nLater, Yuna adds a note beside her map: say what I am trying to do, and explain what matters. She does not need to write a long message every time. She needs to include information that could change the answer.\n\nThe helper gave her a useful starting point. Her own knowledge, her father's recent visit, and careful attention during the walk helped turn that suggestion into a workable plan.",
