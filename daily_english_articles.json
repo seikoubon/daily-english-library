@@ -2,6 +2,44 @@
   {
     "date": "2027-01-01",
     "category": "AI・テクノロジー",
+    "title": "[17:00] The Posters Missing from the Test",
+    "ja_title": "試験に入っていなかったポスター",
+    "en": "In this imaginary project, a local history group wants to organize an archive of old community posters. Volunteers photograph each poster and enter its title and date into a catalog. To reduce the typing, they try an AI reading tool that turns text in images into editable words.\n\nEmi prepares a small trial using one hundred clear, recently printed posters. The tool reads ninety-five dates correctly. The result sounds impressive, and a volunteer suggests using the same process for the entire archive. Emi nearly agrees, but she decides to examine the older material first.\n\nThe archive contains folded paper, faded ink, handwritten additions, and photographs taken at awkward angles. These features were largely absent from the trial. A successful test on clean pages does not automatically describe performance on pages that look very different.\n\nThe group selects twenty older posters and checks every date against the original. In this fictional trial, six dates are wrong. Sometimes a faint number has disappeared. In other cases, the tool has included a handwritten note as part of the printed date. The output still looks neat, which makes the mistakes easy to overlook.\n\nOne volunteer asks whether the earlier result was dishonest. Emi explains that it accurately described the pages they tested. The problem was treating that narrow result as a promise about all their material. They needed to ask not only how often the tool succeeded, but also what kinds of pages it had seen.\n\nThey organize another trial with examples from different parts of the archive. Before using the tool, they choose the pages and record their condition. This reduces the temptation to select only examples that produce attractive results. They also keep a separate set of pages for checking later changes.\n\nThe volunteers agree that catalog entries will remain drafts until someone compares them with the original posters. Unreadable dates will be marked as uncertain rather than replaced with guesses. The photographs are kept beside the entries so that future reviewers can see the evidence.\n\nThis process takes more effort than copying every answer immediately. However, speed alone is not the project's goal. A catalog that quickly spreads wrong dates could create extra work for everyone who uses it.\n\nThe tool remains useful for producing a first version. The volunteers learn where review is especially necessary and which images need to be photographed again.\n\nEmi adds a question to the project's notes: did our test include the work we actually need to do? A score becomes more useful when its limits travel with it, rather than disappearing when the result is shared.",
+    "ja": "これは架空の企画です。地域の歴史を調べるグループが、古い地域行事のポスターの記録を整理しようとしています。ボランティアは一枚ずつ写真を撮り、題名と日付を目録に入力します。文字を打つ量を減らすため、画像の文字を編集できる文章へ変えるAIの読み取りツールを試します。\n\nエミは、最近印刷された鮮明なポスター百枚で、小さな試験を用意します。ツールは九十五枚の日付を正しく読み取ります。印象的な結果に聞こえ、一人のボランティアは、記録全体に同じ方法を使おうと提案します。エミも賛成しかけますが、まず古い資料を調べることにします。\n\n記録には、折れた紙、薄れたインク、手書きの書き込み、不自然な角度から撮った写真があります。最初の試験には、こうした特徴がほとんど含まれていませんでした。きれいな紙での成功が、見た目の大きく異なる紙での性能を自動的に示すわけではありません。\n\n古いポスター二十枚を選び、すべての日付を原本と照合します。この架空の試験では、六枚の日付が間違っています。薄い数字が抜けることもあれば、手書きのメモが印刷された日付の一部に含まれることもあります。それでも出力は整って見えるので、間違いを見落としやすくなります。\n\n一人が、前の結果は不正直だったのかと尋ねます。エミは、試した紙については正確な結果だったと説明します。問題は、限られた結果を、資料全体に対する約束として扱ったことです。どれくらい成功したかだけでなく、どんな種類の紙を対象にしたのかも問う必要がありました。\n\n記録のさまざまな部分から見本を集め、もう一度試します。ツールを使う前に対象を選び、紙の状態を記録します。こうすれば、よい結果が出る見本だけを選びたくなる気持ちを抑えられます。その後の変更を確かめるため、別の紙の組も取っておきます。\n\n目録の項目は、誰かが元のポスターと比べるまで、下書きのままにすると合意します。読めない日付は推測で置き換えず、不確かだと分かる印をつけます。将来確認する人が根拠を見られるよう、写真を各項目のそばに残します。\n\nこの方法は、答えをすぐに全部コピーするより手間がかかります。しかし、速さだけが企画の目的ではありません。間違った日付を素早く広める目録は、使う人すべての仕事を増やしてしまうかもしれません。\n\nツールは、最初の版を作る用途では、引き続き役立ちます。ボランティアは、特に確認が必要な箇所や、撮り直すべき画像を学びます。\n\nエミは企画のメモに問いを加えます。私たちの試験には、実際に必要な仕事が含まれていただろうか。結果を共有するときに限界が消えてしまうのではなく、数字と一緒に伝わることで、その評価はより役立つものになります。",
+    "vocab": [
+      [
+        "be absent from",
+        "「〜に含まれていない・〜に見られない」。試験や記録から抜けている要素を述べるときに使う。",
+        "Faded handwriting was absent from the first trial."
+      ],
+      [
+        "overlook",
+        "「見落とす」。存在する問題や細部に気づかずに通り過ぎることを表す。",
+        "The neat output made some errors easy to overlook."
+      ],
+      [
+        "a narrow result",
+        "「限られた範囲の結果」。特定の条件や資料にだけ当てはまる結果を表す。",
+        "They should not treat a narrow result as a promise about every poster."
+      ],
+      [
+        "remain a draft",
+        "「下書きのままである」。確認や承認が済むまで、確定版として扱わないことを表す。",
+        "Each catalog entry will remain a draft until it is checked."
+      ],
+      [
+        "rather than",
+        "「〜ではなく」。二つの選択肢を対比して、選ぶ行動を示す。",
+        "They marked unclear dates as uncertain rather than guessing."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2027-01-01-1700.png",
+    "image_alt": "古い地域のポスターを広げ、AIによる文字の読み取り結果を原本と照合する二人のボランティア"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "AI・テクノロジー",
     "title": "[12:00] When a Suggestion Became a Decision",
     "ja_title": "提案が決定に変わってしまった要約",
     "en": "In this imaginary story, a neighborhood gardening group holds a short meeting. Members discuss the place for their next seed exchange. Haru takes notes on a laptop. After the meeting, he asks an AI writing helper to turn his notes into a short, easy-to-read summary.\n\nThe summary looks excellent at first. It has clear headings and short sentences. One line says that the next exchange will be held in the park. Haru nearly sends the message to everyone because the neat format makes the work seem finished.\n\nThen he remembers that the group had not chosen a place. One member had suggested the park, but another wanted to check whether enough tables would be available. They had agreed to ask about the tables before making a final decision. The summary has changed a possible plan into a certain one.\n\nHaru opens his original notes. They say, \"Park suggested. Tables? Ask before deciding.\" The words are short, and the question is not fully explained. He realizes that the helper was working from these rough notes, not from a complete record of the conversation.\n\nHe changes his request. He asks for separate sections for suggestions, decisions, and questions that still need answers. He also asks the helper to leave unclear points marked as unclear. A smooth sentence is less useful if it gives readers the wrong idea about what happened.\n\nThe new version is closer to the meeting. However, Haru does not assume that a better request has made every line correct. He compares it with his notes and asks the member responsible for checking the tables to read the relevant part. Together, they confirm what action was agreed.\n\nThey also notice a missing detail. The notes did not say who would report back to the group. Instead of letting the helper invent a name, Haru contacts the meeting leader. She agrees to share the answer when it arrives. He adds that newly confirmed information clearly.\n\nThe final message is still short. It says that the park is a suggestion, the tables need checking, and the leader will share an update. Nobody is told to arrive at a place that has not been chosen.\n\nHaru keeps using the helper to organize his writing. He has learned to check more than spelling or friendly language. Words such as \"might,\" \"will,\" and \"agreed\" can change what readers believe they should do.\n\nThe useful result is not simply fewer words. It is a shorter message that keeps the difference between an idea, an open question, and a decision.",
