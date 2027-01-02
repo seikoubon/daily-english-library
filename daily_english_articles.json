@@ -2,6 +2,44 @@
   {
     "date": "2027-01-02",
     "category": "投資・経済",
+    "title": "[17:00] The Seats That Had No Price",
+    "ja_title": "値段がついていない席の配り方",
+    "en": "In this imaginary town, a community center offers a free photography workshop. There are twenty seats, but sixty residents want to attend. The organizer, Sana, is pleased by the interest. She soon discovers, however, that removing the fee has not removed the need to make a difficult choice.\n\nThe room, equipment, and instructor's time are limited. A zero price does not create enough places for everyone. The center still needs a rule for deciding who receives the available seats. That rule will affect residents even though no money changes hands.\n\nAt first, Sana suggests opening online registration at noon and accepting the first twenty applications. The system would be simple to explain. Yet a volunteer points out that some interested residents cannot check a website during work. Fast registration would reward being available at a particular moment, which is different from wanting to learn.\n\nAnother volunteer proposes asking applicants to explain why they deserve a place. This might reveal important needs, but it would also require someone to judge the answers. People who write confidently could have an advantage over equally interested applicants who find written explanations difficult.\n\nThe group discusses a refundable deposit to discourage people from reserving seats they will not use. Sana notes that even money returned later must be available now. A deposit could reduce some unused reservations while making access harder for people who cannot comfortably set that money aside.\n\nNone of these methods is simply free of costs. A queue can require time, an application can require effort, and a deposit can temporarily tie up money. The costs are different, and different residents may find them easier or harder to bear.\n\nFor this workshop, the center chooses a free random draw after a registration period. Residents can apply online, by telephone, or at the desk. Each eligible applicant receives one entry. The center also prepares a waiting list and asks selected residents to cancel promptly if their plans change.\n\nSana does not claim that this is the best rule for every event. A course requiring previous skills, for example, might need a different approach. Here, the workshop is for beginners, and the team wants everyone who applies during the period to have an equal chance.\n\nAfterward, the organizers will review how many seats were used and listen to residents who could not attend. They may consider another session if resources allow.\n\nThe lesson is broader than one classroom: when something useful is scarce, a missing price does not mean a missing allocation decision. It makes the rule behind that decision especially important to examine.",
+    "ja": "架空の町の公民館が、無料の写真講座を開きます。席は二十人分ですが、六十人の住民が参加を希望しています。担当のサナは、関心の高さを喜びます。しかし、料金をなくしても、難しい選択をする必要までなくなるわけではないと、すぐに気づきます。\n\n部屋、機材、講師の時間には限りがあります。価格がゼロでも、全員分の席が生まれるわけではありません。使える席を誰に配るか決める規則が、依然として必要です。お金の受け渡しがなくても、その規則は住民に影響します。\n\n最初にサナは、正午にオンライン申し込みを始め、先着二十人を受け付けようと提案します。分かりやすい仕組みです。しかし、あるボランティアが、希望者の中には勤務中にウェブサイトを見られない人もいると指摘します。早い申し込みは、ある瞬間に手が空いていることを有利にします。それは、学びたい気持ちとは別のことです。\n\n別の人は、なぜ自分が参加にふさわしいか、応募者に説明してもらおうと提案します。重要な必要性が分かるかもしれませんが、答えを誰かが判断する作業も必要になります。文章を自信を持って書ける人が、同じくらい関心があっても文章での説明が苦手な人より、有利になる可能性があります。\n\n使わない席を予約するのを減らすため、返金する預り金を求める案も話し合います。サナは、後で返ってくるお金でも、今は用意できなければならないと述べます。預り金は一部の予約の放置を減らすかもしれませんが、そのお金を無理なく取り分けられない人には、参加を難しくする可能性があります。\n\nどの方法も、単純に負担がないわけではありません。列に並ぶには時間が、応募には労力が必要になることがあり、預り金では一時的にお金が使えなくなります。負担の種類は異なり、担いやすさも住民によって違うかもしれません。\n\n今回の講座では、申し込み期間を設けた後、費用のかからない無作為の抽選を行うことにします。住民はオンライン、電話、窓口で申し込めます。条件に合う応募者は、一人一口です。キャンセル待ちの名簿も用意し、当選した人には、予定が変わったら速やかに取り消すよう求めます。\n\nサナは、すべての催しに最善の規則だとは言いません。例えば、事前の技能が必要な講座なら、別の方法が必要かもしれません。今回は初心者向けなので、期間内の応募者が同じ確率で参加できることを、担当者たちは望んでいます。\n\n講座の後には、何席使われたかを振り返り、参加できなかった住民の声も聞く予定です。資源が許せば、追加開催を検討するかもしれません。\n\n学びは一つの教室を越えて広がります。役立つものが限られているとき、価格がないことは、配分の判断がないことを意味しません。だからこそ、その判断の背後にある規則を確かめることが、特に大切になるのです。",
+    "vocab": [
+      [
+        "scarce",
+        "「希少な・必要な量に対して限られている」。欲しい人の数や需要に比べ、使える資源が不足している状態を表す。",
+        "The workshop seats remained scarce even though attendance was free."
+      ],
+      [
+        "allocation",
+        "「配分」。限られた資源や機会を、誰にどのように割り当てるかを指す。",
+        "The center needed a clear rule for the allocation of seats."
+      ],
+      [
+        "have an advantage over",
+        "「〜より有利である」。条件や能力の違いによって、選ばれやすさなどに差があることを表す。",
+        "Fast writers might have an advantage over other applicants."
+      ],
+      [
+        "set money aside",
+        "「お金を取り分ける」。ある目的のため、ほかには使わず確保することを表す。",
+        "Some residents could not easily set money aside for a deposit."
+      ],
+      [
+        "if resources allow",
+        "「資源が許せば」。予算、人手、時間、設備などが確保できる場合、という条件を表す。",
+        "The center may offer another session if resources allow."
+      ]
+    ],
+    "is_preview": false,
+    "image_url": "https://seikoubon.github.io/daily-english-library/assets/key-visuals/2027-01-02-1700.png",
+    "image_alt": "無料の写真講座の教室を背に、申込用紙を前に席の配分を話し合う公民館の担当者たち"
+  },
+  {
+    "date": "2027-01-02",
+    "category": "投資・経済",
     "title": "[12:00] The Larger Payment Was Only the Beginning",
     "ja_title": "受取額の大きさは比較の出発点だった",
     "en": "In this imaginary story, Aya has one free Saturday and two possible jobs. A community group offers her six thousand yen to make paper decorations. A small bookshop offers four thousand yen for helping arrange its shelves. She cannot accept both because their schedules overlap.\n\nAt first, the decoration job seems clearly better. Six thousand is more than four thousand. Aya enjoys making things, and she begins choosing colors in her mind. Before giving her answer, however, she decides to write down what each job would require.\n\nFor the decorations, she must buy two thousand yen of paper and other materials herself. The group will pay six thousand yen in total; it will not repay those purchases separately. After paying for the materials, four thousand yen would remain. That is different from keeping the entire payment.\n\nAt the bookshop, the owner will provide the materials needed for the task. Aya expects no material purchases for that job. In this simple comparison, the cash remaining after material costs would therefore be the same. The larger payment alone does not tell her which offer leaves more money.\n\nShe then looks at time. Making the decorations would take about four hours, but buying materials and preparing the work would take another two. The bookshop task would take four hours altogether. Her first comparison had included the decoration work but forgotten the preparation.\n\nAya checks these estimates with the people offering the jobs. The decoration group confirms what it wants, while the shop owner explains which shelves need attention. Their answers help her understand the tasks, although she knows an estimate is not a promise that nothing unexpected will happen.\n\nThe choice is still not only about money or hours. Aya would like to practice designing decorations, and the finished work could help her show her skills to future customers. On the other hand, she wants time to visit her uncle that evening. A longer task would leave less room for that visit.\n\nShe chooses the bookshop job this time. She does not decide that creative work is always a poor choice. On a different Saturday, she might value the design experience more. Her decision fits the plans and information she has now.\n\nIn her notebook, she keeps three separate lines: payment, material costs, and total time. Under them, she adds space for other things that matter.\n\nThe useful question was not simply, \"Which number is larger?\" It was, \"What would I give, receive, and have time for if I chose this job?\"",
